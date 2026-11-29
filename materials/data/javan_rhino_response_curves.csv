@@ -1,0 +1,601 @@
+group,predictor,x_label,x,y_mean,y_min,y_max
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.25405,0.11726724430918693,0.09352696686983109,0.1595325469970703
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.2675,0.18248455971479416,0.15398144721984863,0.21817128360271454
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.28094,0.28046188652515414,0.24779587984085083,0.3129364252090454
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.29439,0.41825801134109497,0.38423794507980347,0.45443975925445557
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.30784,0.5902594089508056,0.5620821118354797,0.6240322589874268
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.32128,0.6529945611953736,0.620445728302002,0.6785266399383545
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.33473,0.5895610809326172,0.5590929985046387,0.6207506656646729
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.34818,0.5273080468177795,0.4979357421398163,0.5632322430610657
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.36163,0.46772784888744356,0.42428743839263916,0.5072293281555176
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.37507,0.4126695364713669,0.36505845189094543,0.4539380669593811
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.38852,0.3626280605792999,0.3188445270061493,0.40446755290031433
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.40197,0.3169711470603943,0.27716493606567383,0.35853883624076843
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.41541,0.27579500079154967,0.2399492859840393,0.3163868486881256
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.42886,0.2390213668346405,0.2069995254278183,0.27808088064193726
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.44231,0.20644950717687607,0.17803466320037842,0.24356316030025482
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.45576,0.17807257771492005,0.15277253091335297,0.21268360316753387
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.4692,0.16033952236175536,0.13866038620471954,0.1893676221370697
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.48265,0.1565201997756958,0.13552609086036682,0.1847459077835083
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.4961,0.15445898920297624,0.13349215686321259,0.18242119252681732
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.50954,0.15247631818056107,0.13148637115955353,0.1806349903345108
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.52299,0.15051961839199066,0.12950842082500458,0.17886430025100708
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.53644,0.14858860671520233,0.12755799293518066,0.177109032869339
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.54989,0.14668301045894622,0.12563475966453552,0.17536908388137817
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.56333,0.14480256661772728,0.12373844534158707,0.17364439368247986
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.57678,0.14294698610901832,0.12186870723962784,0.1719348281621933
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.59023,0.14111600145697595,0.12002524733543396,0.17024031281471252
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.60367,0.1393093340098858,0.11820776015520096,0.16856072843074799
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.61712,0.13734295591711998,0.11641592532396317,0.1668960154056549
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.63057,0.13532889410853385,0.1146494671702385,0.16524605453014374
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.64402,0.13334308490157126,0.11290805786848068,0.1636107712984085
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.65746,0.13138520792126657,0.11119141429662704,0.16199004650115967
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.67091,0.12939409762620926,0.10949922353029251,0.16006912291049957
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.68436,0.1271466203033924,0.1078312024474144,0.1567048579454422
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.6978,0.12493637651205063,0.10618703812360764,0.15340463817119598
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.71125,0.1227628692984581,0.10456644743680954,0.1501675844192505
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.7247,0.12062559276819229,0.10296914726495743,0.1469927728176117
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.73815,0.11852401718497277,0.10139483958482742,0.1438792496919632
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.75159,0.11645765379071235,0.09984324127435684,0.14082610607147217
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.76504,0.11442598104476928,0.0983140617609024,0.1378324031829834
+Sundaic Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.77849,0.11242850646376609,0.09680701792240143,0.13489723205566406
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),15.452,0.7620487749576569,0.6451058387756348,0.947120189666748
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),19.403,0.7900569319725037,0.6928157806396484,0.9456263184547424
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),23.354,0.8169773399829865,0.7394080758094788,0.9441050291061401
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),27.306,0.842470794916153,0.7839435935020447,0.9425562024116516
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),31.257,0.866216391324997,0.8254861235618591,0.9409797787666321
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),35.208,0.8879315018653869,0.8572258353233337,0.939375638961792
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),39.159,0.907392156124115,0.8832241892814636,0.9447540044784546
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),43.11,0.9010545313358307,0.8782918453216553,0.9386727213859558
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),47.061,0.8827617824077606,0.8595841526985168,0.9228793382644653
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),51.012,0.8627235174179078,0.838640570640564,0.9048258662223816
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),54.963,0.8410521805286407,0.8096761107444763,0.884556770324707
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),58.915,0.8178928554058075,0.7788416743278503,0.8621727228164673
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),62.866,0.7934167504310607,0.7464805245399475,0.8378250002861023
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),66.817,0.767814040184021,0.7129539251327515,0.8117073178291321
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),70.768,0.7355941593647003,0.6786264777183533,0.7840467691421509
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),74.719,0.6904514312744141,0.6388089060783386,0.7459157705307007
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),78.67,0.641768217086792,0.5925918817520142,0.6941310167312622
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),82.621,0.592851060628891,0.5469571948051453,0.6409236192703247
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),86.572,0.5445494830608368,0.5024956464767456,0.5912402272224426
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),90.523,0.49757890999317167,0.45968472957611084,0.5446555018424988
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),94.475,0.4525086313486099,0.41858673095703125,0.4993232190608978
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),98.426,0.4097632050514221,0.37323978543281555,0.45574498176574707
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),102.38,0.37012867629528046,0.33166253566741943,0.41430047154426575
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),106.33,0.35842305421829224,0.31475111842155457,0.3993464708328247
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),110.28,0.37422054409980776,0.33088505268096924,0.4154179096221924
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),114.23,0.3937711179256439,0.35533344745635986,0.432438462972641
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),118.18,0.41399866938591,0.38102665543556213,0.4498588740825653
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),122.13,0.4348777174949646,0.40793082118034363,0.46765878796577454
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),126.08,0.45637535452842715,0.4289926290512085,0.4858143925666809
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),130.03,0.4784501940011978,0.4494132101535797,0.5089557766914368
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),133.99,0.5020509511232376,0.47363826632499695,0.5328987836837769
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),137.94,0.5385615825653076,0.5153452754020691,0.5644896626472473
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),141.89,0.5864079296588898,0.5619145035743713,0.6210740804672241
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),145.84,0.6349702119827271,0.5971400141716003,0.677900493144989
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),149.79,0.6884284496307373,0.6473076939582825,0.7335531115531921
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),153.74,0.7492162227630615,0.712897777557373,0.7864800691604614
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),157.69,0.8075469613075257,0.7755941152572632,0.8351218104362488
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),161.64,0.8595957100391388,0.8329269289970398,0.8793484568595886
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),165.59,0.9034848928451538,0.8826504945755005,0.9191730618476868
+Sundaic Javan rhino,bio14,Rainfall of the driest month (mm),169.55,0.9381200194358825,0.9206480979919434,0.9529057145118713
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),19.07,0.06618403978645801,0.05124909430742264,0.08667095005512238
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),20.523,0.08114726319909096,0.06395044922828674,0.10507570952177048
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),21.977,0.09931912422180175,0.07966507971286774,0.12710878252983093
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),23.43,0.12129591107368469,0.09903230518102646,0.153351828455925
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),24.883,0.1477369710803032,0.12278470396995544,0.18441544473171234
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),26.337,0.1793449580669403,0.15173685550689697,0.22090619802474976
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),27.79,0.21682854145765304,0.1867559552192688,0.26337456703186035
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),29.243,0.2608406186103821,0.22870516777038574,0.31223902106285095
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),30.697,0.3038081407546997,0.26886090636253357,0.3561255633831024
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),32.15,0.3315861940383911,0.29330888390541077,0.3784444332122803
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),33.604,0.35865876972675326,0.3180462718009949,0.39982011914253235
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),35.057,0.3607207953929901,0.3198587894439697,0.40181785821914673
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),36.51,0.361846324801445,0.32020795345306396,0.40313631296157837
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),37.964,0.3629802018404007,0.3205573856830597,0.4044575095176697
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),39.417,0.3641224205493927,0.3209070861339569,0.40578141808509827
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),40.871,0.3652729719877243,0.321257084608078,0.4071080684661865
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),42.324,0.3664318352937698,0.321607381105423,0.40843743085861206
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),43.777,0.3675990104675293,0.32195794582366943,0.4097695052623749
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),45.231,0.3687744617462158,0.32230880856513977,0.4111042618751526
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),46.684,0.36995819211006165,0.322659969329834,0.4124417304992676
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),48.138,0.3711501628160477,0.3230113983154297,0.41378188133239746
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),49.591,0.37170255482196807,0.322719931602478,0.41512471437454224
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),51.044,0.3592076987028122,0.31145811080932617,0.40168213844299316
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),52.498,0.3419697493314743,0.297200083732605,0.3823336362838745
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),53.951,0.32535237073898315,0.28345388174057007,0.3636156916618347
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),55.405,0.30935896933078766,0.27021563053131104,0.3455422520637512
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),56.858,0.2939892113208771,0.2574797570705414,0.32812243700027466
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),58.311,0.2792392045259476,0.24523913860321045,0.31136074662208557
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),59.765,0.2651022657752037,0.23107334971427917,0.296730637550354
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),61.218,0.2515690550208092,0.2149038165807724,0.28583240509033203
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),62.671,0.23862819671630858,0.19971442222595215,0.2752523124217987
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),64.125,0.22626643031835555,0.18546825647354126,0.2649878263473511
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),65.578,0.2144690990447998,0.17212621867656708,0.25503575801849365
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),67.032,0.2032204255461693,0.15964774787425995,0.24539248645305634
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),68.485,0.19250354468822478,0.14799125492572784,0.2360536754131317
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),69.938,0.18230108469724654,0.13711503148078918,0.22701473534107208
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),71.392,0.17259515076875687,0.12697745859622955,0.21827062964439392
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),72.845,0.16336759775877,0.11753754317760468,0.20981603860855103
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),74.299,0.1546000100672245,0.10875498503446579,0.20164522528648376
+Sundaic Javan rhino,bio15,Rainfall seasonality (%),75.752,0.14627410769462584,0.10059072822332382,0.19375233352184296
+Sundaic Javan rhino,hand,Height above nearest drainage (m),1.7512,0.33918859362602233,0.281678169965744,0.36635956168174744
+Sundaic Javan rhino,hand,Height above nearest drainage (m),6.0622,0.2955946296453476,0.25895482301712036,0.3170556426048279
+Sundaic Javan rhino,hand,Height above nearest drainage (m),10.373,0.3157710164785385,0.2736346423625946,0.3477017283439636
+Sundaic Javan rhino,hand,Height above nearest drainage (m),14.684,0.34207196831703185,0.29381871223449707,0.38673660159111023
+Sundaic Javan rhino,hand,Height above nearest drainage (m),18.996,0.36997600495815275,0.3151453137397766,0.42855119705200195
+Sundaic Javan rhino,hand,Height above nearest drainage (m),23.307,0.39258277118206025,0.33192726969718933,0.4618978798389435
+Sundaic Javan rhino,hand,Height above nearest drainage (m),27.618,0.3817206621170044,0.32311755418777466,0.44594696164131165
+Sundaic Javan rhino,hand,Height above nearest drainage (m),31.929,0.3710688591003418,0.3144834041595459,0.43030819296836853
+Sundaic Javan rhino,hand,Height above nearest drainage (m),36.24,0.3606318384408951,0.3060248792171478,0.41499608755111694
+Sundaic Javan rhino,hand,Height above nearest drainage (m),40.551,0.3504132181406021,0.29774177074432373,0.40002307295799255
+Sundaic Javan rhino,hand,Height above nearest drainage (m),44.862,0.3404157102108002,0.289633572101593,0.38539940118789673
+Sundaic Javan rhino,hand,Height above nearest drainage (m),49.173,0.33064131438732147,0.28169962763786316,0.37113359570503235
+Sundaic Javan rhino,hand,Height above nearest drainage (m),53.484,0.32109126448631287,0.2739390432834625,0.3572322726249695
+Sundaic Javan rhino,hand,Height above nearest drainage (m),57.795,0.31202144026756284,0.26635071635246277,0.34646403789520264
+Sundaic Javan rhino,hand,Height above nearest drainage (m),62.107,0.3069666355848312,0.2619664967060089,0.34227749705314636
+Sundaic Javan rhino,hand,Height above nearest drainage (m),66.418,0.3084512114524841,0.26427504420280457,0.35418322682380676
+Sundaic Javan rhino,hand,Height above nearest drainage (m),70.729,0.3287411779165268,0.28483256697654724,0.3733839690685272
+Sundaic Javan rhino,hand,Height above nearest drainage (m),75.04,0.35066596865653993,0.30663254857063293,0.3936997354030609
+Sundaic Javan rhino,hand,Height above nearest drainage (m),79.351,0.37362298667430877,0.32968688011169434,0.4147185683250427
+Sundaic Javan rhino,hand,Height above nearest drainage (m),83.662,0.39760186672210696,0.35399508476257324,0.43641266226768494
+Sundaic Javan rhino,hand,Height above nearest drainage (m),87.973,0.42289514243602755,0.37954166531562805,0.4595361053943634
+Sundaic Javan rhino,hand,Height above nearest drainage (m),92.284,0.44923916459083557,0.40629419684410095,0.48364439606666565
+Sundaic Javan rhino,hand,Height above nearest drainage (m),96.595,0.47659886479377744,0.4342006742954254,0.5088163018226624
+Sundaic Javan rhino,hand,Height above nearest drainage (m),100.91,0.5052111387252808,0.4631873369216919,0.5377041101455688
+Sundaic Javan rhino,hand,Height above nearest drainage (m),105.22,0.534635353088379,0.4931563138961792,0.5671713352203369
+Sundaic Javan rhino,hand,Height above nearest drainage (m),109.53,0.5646432399749756,0.5239840149879456,0.5970323085784912
+Sundaic Javan rhino,hand,Height above nearest drainage (m),113.84,0.5950755774974823,0.5555197596549988,0.6271156072616577
+Sundaic Javan rhino,hand,Height above nearest drainage (m),118.15,0.6257511079311371,0.5875850319862366,0.6572308540344238
+Sundaic Javan rhino,hand,Height above nearest drainage (m),122.46,0.6564676463603973,0.6199737191200256,0.6871708631515503
+Sundaic Javan rhino,hand,Height above nearest drainage (m),126.77,0.6870046436786652,0.652453601360321,0.7167145609855652
+Sundaic Javan rhino,hand,Height above nearest drainage (m),131.08,0.7171264946460724,0.6847689151763916,0.7456313967704773
+Sundaic Javan rhino,hand,Height above nearest drainage (m),135.4,0.7465871274471283,0.7166446447372437,0.7736862301826477
+Sundaic Javan rhino,hand,Height above nearest drainage (m),139.71,0.77513587474823,0.747499406337738,0.8006454706192017
+Sundaic Javan rhino,hand,Height above nearest drainage (m),144.02,0.8025245726108551,0.7749415636062622,0.8262844681739807
+Sundaic Javan rhino,hand,Height above nearest drainage (m),148.33,0.8285150647163391,0.8013212084770203,0.851976215839386
+Sundaic Javan rhino,hand,Height above nearest drainage (m),152.64,0.8528883874416351,0.8264272212982178,0.8757617473602295
+Sundaic Javan rhino,hand,Height above nearest drainage (m),156.95,0.8754532337188721,0.8500635027885437,0.8973867297172546
+Sundaic Javan rhino,hand,Height above nearest drainage (m),161.26,0.8960545063018799,0.8720563650131226,0.9167208671569824
+Sundaic Javan rhino,hand,Height above nearest drainage (m),165.57,0.9145809233188629,0.8922613859176636,0.9336936473846436
+Sundaic Javan rhino,hand,Height above nearest drainage (m),169.88,0.9309708297252655,0.9105697870254517,0.9482991099357605
+Sundaic Javan rhino,water,Surface water (% of years),0,0.21884600818157196,0.18948431313037872,0.24240288138389587
+Sundaic Javan rhino,water,Surface water (% of years),2.4615,0.13957492113113404,0.10401943325996399,0.15608470141887665
+Sundaic Javan rhino,water,Surface water (% of years),4.9231,0.15946378856897353,0.12079362571239471,0.17963215708732605
+Sundaic Javan rhino,water,Surface water (% of years),7.3846,0.18188391923904418,0.14005476236343384,0.20627710223197937
+Sundaic Javan rhino,water,Surface water (% of years),9.8462,0.2070588782429695,0.1620936542749405,0.236273393034935
+Sundaic Javan rhino,water,Surface water (% of years),12.308,0.23519920110702514,0.18720676004886627,0.26984187960624695
+Sundaic Javan rhino,water,Surface water (% of years),14.769,0.2664890646934509,0.21568456292152405,0.307147741317749
+Sundaic Javan rhino,water,Surface water (% of years),17.231,0.30106923133134844,0.24779491126537323,0.3482722043991089
+Sundaic Javan rhino,water,Surface water (% of years),19.692,0.3378870218992233,0.2837609052658081,0.3900810182094574
+Sundaic Javan rhino,water,Surface water (% of years),22.154,0.35812656581401825,0.3140595555305481,0.397074818611145
+Sundaic Javan rhino,water,Surface water (% of years),24.615,0.3631631702184677,0.31914272904396057,0.40414875745773315
+Sundaic Javan rhino,water,Surface water (% of years),27.077,0.36824973821640017,0.32428741455078125,0.41130176186561584
+Sundaic Javan rhino,water,Surface water (% of years),29.538,0.3733859658241272,0.32949355244636536,0.41853275895118713
+Sundaic Javan rhino,water,Surface water (% of years),32,0.37857151627540586,0.3347611427307129,0.42584046721458435
+Sundaic Javan rhino,water,Surface water (% of years),34.462,0.3837884604930878,0.3400900363922119,0.4330480694770813
+Sundaic Javan rhino,water,Surface water (% of years),36.923,0.38882673978805543,0.34548014402389526,0.44004982709884644
+Sundaic Javan rhino,water,Surface water (% of years),39.385,0.39390557408332827,0.3509312570095062,0.44711560010910034
+Sundaic Javan rhino,water,Surface water (% of years),41.846,0.3990276575088501,0.3564431667327881,0.4542439877986908
+Sundaic Javan rhino,water,Surface water (% of years),44.308,0.4041925847530365,0.36201566457748413,0.4614335596561432
+Sundaic Javan rhino,water,Surface water (% of years),46.769,0.4093998342752457,0.3676483929157257,0.4686827063560486
+Sundaic Javan rhino,water,Surface water (% of years),49.231,0.4146489351987839,0.37334108352661133,0.47598981857299805
+Sundaic Javan rhino,water,Surface water (% of years),51.692,0.41993931531906126,0.37909331917762756,0.4833531379699707
+Sundaic Javan rhino,water,Surface water (% of years),54.154,0.42527040243148806,0.38302719593048096,0.4907708168029785
+Sundaic Javan rhino,water,Surface water (% of years),56.615,0.4306415855884552,0.3865038752555847,0.4982409179210663
+Sundaic Javan rhino,water,Surface water (% of years),59.077,0.43605220317840576,0.3900013267993927,0.5057613849639893
+Sundaic Javan rhino,water,Surface water (% of years),61.538,0.44150157570838927,0.39351940155029297,0.5133301615715027
+Sundaic Javan rhino,water,Surface water (% of years),64,0.4469889760017395,0.39705801010131836,0.5209448933601379
+Sundaic Javan rhino,water,Surface water (% of years),66.462,0.4525136262178421,0.40061700344085693,0.5286033153533936
+Sundaic Javan rhino,water,Surface water (% of years),68.923,0.4580747365951538,0.40419626235961914,0.5363029837608337
+Sundaic Javan rhino,water,Surface water (% of years),71.385,0.46367143392562865,0.40779563784599304,0.5440413355827332
+Sundaic Javan rhino,water,Surface water (% of years),73.846,0.4693028837442398,0.4114150404930115,0.5518157482147217
+Sundaic Javan rhino,water,Surface water (% of years),76.308,0.47496814131736753,0.4150542616844177,0.5596234798431396
+Sundaic Javan rhino,water,Surface water (% of years),78.769,0.48066624701023103,0.41871318221092224,0.5674616694450378
+Sundaic Javan rhino,water,Surface water (% of years),81.231,0.48639617264270785,0.4223916232585907,0.5753273963928223
+Sundaic Javan rhino,water,Surface water (% of years),83.692,0.49175230264663694,0.42608940601348877,0.5832176208496094
+Sundaic Javan rhino,water,Surface water (% of years),86.154,0.49708425998687744,0.4298063814640045,0.5911292433738708
+Sundaic Javan rhino,water,Surface water (% of years),88.615,0.48083990514278413,0.431171178817749,0.5726680159568787
+Sundaic Javan rhino,water,Surface water (% of years),91.077,0.4436113178730011,0.4055764377117157,0.5232093334197998
+Sundaic Javan rhino,water,Surface water (% of years),93.538,0.40818733274936675,0.3719753921031952,0.4754782021045685
+Sundaic Javan rhino,water,Surface water (% of years),96,0.37301313877105713,0.34032073616981506,0.4300171136856079
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.75391,0.7681218087673187,0.7240055203437805,0.8174236416816711
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.85643,0.9062752544879913,0.8848384022712708,0.9272029399871826
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",0.95895,0.978422898054123,0.9731013178825378,0.9849631190299988
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.0615,0.9974172711372375,0.9961898326873779,0.998858630657196
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.164,0.9846216022968293,0.9803318977355957,0.990430474281311
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.2665,0.9459536492824554,0.9273338913917542,0.9588337540626526
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.369,0.8701000928878784,0.8290848135948181,0.890159547328949
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.4716,0.790804785490036,0.7547966241836548,0.8149315118789673
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.5741,0.7035826504230499,0.6754003763198853,0.7372520565986633
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.6766,0.6208765804767609,0.5939080715179443,0.6531624794006348
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.7791,0.539283174276352,0.5140068531036377,0.5705013275146484
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.8816,0.46162589490413664,0.43883776664733887,0.494376540184021
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.9842,0.4081607013940811,0.39206862449645996,0.43824148178100586
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.0867,0.3946048945188522,0.3779793381690979,0.423243910074234
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.1892,0.3829077512025833,0.36666420102119446,0.4107958674430847
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.2917,0.37593297064304354,0.3555920422077179,0.4010050892829895
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.3942,0.4194669336080551,0.3948996961116791,0.4471323490142822
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.4968,0.46946228444576266,0.4482482969760895,0.499021977186203
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.5993,0.5223468184471131,0.5053528547286987,0.5534213781356812
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.7018,0.5773873329162598,0.5606135725975037,0.6094512343406677
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.8043,0.6335968017578125,0.6120219826698303,0.6659818887710571
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.9068,0.6897448599338531,0.6638051271438599,0.7216622829437256
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.0094,0.744404137134552,0.7149235606193542,0.7749892473220825
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.1119,0.7960400819778443,0.7642272114753723,0.824420690536499
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.2144,0.8431460857391357,0.8105266690254211,0.8685296773910522
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.3169,0.8844132006168366,0.8526885509490967,0.906181812286377
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.4195,0.8867973029613495,0.8683711886405945,0.9127483367919922
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.522,0.841658103466034,0.8212248086929321,0.8689131736755371
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.6245,0.7895930528640747,0.7681589126586914,0.8160834312438965
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.727,0.7323486626148223,0.706752359867096,0.7602775692939758
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.8295,0.6719170451164246,0.6426182985305786,0.7002319097518921
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.9321,0.6102805852890014,0.5781278610229492,0.6380326747894287
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.0346,0.549220085144043,0.5151437520980835,0.5771200060844421
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.1371,0.49020065665245055,0.4551190435886383,0.5234021544456482
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.2396,0.4343269854784012,0.39907848834991455,0.47171175479888916
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.3421,0.38235047161579133,0.34765252470970154,0.42273345589637756
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.4447,0.3347087025642395,0.30113938450813293,0.3769373297691345
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.5472,0.2915809482336044,0.2595777213573456,0.33460378646850586
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.6497,0.2529474049806595,0.22281694412231445,0.29585471749305725
+Vietnamese Javan rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.7522,0.2186446949839592,0.1905793994665146,0.26068639755249023
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),1.0288,0.7355106353759766,0.7020871043205261,0.7693524360656738
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),2.111,0.43345398604869845,0.40745633840560913,0.46189653873443604
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),3.1933,0.36336527168750765,0.3410648703575134,0.3883695900440216
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),4.2756,0.3308578640222549,0.3128647804260254,0.3617442846298218
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),5.3579,0.37394134402275087,0.35406482219696045,0.4057108163833618
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),6.4401,0.42067584991455076,0.3989499509334564,0.4528909921646118
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),7.5224,0.4707693725824356,0.4473145008087158,0.5029047131538391
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),8.6047,0.5237214118242264,0.49876442551612854,0.5551767349243164
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),9.687,0.5787944674491883,0.5526856780052185,0.608920156955719
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),10.769,0.6350007951259613,0.6082233786582947,0.6648547649383545
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),11.852,0.6911139011383056,0.6642804145812988,0.7205426692962646
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),12.934,0.7457147896289825,0.7188605666160583,0.773910641670227
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),14.016,0.7846732258796691,0.7581555247306824,0.8108490109443665
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),15.098,0.7604133903980255,0.7321832180023193,0.7865453362464905
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),16.181,0.7353261172771454,0.704987108707428,0.7612232565879822
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),17.263,0.7096183478832245,0.6772045493125916,0.7350620031356812
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),18.345,0.6834639728069305,0.6491414308547974,0.7082447409629822
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),19.427,0.6570213973522187,0.6209753155708313,0.6822023987770081
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),20.51,0.6304427564144135,0.5928723812103271,0.6564655303955078
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),21.592,0.6038717865943909,0.5649857521057129,0.6306036710739136
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),22.674,0.5774420201778412,0.537453830242157,0.6047484874725342
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),23.757,0.5512757003307343,0.5103996396064758,0.5790228247642517
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),24.839,0.5254828304052352,0.4839302599430084,0.5535392761230469
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),25.921,0.5001609832048416,0.4581373929977417,0.5283997058868408
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),27.003,0.47539507448673246,0.4330974817276001,0.5036949515342712
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),28.086,0.45125763714313505,0.40887251496315,0.4795045256614685
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),29.168,0.4278092414140701,0.38551098108291626,0.45589688420295715
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),30.25,0.40509913563728334,0.3630489110946655,0.4329298436641693
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),31.332,0.3831659287214279,0.3415110409259796,0.4106508791446686
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),32.415,0.36203843355178833,0.32091185450553894,0.3890979290008545
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),33.497,0.3417365550994873,0.30125692486763,0.3682999908924103
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),34.579,0.32227209508419036,0.28254392743110657,0.3482778072357178
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),35.662,0.3036497592926025,0.264763742685318,0.32904478907585144
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),36.744,0.28586790561676023,0.2479015588760376,0.31060755252838135
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),37.826,0.26891946196556094,0.2319377362728119,0.29296690225601196
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),38.908,0.2527926370501518,0.2168487310409546,0.2761183977127075
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),39.991,0.23747168332338334,0.20260784029960632,0.2600530982017517
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),41.073,0.22293759286403655,0.1891859471797943,0.24475829303264618
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),42.155,0.20916864424943923,0.17655211687088013,0.23021794855594635
+Vietnamese Javan rhino,bio14,Rainfall of the driest month (mm),43.237,0.19614101350307464,0.16467419266700745,0.21641340851783752
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),59.202,0.18431712090969085,0.1688283234834671,0.19695352017879486
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),60.302,0.20384215265512468,0.18846344947814941,0.2152068018913269
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),61.402,0.22514257580041885,0.21008005738258362,0.23489150404930115
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),62.502,0.24830905795097352,0.2337997853755951,0.2579784393310547
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),63.601,0.27341932952404024,0.2597309648990631,0.28502002358436584
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),64.701,0.3005322992801666,0.2879610061645508,0.3142508864402771
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),65.801,0.3296820044517517,0.3185485005378723,0.3456936180591583
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),66.901,0.360870760679245,0.3506573736667633,0.37932977080345154
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),68.001,0.3940612435340881,0.38190311193466187,0.4150901436805725
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),69.101,0.4291686177253723,0.41495001316070557,0.45284515619277954
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),70.201,0.4660515248775482,0.4480880796909332,0.4923945367336273
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),71.301,0.5045059472322464,0.48142504692077637,0.5334606766700745
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),72.4,0.5442255675792694,0.5159201622009277,0.5756816267967224
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),73.5,0.5508635580539704,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),74.6,0.5509923577308655,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),75.7,0.5510167598724365,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),76.8,0.551041167974472,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),77.9,0.5510655760765075,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),79,0.551089984178543,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),80.1,0.5511143982410431,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),81.199,0.5511388182640076,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),82.299,0.551163238286972,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),83.399,0.5511876583099365,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),84.499,0.5512120842933654,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),85.599,0.5512365162372589,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),86.699,0.5512609481811523,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),87.799,0.5512853860855103,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),88.899,0.5513098239898682,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),89.999,0.5513342678546905,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),91.098,0.5513587117195129,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),92.198,0.5513831615447998,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),93.298,0.5514076113700866,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),94.398,0.551432067155838,0.525542676448822,0.582000732421875
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),95.498,0.5497346520423889,0.5240774154663086,0.5801688432693481
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),96.598,0.5375260889530182,0.5136691927909851,0.5671358108520508
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),97.698,0.5254196882247925,0.5033465623855591,0.5541785359382629
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),98.798,0.5134281396865845,0.4931151270866394,0.5413102507591248
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),99.897,0.5015631496906281,0.4739469885826111,0.5285433530807495
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),101,0.4898353636264801,0.4546082019805908,0.5158893465995789
+Vietnamese Javan rhino,bio15,Rainfall seasonality (%),102.1,0.47825461328029634,0.43570476770401,0.5033593773841858
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),1.6183,0.341326579451561,0.3238154947757721,0.3573864996433258
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),7.0586,0.3700718075037003,0.35142382979393005,0.3873230218887329
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),12.499,0.4004068851470947,0.38064339756965637,0.418863445520401
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),17.939,0.4322541058063507,0.4114231765270233,0.45191413164138794
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),23.379,0.46549760103225707,0.44367867708206177,0.4863400459289551
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),28.819,0.49997942745685575,0.477287620306015,0.5219607949256897
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),34.26,0.5311950266361236,0.505112886428833,0.5557160377502441
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),39.7,0.5415140748023987,0.52364581823349,0.5686220526695251
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),45.14,0.5508416891098022,0.5254863500595093,0.5816001892089844
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),50.58,0.5601911127567292,0.5273051261901855,0.5946380496025085
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),56.021,0.5591224372386933,0.5256723165512085,0.5914991497993469
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),61.461,0.5578190863132477,0.523979127407074,0.5885541439056396
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),66.901,0.5557314991950989,0.5222640037536621,0.586604654788971
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),72.341,0.5536035537719727,0.5205269455909729,0.5845085382461548
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),77.781,0.5514354228973388,0.5187681317329407,0.5822661519050598
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),83.222,0.5492273092269897,0.516987681388855,0.5798777937889099
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),88.662,0.546979421377182,0.5151856541633606,0.5773440003395081
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),94.102,0.5446920156478882,0.5133623480796814,0.5746653079986572
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),99.542,0.5423653423786163,0.5115177631378174,0.5718423128128052
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),104.98,0.5399996399879455,0.5096520185470581,0.5688756108283997
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),110.42,0.5375952064990998,0.5077653527259827,0.5657659769058228
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),115.86,0.5351523518562317,0.5058578848838806,0.5625141263008118
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),121.3,0.5326713860034943,0.5039297342300415,0.5591210722923279
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),126.74,0.5301526308059692,0.5019810795783997,0.555587649345398
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),132.18,0.5275964915752411,0.5000120997428894,0.5519149899482727
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),137.62,0.5250033050775528,0.4980228841304779,0.5481042861938477
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),143.06,0.5223735213279724,0.4960136413574219,0.5441567301750183
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),148.5,0.5197075515985489,0.49398455023765564,0.5400736927986145
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),153.94,0.5170058518648147,0.49193575978279114,0.5358566641807556
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),159.38,0.5142689019441604,0.4898674786090851,0.5331639051437378
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),164.83,0.5114972293376923,0.4877798557281494,0.5309866666793823
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),170.27,0.508691343665123,0.48567306995391846,0.5288125872612
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),175.71,0.5058518648147583,0.4835473597049713,0.5266419053077698
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),181.15,0.5029793232679367,0.4814028739929199,0.5244745016098022
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),186.59,0.5000743716955185,0.4792397916316986,0.5223104953765869
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),192.03,0.4971376836299896,0.4770583510398865,0.5201500058174133
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),197.47,0.4941699177026749,0.47459813952445984,0.5179929733276367
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),202.91,0.49117179214954376,0.4699890911579132,0.5158395171165466
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),208.35,0.4881440788507462,0.46530574560165405,0.5136896967887878
+Vietnamese Javan rhino,hand,Height above nearest drainage (m),213.79,0.4850875437259674,0.4605500102043152,0.5115435719490051
+Vietnamese Javan rhino,water,Surface water (% of years),0,0.30823227763175964,0.29000523686408997,0.32509684562683105
+Vietnamese Javan rhino,water,Surface water (% of years),2.3077,0.3227420926094055,0.3041163384914398,0.34049978852272034
+Vietnamese Javan rhino,water,Surface water (% of years),4.6154,0.3377557843923569,0.3187490403652191,0.3564242422580719
+Vietnamese Javan rhino,water,Surface water (% of years),6.9231,0.3532713145017624,0.33390432596206665,0.37286490201950073
+Vietnamese Javan rhino,water,Surface water (% of years),9.2308,0.3692841410636902,0.34958067536354065,0.3898586332798004
+Vietnamese Javan rhino,water,Surface water (% of years),11.538,0.3857869327068329,0.3657740652561188,0.40744686126708984
+Vietnamese Javan rhino,water,Surface water (% of years),13.846,0.40276938378810884,0.3824775218963623,0.4255237579345703
+Vietnamese Javan rhino,water,Surface water (% of years),16.154,0.4202179223299026,0.3996809422969818,0.44406983256340027
+Vietnamese Javan rhino,water,Surface water (% of years),18.462,0.4381154656410217,0.4173707664012909,0.4630613327026367
+Vietnamese Javan rhino,water,Surface water (% of years),20.769,0.45644126534461976,0.43552976846694946,0.48247015476226807
+Vietnamese Javan rhino,water,Surface water (% of years),23.077,0.47517062425613404,0.45413684844970703,0.5022634863853455
+Vietnamese Javan rhino,water,Surface water (% of years),25.385,0.49427470862865447,0.47224465012550354,0.5224036574363708
+Vietnamese Javan rhino,water,Surface water (% of years),27.692,0.513720440864563,0.49043959379196167,0.5428482294082642
+Vietnamese Javan rhino,water,Surface water (% of years),30,0.5334703147411346,0.508953869342804,0.5635495185852051
+Vietnamese Javan rhino,water,Surface water (% of years),32.308,0.5534823656082153,0.5277559161186218,0.5844550132751465
+Vietnamese Javan rhino,water,Surface water (% of years),34.615,0.5737101018428803,0.5468102693557739,0.6055071949958801
+Vietnamese Javan rhino,water,Surface water (% of years),36.923,0.5941026747226715,0.5660780072212219,0.6266437768936157
+Vietnamese Javan rhino,water,Surface water (% of years),39.231,0.614604789018631,0.5855162739753723,0.6477980613708496
+Vietnamese Javan rhino,water,Surface water (% of years),41.538,0.6351569950580597,0.6050785779953003,0.6688989996910095
+Vietnamese Javan rhino,water,Surface water (% of years),43.846,0.6556960761547088,0.6247149109840393,0.6898722052574158
+Vietnamese Javan rhino,water,Surface water (% of years),46.154,0.6761552631855011,0.6443719267845154,0.7106400728225708
+Vietnamese Javan rhino,water,Surface water (% of years),48.462,0.6964648187160491,0.6639931797981262,0.7311228513717651
+Vietnamese Javan rhino,water,Surface water (% of years),50.769,0.7165525257587433,0.6835193634033203,0.7512392997741699
+Vietnamese Javan rhino,water,Surface water (% of years),53.077,0.7363446354866028,0.7028889060020447,0.7709078192710876
+Vietnamese Javan rhino,water,Surface water (% of years),55.385,0.7557663261890412,0.7220383286476135,0.7900475859642029
+Vietnamese Javan rhino,water,Surface water (% of years),57.692,0.7697861313819885,0.7340852618217468,0.8028030395507812
+Vietnamese Javan rhino,water,Surface water (% of years),60,0.7748040974140167,0.738821268081665,0.8080819845199585
+Vietnamese Javan rhino,water,Surface water (% of years),62.308,0.7787187755107879,0.7431695461273193,0.8119221329689026
+Vietnamese Javan rhino,water,Surface water (% of years),64.615,0.7814992129802704,0.7469561100006104,0.8131743669509888
+Vietnamese Javan rhino,water,Surface water (% of years),66.923,0.7842635035514831,0.7507273554801941,0.8144232034683228
+Vietnamese Javan rhino,water,Surface water (% of years),69.231,0.7870111405849457,0.754482626914978,0.8156687021255493
+Vietnamese Javan rhino,water,Surface water (% of years),71.538,0.7897416174411773,0.758221447467804,0.8169106841087341
+Vietnamese Javan rhino,water,Surface water (% of years),73.846,0.7924544632434845,0.7619432806968689,0.8181492686271667
+Vietnamese Javan rhino,water,Surface water (% of years),76.154,0.7951491892337799,0.7656475305557251,0.8193843960762024
+Vietnamese Javan rhino,water,Surface water (% of years),78.462,0.797825276851654,0.7693336606025696,0.8216902017593384
+Vietnamese Javan rhino,water,Surface water (% of years),80.769,0.800482302904129,0.7730011343955994,0.8259514570236206
+Vietnamese Javan rhino,water,Surface water (% of years),83.077,0.8031197607517242,0.7766494154930115,0.8301685452461243
+Vietnamese Javan rhino,water,Surface water (% of years),85.385,0.8057372033596039,0.7802779674530029,0.8343404531478882
+Vietnamese Javan rhino,water,Surface water (% of years),87.692,0.8083341836929321,0.7838863134384155,0.838466227054596
+Vietnamese Javan rhino,water,Surface water (% of years),90,0.8109102487564087,0.7873331308364868,0.8425450325012207
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.0397,0.7988455176353455,0.7807096242904663,0.8165246844291687
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.1414,0.794205617904663,0.7763260006904602,0.8114169836044312
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.2431,0.7895261883735657,0.7719137072563171,0.8062532544136047
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.3448,0.7848084449768067,0.767473578453064,0.8010351657867432
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.4465,0.7800536572933197,0.7630066871643066,0.7957644462585449
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.5482,0.7752630710601807,0.758513867855072,0.7904428243637085
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.65,0.7704379618167877,0.7539961934089661,0.7850721478462219
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.7517,0.7655796229839325,0.7494545578956604,0.7796540856361389
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.8534,0.7606893301010131,0.7448899745941162,0.7741905450820923
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",1.9551,0.7557683825492859,0.7403033971786499,0.7692075967788696
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.0568,0.7508180916309357,0.7356957793235779,0.7646016478538513
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.1585,0.7458397448062897,0.7310681343078613,0.7600874900817871
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.2603,0.7408346831798553,0.7264214158058167,0.7560045123100281
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.362,0.7358041763305664,0.7217565774917603,0.7519015669822693
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.4637,0.7307495594024658,0.7170745730400085,0.7477793097496033
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.5654,0.7256721496582031,0.7123764753341675,0.7436385750770569
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.6671,0.720573228597641,0.7076631188392639,0.7394799590110779
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.7689,0.7154541015625,0.702935516834259,0.7353042960166931
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.8706,0.7103160858154297,0.6981946229934692,0.7311121821403503
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",2.9723,0.7051604747772217,0.6934413909912109,0.7269044518470764
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.074,0.6999885678291321,0.6886000633239746,0.7226818203926086
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.1757,0.6948016047477722,0.6827035546302795,0.7184448838233948
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.2774,0.6896008968353271,0.6767929196357727,0.7141945362091064
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.3792,0.6843876957893371,0.6708698272705078,0.7099313735961914
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.4809,0.6680360078811646,0.6515083909034729,0.6876794695854187
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.5826,0.6201506733894349,0.6031785011291504,0.6393573880195618
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.6843,0.5723669290542602,0.555318295955658,0.5923871994018555
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.786,0.525501823425293,0.5086279511451721,0.546021044254303
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.8877,0.48015950322151185,0.46367326378822327,0.5008777379989624
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",3.9895,0.43681190609931947,0.4208856523036957,0.4574551284313202
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.0912,0.3958035230636597,0.37948060035705566,0.41613104939460754
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.1929,0.35736367106437683,0.34077197313308716,0.37717205286026
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.2946,0.32162128686904906,0.30500224232673645,0.34074532985687256
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.3963,0.288621723651886,0.27218466997146606,0.30693331360816956
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.498,0.2583432748913765,0.2422638237476349,0.2757488191127777
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.5998,0.2307126298546791,0.2151329219341278,0.24714933335781097
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.7015,0.20561853647232056,0.19064916670322418,0.2210504114627838
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.8032,0.18292364180088044,0.168646439909935,0.1973373144865036
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",4.9049,0.16247375756502153,0.14894509315490723,0.17587436735630035
+Lesser Indian rhino,bio04,"Temperature seasonality (C, SD of monthly temperature)",5.0066,0.14410626739263535,0.13136060535907745,0.1565137505531311
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),12.327,0.16586265414953233,0.1593962013721466,0.17548412084579468
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),14.646,0.21756723821163176,0.2071056067943573,0.23117074370384216
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),16.965,0.28247961699962615,0.26245400309562683,0.3010355234146118
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),19.284,0.33147909343242643,0.3081281781196594,0.35258379578590393
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),21.604,0.3745709598064423,0.35143420100212097,0.3968808054924011
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),23.923,0.4213076293468475,0.39888638257980347,0.4446011483669281
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),26.242,0.47139676809310915,0.4502454102039337,0.4953722655773163
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),28.561,0.5243379294872283,0.5050346255302429,0.5486118197441101
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),30.88,0.5793938398361206,0.5624978542327881,0.6035067439079285
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),33.199,0.6355773270130157,0.6215739846229553,0.6590104103088379
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),35.518,0.6916624486446381,0.6808873414993286,0.7138658165931702
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),37.837,0.702700161933899,0.6917106509208679,0.724883496761322
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),40.156,0.7023684263229371,0.6912088394165039,0.7246171236038208
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),42.476,0.7020364761352539,0.6907069087028503,0.72435063123703
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),44.795,0.7017042756080627,0.6902048587799072,0.7240840792655945
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),47.114,0.7013718485832214,0.6895957589149475,0.7238174676895142
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),49.433,0.7010392010211944,0.6887617111206055,0.7235507965087891
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),51.752,0.7007063210010529,0.6879273653030396,0.723284125328064
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),54.071,0.7003732085227966,0.687092661857605,0.7230173349380493
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),56.39,0.7000398814678193,0.6862576603889465,0.7227504849433899
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),58.709,0.6997063219547272,0.685422420501709,0.7224836349487305
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),61.028,0.6993725299835205,0.6845868229866028,0.7222166657447815
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),63.348,0.6990385293960572,0.6837509274482727,0.7219496965408325
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),65.667,0.6987043023109436,0.6829147338867188,0.721682608127594
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),67.986,0.6983698606491089,0.6820782423019409,0.7214155197143555
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),70.305,0.6980351865291595,0.681241512298584,0.7211483716964722
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),72.624,0.6977002918720245,0.6804044842720032,0.7208811640739441
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),74.943,0.6973651885986328,0.6795672178268433,0.7206138372421265
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),77.262,0.6970298707485199,0.6787296533584595,0.7203465104103088
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),79.581,0.6966943264007568,0.6778918504714966,0.7200791239738464
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),81.9,0.696358573436737,0.6770537495613098,0.7198116779327393
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),84.22,0.6960226118564605,0.6762154698371887,0.7195442318916321
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),86.539,0.6956864416599273,0.6753768920898438,0.7192766666412354
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),88.858,0.695350044965744,0.6745380759239197,0.7190090417861938
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),91.177,0.6950134575366974,0.6736990213394165,0.7187414169311523
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),93.496,0.6946766316890717,0.6728597283363342,0.7184736728668213
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),95.815,0.6943396210670472,0.6720202565193176,0.7182059288024902
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),98.134,0.6940024018287658,0.6711805462837219,0.7179810404777527
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),100.45,0.693664962053299,0.6703405976295471,0.717927873134613
+Lesser Indian rhino,bio19,Rainfall of the coldest quarter (mm),102.77,0.6933273196220398,0.6695004105567932,0.7178734540939331
+Lesser Indian rhino,bio15,Rainfall seasonality (%),75.134,0.36636634469032286,0.34761446714401245,0.3919423520565033
+Lesser Indian rhino,bio15,Rainfall seasonality (%),76.213,0.38155418932437896,0.3628966808319092,0.40742847323417664
+Lesser Indian rhino,bio15,Rainfall seasonality (%),77.291,0.3971576303243637,0.37863871455192566,0.4232921302318573
+Lesser Indian rhino,bio15,Rainfall seasonality (%),78.37,0.4131670206785202,0.3948327600955963,0.4395204484462738
+Lesser Indian rhino,bio15,Rainfall seasonality (%),79.448,0.42956975400447844,0.4114677906036377,0.45609766244888306
+Lesser Indian rhino,bio15,Rainfall seasonality (%),80.527,0.44635089933872224,0.4285302460193634,0.47300565242767334
+Lesser Indian rhino,bio15,Rainfall seasonality (%),81.605,0.4634926736354828,0.44600337743759155,0.4902237057685852
+Lesser Indian rhino,bio15,Rainfall seasonality (%),82.684,0.4809739708900452,0.4638668894767761,0.5077277421951294
+Lesser Indian rhino,bio15,Rainfall seasonality (%),83.762,0.49877107739448545,0.48209741711616516,0.52549147605896
+Lesser Indian rhino,bio15,Rainfall seasonality (%),84.841,0.5168565332889556,0.5006675124168396,0.5434849262237549
+Lesser Indian rhino,bio15,Rainfall seasonality (%),85.919,0.5352000415325164,0.519546389579773,0.5616756081581116
+Lesser Indian rhino,bio15,Rainfall seasonality (%),86.998,0.5537679195404053,0.5386993288993835,0.5800281167030334
+Lesser Indian rhino,bio15,Rainfall seasonality (%),88.076,0.5725227177143097,0.5580874681472778,0.5985035300254822
+Lesser Indian rhino,bio15,Rainfall seasonality (%),89.155,0.5914242446422577,0.5776684284210205,0.6170607805252075
+Lesser Indian rhino,bio15,Rainfall seasonality (%),90.233,0.6104284942150116,0.5973955392837524,0.635655403137207
+Lesser Indian rhino,bio15,Rainfall seasonality (%),91.311,0.6294888436794281,0.6172188520431519,0.6542408466339111
+Lesser Indian rhino,bio15,Rainfall seasonality (%),92.39,0.6485551953315735,0.6370843052864075,0.6727677583694458
+Lesser Indian rhino,bio15,Rainfall seasonality (%),93.468,0.6675751686096192,0.6568588614463806,0.6911851763725281
+Lesser Indian rhino,bio15,Rainfall seasonality (%),94.547,0.6864939510822297,0.6753541827201843,0.7094402313232422
+Lesser Indian rhino,bio15,Rainfall seasonality (%),95.625,0.705254316329956,0.693732738494873,0.727478563785553
+Lesser Indian rhino,bio15,Rainfall seasonality (%),96.704,0.7237980008125305,0.7111964225769043,0.7452452778816223
+Lesser Indian rhino,bio15,Rainfall seasonality (%),97.782,0.7287290215492248,0.7155226469039917,0.7499439716339111
+Lesser Indian rhino,bio15,Rainfall seasonality (%),98.861,0.7284551620483398,0.7153457999229431,0.7498879432678223
+Lesser Indian rhino,bio15,Rainfall seasonality (%),99.939,0.7281811475753784,0.7151690125465393,0.7498319745063782
+Lesser Indian rhino,bio15,Rainfall seasonality (%),101.02,0.7279069662094116,0.7149921655654907,0.7497759461402893
+Lesser Indian rhino,bio15,Rainfall seasonality (%),102.1,0.7276326417922974,0.7148152589797974,0.7497199773788452
+Lesser Indian rhino,bio15,Rainfall seasonality (%),103.17,0.7273581385612488,0.714638352394104,0.7496639490127563
+Lesser Indian rhino,bio15,Rainfall seasonality (%),104.25,0.7270835041999817,0.7144614458084106,0.7496079802513123
+Lesser Indian rhino,bio15,Rainfall seasonality (%),105.33,0.7268087148666382,0.7138832211494446,0.7495519518852234
+Lesser Indian rhino,bio15,Rainfall seasonality (%),106.41,0.7265337646007538,0.7128416299819946,0.7494959235191345
+Lesser Indian rhino,bio15,Rainfall seasonality (%),107.49,0.7262586772441864,0.7117992043495178,0.7494399547576904
+Lesser Indian rhino,bio15,Rainfall seasonality (%),108.57,0.7259834349155426,0.7107561230659485,0.7493839263916016
+Lesser Indian rhino,bio15,Rainfall seasonality (%),109.65,0.7257080614566803,0.7097122669219971,0.7493278980255127
+Lesser Indian rhino,bio15,Rainfall seasonality (%),110.72,0.725432527065277,0.7086676955223083,0.7492718696594238
+Lesser Indian rhino,bio15,Rainfall seasonality (%),111.8,0.7251568555831909,0.7076224088668823,0.749215841293335
+Lesser Indian rhino,bio15,Rainfall seasonality (%),112.88,0.7248810410499573,0.706576406955719,0.7491598129272461
+Lesser Indian rhino,bio15,Rainfall seasonality (%),113.96,0.7246050775051117,0.7055297493934631,0.7491037845611572
+Lesser Indian rhino,bio15,Rainfall seasonality (%),115.04,0.7243289887905121,0.7044824361801147,0.7490476965904236
+Lesser Indian rhino,bio15,Rainfall seasonality (%),116.12,0.7240527629852295,0.703434407711029,0.7489916682243347
+Lesser Indian rhino,bio15,Rainfall seasonality (%),117.19,0.7237764000892639,0.7023857235908508,0.7489356398582458
+Lesser Indian rhino,hand,Height above nearest drainage (m),1.3593,0.8705957353115081,0.8616728186607361,0.875403106212616
+Lesser Indian rhino,hand,Height above nearest drainage (m),7.4227,0.7969365298748017,0.7842862010002136,0.8054776191711426
+Lesser Indian rhino,hand,Height above nearest drainage (m),13.486,0.7478648900985718,0.7294665575027466,0.7641804218292236
+Lesser Indian rhino,hand,Height above nearest drainage (m),19.55,0.7307894706726075,0.7154784202575684,0.7494938969612122
+Lesser Indian rhino,hand,Height above nearest drainage (m),25.613,0.7139591157436371,0.7018146514892578,0.7348532676696777
+Lesser Indian rhino,hand,Height above nearest drainage (m),31.676,0.6974407315254212,0.6858256459236145,0.7203028798103333
+Lesser Indian rhino,hand,Height above nearest drainage (m),37.74,0.6812919795513153,0.6687389016151428,0.7058833241462708
+Lesser Indian rhino,hand,Height above nearest drainage (m),43.803,0.6655617713928222,0.6503487229347229,0.691631019115448
+Lesser Indian rhino,hand,Height above nearest drainage (m),49.867,0.6502908110618592,0.6325172781944275,0.677578866481781
+Lesser Indian rhino,hand,Height above nearest drainage (m),55.93,0.6355125069618225,0.615290105342865,0.6637557744979858
+Lesser Indian rhino,hand,Height above nearest drainage (m),61.994,0.6212534248828888,0.5987021923065186,0.6501872539520264
+Lesser Indian rhino,hand,Height above nearest drainage (m),68.057,0.6075343072414399,0.5827799439430237,0.636895477771759
+Lesser Indian rhino,hand,Height above nearest drainage (m),74.12,0.5943704605102539,0.5675415396690369,0.6238992810249329
+Lesser Indian rhino,hand,Height above nearest drainage (m),80.184,0.5817727744579315,0.5529987215995789,0.611214816570282
+Lesser Indian rhino,hand,Height above nearest drainage (m),86.247,0.5697480916976929,0.5391573309898376,0.5988552570343018
+Lesser Indian rhino,hand,Height above nearest drainage (m),92.311,0.5582999348640442,0.526018500328064,0.5882503390312195
+Lesser Indian rhino,hand,Height above nearest drainage (m),98.374,0.5474290728569031,0.5135793685913086,0.578253448009491
+Lesser Indian rhino,hand,Height above nearest drainage (m),104.44,0.5371338367462158,0.5018338561058044,0.5687727928161621
+Lesser Indian rhino,hand,Height above nearest drainage (m),110.5,0.5274107933044434,0.4907734990119934,0.5598081946372986
+Lesser Indian rhino,hand,Height above nearest drainage (m),116.56,0.518254953622818,0.48038777709007263,0.551358163356781
+Lesser Indian rhino,hand,Height above nearest drainage (m),122.63,0.5096602469682694,0.47053056955337524,0.5438892841339111
+Lesser Indian rhino,hand,Height above nearest drainage (m),128.69,0.5016197055578232,0.46108925342559814,0.5381504893302917
+Lesser Indian rhino,hand,Height above nearest drainage (m),134.75,0.4941258728504181,0.4522591829299927,0.5328922271728516
+Lesser Indian rhino,hand,Height above nearest drainage (m),140.82,0.4871708512306213,0.44402721524238586,0.5281104445457458
+Lesser Indian rhino,hand,Height above nearest drainage (m),146.88,0.480746728181839,0.4363801181316376,0.523801326751709
+Lesser Indian rhino,hand,Height above nearest drainage (m),152.95,0.47484554946422575,0.42930474877357483,0.5199611186981201
+Lesser Indian rhino,hand,Height above nearest drainage (m),159.01,0.46945958733558657,0.42278817296028137,0.5165861248970032
+Lesser Indian rhino,hand,Height above nearest drainage (m),165.07,0.4645813643932343,0.41681793332099915,0.5136730670928955
+Lesser Indian rhino,hand,Height above nearest drainage (m),171.14,0.4602038890123367,0.41138210892677307,0.5112189650535583
+Lesser Indian rhino,hand,Height above nearest drainage (m),177.2,0.45632065236568453,0.40646952390670776,0.5092212557792664
+Lesser Indian rhino,hand,Height above nearest drainage (m),183.26,0.45292570292949674,0.40206968784332275,0.5076776742935181
+Lesser Indian rhino,hand,Height above nearest drainage (m),189.33,0.45001375377178193,0.3981730341911316,0.5065866112709045
+Lesser Indian rhino,hand,Height above nearest drainage (m),195.39,0.4443815737962723,0.3922097980976105,0.5019081234931946
+Lesser Indian rhino,hand,Height above nearest drainage (m),201.45,0.4266594111919403,0.3766210377216339,0.48250672221183777
+Lesser Indian rhino,hand,Height above nearest drainage (m),207.52,0.40980935990810397,0.3618989586830139,0.46390673518180847
+Lesser Indian rhino,hand,Height above nearest drainage (m),213.58,0.3938162237405777,0.34682145714759827,0.4461113512516022
+Lesser Indian rhino,hand,Height above nearest drainage (m),219.64,0.37866038680076597,0.33179473876953125,0.4291168451309204
+Lesser Indian rhino,hand,Height above nearest drainage (m),225.71,0.36431884765625,0.31768152117729187,0.41291385889053345
+Lesser Indian rhino,hand,Height above nearest drainage (m),231.77,0.3507660835981369,0.304440438747406,0.3974885046482086
+Lesser Indian rhino,hand,Height above nearest drainage (m),237.83,0.3379748523235321,0.29202979803085327,0.3863358497619629
+Lesser Indian rhino,water,Surface water (% of years),0,0.6625170707702637,0.6448521614074707,0.6856611371040344
+Lesser Indian rhino,water,Surface water (% of years),2.3077,0.6402884304523468,0.6232068538665771,0.6624303460121155
+Lesser Indian rhino,water,Surface water (% of years),4.6154,0.6180301368236542,0.6015917062759399,0.6493616700172424
+Lesser Indian rhino,water,Surface water (% of years),6.9231,0.6010557293891907,0.5843666195869446,0.6383908987045288
+Lesser Indian rhino,water,Surface water (% of years),9.2308,0.6042458653450012,0.5884068608283997,0.6368603706359863
+Lesser Indian rhino,water,Surface water (% of years),11.538,0.6075089335441589,0.5913503766059875,0.6353297829627991
+Lesser Indian rhino,water,Surface water (% of years),13.846,0.6107746183872222,0.5923096537590027,0.6337990760803223
+Lesser Indian rhino,water,Surface water (% of years),16.154,0.6149024486541748,0.594982922077179,0.6371847987174988
+Lesser Indian rhino,water,Surface water (% of years),18.462,0.6198082208633423,0.6019991040229797,0.6425132155418396
+Lesser Indian rhino,water,Surface water (% of years),20.769,0.6247162282466888,0.6082050204277039,0.6478394269943237
+Lesser Indian rhino,water,Surface water (% of years),23.077,0.6306989252567291,0.6139786243438721,0.6534635424613953
+Lesser Indian rhino,water,Surface water (% of years),25.385,0.6429257929325104,0.6277605295181274,0.6647405624389648
+Lesser Indian rhino,water,Surface water (% of years),27.692,0.6564397275447845,0.6421660780906677,0.6784411668777466
+Lesser Indian rhino,water,Surface water (% of years),30,0.6699197292327881,0.6565559506416321,0.6920727491378784
+Lesser Indian rhino,water,Surface water (% of years),32.308,0.6833460330963135,0.6709070801734924,0.7056137323379517
+Lesser Indian rhino,water,Surface water (% of years),34.615,0.6966982901096344,0.6850219368934631,0.7190420031547546
+Lesser Indian rhino,water,Surface water (% of years),36.923,0.7099558174610138,0.6988624930381775,0.7323353886604309
+Lesser Indian rhino,water,Surface water (% of years),39.231,0.7230974853038787,0.712597668170929,0.745471179485321
+Lesser Indian rhino,water,Surface water (% of years),41.538,0.7361019909381866,0.7253909707069397,0.7584269046783447
+Lesser Indian rhino,water,Surface water (% of years),43.846,0.7489479005336761,0.7376660108566284,0.7711800336837769
+Lesser Indian rhino,water,Surface water (% of years),46.154,0.7616137266159058,0.749797523021698,0.7837082743644714
+Lesser Indian rhino,water,Surface water (% of years),48.462,0.7740780889987946,0.7617675065994263,0.7959895730018616
+Lesser Indian rhino,water,Surface water (% of years),50.769,0.7863198101520539,0.7735579609870911,0.8080024719238281
+Lesser Indian rhino,water,Surface water (% of years),53.077,0.7983181595802307,0.7851510643959045,0.8197262287139893
+Lesser Indian rhino,water,Surface water (% of years),55.385,0.8100528299808503,0.7965294122695923,0.8311408162117004
+Lesser Indian rhino,water,Surface water (% of years),57.692,0.8215041816234588,0.8076757788658142,0.8422271609306335
+Lesser Indian rhino,water,Surface water (% of years),60,0.832653385400772,0.8185735940933228,0.8529673218727112
+Lesser Indian rhino,water,Surface water (% of years),62.308,0.8434825599193573,0.8292067646980286,0.863344669342041
+Lesser Indian rhino,water,Surface water (% of years),64.615,0.8539749026298523,0.8395599126815796,0.8733440637588501
+Lesser Indian rhino,water,Surface water (% of years),66.923,0.8641148507595062,0.849618673324585,0.8829518556594849
+Lesser Indian rhino,water,Surface water (% of years),69.231,0.8738881587982178,0.8593692779541016,0.8921560645103455
+Lesser Indian rhino,water,Surface water (% of years),71.538,0.8832822501659393,0.8687734603881836,0.9009467363357544
+Lesser Indian rhino,water,Surface water (% of years),73.846,0.8922860205173493,0.877535343170166,0.9093157649040222
+Lesser Indian rhino,water,Surface water (% of years),76.154,0.9008901596069336,0.8859806656837463,0.9172569513320923
+Lesser Indian rhino,water,Surface water (% of years),78.462,0.9090872049331665,0.8941013216972351,0.924766480922699
+Lesser Indian rhino,water,Surface water (% of years),80.769,0.9168716311454773,0.9018906354904175,0.9318424463272095
+Lesser Indian rhino,water,Surface water (% of years),83.077,0.9242398619651795,0.9093429446220398,0.938485324382782
+Lesser Indian rhino,water,Surface water (% of years),85.385,0.931190413236618,0.9164540767669678,0.9446977376937866
+Lesser Indian rhino,water,Surface water (% of years),87.692,0.937726491689682,0.9232211112976074,0.9505113363265991
+Lesser Indian rhino,water,Surface water (% of years),90,0.9438749253749847,0.9296425580978394,0.9561753869056702
