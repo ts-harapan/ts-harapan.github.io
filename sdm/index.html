@@ -218,6 +218,16 @@ a{color:var(--acc)}
   <p class="note" id="iauc"></p>
   <div class="bars" id="bars"></div>
   <p class="note" style="margin-top:12px" id="inote"></p>
+  <div class="parks" style="margin-top:34px;padding-top:24px;border-top:1px solid var(--line)">
+  <h2 data-t="t21" style="font-size:clamp(20px,2vw,26px)">Java national parks as second-population candidates</h2>
+  <p class="note" style="margin-top:0" data-t="t22">Habitat suitability is only the first screen. Hunter-Ayad et al. (2020) advise judging a release site on habitat plus dispersal and threats. Parks are ranked on three equal-weight criteria: suitable forest inside the park, suitable forest within 10 km around it, and people per km² within 10 km. Ujung Kulon, the current population, is the benchmark and is not ranked.</p>
+  <div class="scroll"><table class="stack rank"><thead><tr><th>#</th><th data-t="t23">National park</th><th data-t="t24">Suitable forest in park (ha)</th><th data-t="t25">Suitable forest within 10 km (ha)</th><th data-t="t26">People per km² within 10 km</th></tr></thead><tbody id="parks"></tbody></table></div>
+  <p class="note" id="pnote" style="margin-top:10px"></p>
+  <h2 data-t="sm1" style="font-size:clamp(20px,2vw,26px);margin-top:30px">Sumatra national parks closest to Ujung Kulon</h2>
+  <p class="note" style="margin-top:0" data-t="sm2">Sumatra lies across the Sunda Strait from Ujung Kulon. Only parks within 500 km are kept, ranked on the same three equal-weight criteria and the same suitability map. Sumatra has no current Javan rhino population, so there is no benchmark park.</p>
+  <div class="scroll"><table class="stack rank"><thead><tr><th>#</th><th data-t="t23">National park</th><th data-t="t24">Suitable forest in park (ha)</th><th data-t="t25">Suitable forest within 10 km (ha)</th><th data-t="t26">People per km² within 10 km</th><th data-t="sm3">Distance to Ujung Kulon (km)</th></tr></thead><tbody id="parksS"></tbody></table></div>
+  <p class="note" id="pnoteS" style="margin-top:10px"></p>
+  </div>
  </div>
  <div class="prec">
   <div class="lab" data-t="rc1">Response curves</div>
@@ -227,12 +237,6 @@ a{color:var(--acc)}
  </div>
 </div></section>
 
-<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
-<h2 data-t="t21">Java national parks as second-population candidates</h2>
-<p class="note" style="margin-top:0" data-t="t22">Habitat suitability is only the first screen. Hunter-Ayad et al. (2020) advise judging a release site on habitat plus dispersal and threats. Parks are ranked on three equal-weight criteria: suitable forest inside the park, suitable forest within 10 km around it, and people per km² within 10 km. Ujung Kulon, the current population, is the benchmark and is not ranked.</p>
-<div class="scroll"><table class="stack rank"><thead><tr><th>#</th><th data-t="t23">National park</th><th data-t="t24">Suitable forest in park (ha)</th><th data-t="t25">Suitable forest within 10 km (ha)</th><th data-t="t26">People per km² within 10 km</th></tr></thead><tbody id="parks"></tbody></table></div>
-<p class="note" id="pnote" style="margin-top:10px"></p>
-</div></section>
 
 <section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
  <div><h2 data-t="t31">Limits</h2>
@@ -256,7 +260,7 @@ a{color:var(--acc)}
 </main>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-<script>window.I18N={"title":"Kesesuaian habitat badak jawa","t0":"← Kembali ke Halaman Utama","t1":"Kesesuaian habitat badak jawa","t3":"Tiga model regional","t4":"AUC: 0.7–0.8 = Cukup; 0,8–0,9 = Baik; 0,9–1,0 = Sangat baik","t5":"Peta kesesuaian badak jawa dan tutupan lahan historis","t6":"Gulir atau pakai +/− untuk zoom, seret untuk menggeser. Sel merah mirip dengan iklim, medan dan air tempat catatan lama. Pakai menu Peta di atas peta untuk mengganti kesesuaian dengan tutupan lahan historis (1880 atau 1920) dan melihat hutan tempat catatan itu berasal. Ini kesesuaian relatif, bukan jumlah badak dan bukan mutu habitat.","t7":"Kelompok","t8":"Opasitas kesesuaian","lc1":"Peta","pa1":"Kawasan lindung","pa2":"Jawa","pa3":"Sumatra","lc4":"Tutupan lahan historis","lc2":"Di mana hutan pada tahun 1800-an dan awal 1900-an? Pilih lapisan untuk menggambarnya di bawah catatan.","lc3":"Tampilkan lapisan kesesuaian","t9":"Tampilkan catatan","t10":"Kesesuaian","t11":"rendah","t12":"tinggi","n1":"Badak jawa Sunda <i class=\"sci\">(Rhinoceros sondaicus sondaicus)</i>","n2":"Badak jawa Vietnam <i class=\"sci\">(Rhinoceros sondaicus annamiticus)</i>","n3":"Badak India kecil <i class=\"sci\">(Rhinoceros sondaicus inermis)</i>","n4":"Catatan masa kini, Ujung Kulon","t13":"Simbol putih adalah catatan sejarah, dijarangkan satu per sel 5 km. Titik merah adalah keberadaan saat ini, Ujung Kulon. Tanjung Morawa, tepat di luar Medan, menandai dua badak jawa yang ditembak di sana pada 1883 (arahkan kursor ke simbol).","t14":"Apa yang menggerakkan model","t15":"Setiap prediktor dilepas satu per satu dan model diuji ulang. Persentase adalah bagian dari total penurunan AUC yang disebabkan prediktor itu. Prediktor yang tidak menambah apa pun bernilai 0%. Bagian di bawah sekitar 10% masih dalam derau uji.","rc1":"Kurva respons","rc2":"Perubahan kesesuaian sepanjang satu prediktor, sementara prediktor lain ditahan pada rerata di sel catatan. Tiga prediktor yang paling besar sumbangannya ditampilkan. Pita bayangan = rentang 10 model.","t21":"Taman nasional di Jawa sebagai calon populasi kedua","t22":"Kesesuaian habitat hanya saringan pertama. Hunter-Ayad dkk. (2020) menyarankan menilai lokasi pelepasan dari habitat ditambah penyebaran dan ancaman. Taman diurutkan dengan tiga kriteria berbobot sama: hutan sesuai di dalam taman, hutan sesuai dalam 10 km di sekelilingnya, dan jiwa per km² dalam 10 km. Ujung Kulon, populasi saat ini, menjadi pembanding dan tidak diurutkan.","t23":"Taman nasional","t24":"Hutan sesuai di dalam taman (ha)","t25":"Hutan sesuai dalam 10 km (ha)","t26":"Jiwa per km² dalam 10 km","t31":"Batasan","t32":"Kesesuaian bukan mutu habitat atau kepadatan badak. Sebagian besar catatan bersifat historis, kebanyakan dari abad ke-19 dan awal abad ke-20, sehingga peta menunjukkan tempat badak tercatat pada masa lalu, bukan tempat mereka hidup sekarang. Catatan lama badak jawa mengumpul di dataran tinggi Jawa Barat, sehingga wilayah pegunungan diuntungkan. Sumatra hanya punya 3 catatan Sunda, jadi skornya tidak pasti. Taman seluas sekitar 2.500 ha hanyalah satu sel model, sehingga peringkat taman kecil nyaris seri. Hutan berasal dari tutupan pohon Hansen (60%+ tahun 2000, tanpa kehilangan sampai 2023) dan dipakai hanya setelah pemodelan.","t33":"Sumber","s2":"Catatan badak: Granger dkk. 2026 dalam Data S1A dan Whitten dkk. 1997.","s7":"Richards J.F. & Flint E.P. 1994. Historic Land Use and Carbon Estimates for South and Southeast Asia, 1880–1980. ORNL/CDIAC NDP-046. doi:10.3334/CDIAC/LUE.NDP046. Garis zona sesuai hasil ekspor Earth Engine, disederhanakan sekitar 4 km pada rekonstruksi asli.","s6":"Model dijalankan di Google Earth Engine. Garis daratan: LSIB Departemen Luar Negeri AS (domain publik).","x0":"Juga di situs ini","x1":"Hanya sekitar 50–100 badak jawa yang tersisa, semuanya di taman ini. Bandingkan bagaimana perlindungan, pemulihan habitat, dan penangkaran dapat membantu pemulihannya.","x2":"Jelajahi simulasi pemulihan →"};</script>
+<script>window.I18N={"title":"Kesesuaian habitat badak jawa","sm1":"Taman nasional Sumatra terdekat dari Ujung Kulon","sm2":"Sumatra berada di seberang Selat Sunda dari Ujung Kulon. Hanya taman dalam jarak 500 km yang disertakan, dengan tiga kriteria berbobot sama dan peta kesesuaian yang sama. Sumatra tidak punya populasi badak jawa saat ini, sehingga tidak ada taman pembanding.","sm3":"Jarak ke Ujung Kulon (km)","t0":"← Kembali ke Halaman Utama","t1":"Kesesuaian habitat badak jawa","t3":"Tiga model regional","t4":"AUC: 0.7–0.8 = Cukup; 0,8–0,9 = Baik; 0,9–1,0 = Sangat baik","t5":"Peta kesesuaian badak jawa dan tutupan lahan historis","t6":"Gulir atau pakai +/− untuk zoom, seret untuk menggeser. Sel merah mirip dengan iklim, medan dan air tempat catatan lama. Pakai menu Peta di atas peta untuk mengganti kesesuaian dengan tutupan lahan historis (1880 atau 1920) dan melihat hutan tempat catatan itu berasal. Ini kesesuaian relatif, bukan jumlah badak dan bukan mutu habitat.","t7":"Kelompok","t8":"Opasitas kesesuaian","lc1":"Peta","pa1":"Kawasan lindung","pa2":"Jawa","pa3":"Sumatra","lc4":"Tutupan lahan historis","lc2":"Di mana hutan pada tahun 1800-an dan awal 1900-an? Pilih lapisan untuk menggambarnya di bawah catatan.","lc3":"Tampilkan lapisan kesesuaian","t9":"Tampilkan catatan","t10":"Kesesuaian","t11":"rendah","t12":"tinggi","n1":"Badak jawa Sunda <i class=\"sci\">(Rhinoceros sondaicus sondaicus)</i>","n2":"Badak jawa Vietnam <i class=\"sci\">(Rhinoceros sondaicus annamiticus)</i>","n3":"Badak India kecil <i class=\"sci\">(Rhinoceros sondaicus inermis)</i>","n4":"Catatan masa kini, Ujung Kulon","t13":"Simbol putih adalah catatan sejarah, dijarangkan satu per sel 5 km. Titik merah adalah keberadaan saat ini, Ujung Kulon. Tanjung Morawa, tepat di luar Medan, menandai dua badak jawa yang ditembak di sana pada 1883 (arahkan kursor ke simbol).","t14":"Apa yang menggerakkan model","t15":"Setiap prediktor dilepas satu per satu dan model diuji ulang. Persentase adalah bagian dari total penurunan AUC yang disebabkan prediktor itu. Prediktor yang tidak menambah apa pun bernilai 0%. Bagian di bawah sekitar 10% masih dalam derau uji.","rc1":"Kurva respons","rc2":"Perubahan kesesuaian sepanjang satu prediktor, sementara prediktor lain ditahan pada rerata di sel catatan. Tiga prediktor yang paling besar sumbangannya ditampilkan. Pita bayangan = rentang 10 model.","t21":"Taman nasional di Jawa sebagai calon populasi kedua","t22":"Kesesuaian habitat hanya saringan pertama. Hunter-Ayad dkk. (2020) menyarankan menilai lokasi pelepasan dari habitat ditambah penyebaran dan ancaman. Taman diurutkan dengan tiga kriteria berbobot sama: hutan sesuai di dalam taman, hutan sesuai dalam 10 km di sekelilingnya, dan jiwa per km² dalam 10 km. Ujung Kulon, populasi saat ini, menjadi pembanding dan tidak diurutkan.","t23":"Taman nasional","t24":"Hutan sesuai di dalam taman (ha)","t25":"Hutan sesuai dalam 10 km (ha)","t26":"Jiwa per km² dalam 10 km","t31":"Batasan","t32":"Kesesuaian bukan mutu habitat atau kepadatan badak. Sebagian besar catatan bersifat historis, kebanyakan dari abad ke-19 dan awal abad ke-20, sehingga peta menunjukkan tempat badak tercatat pada masa lalu, bukan tempat mereka hidup sekarang. Catatan lama badak jawa mengumpul di dataran tinggi Jawa Barat, sehingga wilayah pegunungan diuntungkan. Sumatra hanya punya 3 catatan Sunda, jadi skornya tidak pasti. Taman seluas sekitar 2.500 ha hanyalah satu sel model, sehingga peringkat taman kecil nyaris seri. Hutan berasal dari tutupan pohon Hansen (60%+ tahun 2000, tanpa kehilangan sampai 2023) dan dipakai hanya setelah pemodelan.","t33":"Sumber","s2":"Catatan badak: Granger dkk. 2026 dalam Data S1A dan Whitten dkk. 1997.","s7":"Richards J.F. & Flint E.P. 1994. Historic Land Use and Carbon Estimates for South and Southeast Asia, 1880–1980. ORNL/CDIAC NDP-046. doi:10.3334/CDIAC/LUE.NDP046. Garis zona sesuai hasil ekspor Earth Engine, disederhanakan sekitar 4 km pada rekonstruksi asli.","s6":"Model dijalankan di Google Earth Engine. Garis daratan: LSIB Departemen Luar Negeri AS (domain publik).","x0":"Juga di situs ini","x1":"Hanya sekitar 50–100 badak jawa yang tersisa, semuanya di taman ini. Bandingkan bagaimana perlindungan, pemulihan habitat, dan penangkaran dapat membantu pemulihannya.","x2":"Jelajahi simulasi pemulihan →"};</script>
 
 <script>
 /* ============ DATA: replace the items marked PLACEHOLDER after the final run ============ */
@@ -296,13 +300,18 @@ const DATA={
    {v:'bio15',d:['Rainfall seasonality','Musiman curah hujan'],pct:0,val:'',u:'%'},
    {v:'water',d:['Surface-water occurrence','Keberadaan air permukaan'],pct:0,val:'',u:'%'}]}},
  // PLACEHOLDER: top-5 table from the legend, values in ha (the page shows the top 3)
- parks:[
-  {n:'Gunung Ciremai',s:9143,r:14000,p:1118},
+ // From javan_rhino_sundaic_PA_screening.csv (Sundaic model), ha; ranked on three equal-weight ranks. Page shows the top 3 of each island
+ parks:[{n:'Gunung Ciremai',s:9143,r:14000,p:1118},
   {n:'Gunung Halimun - Salak',s:6045,r:41022,p:1272},
   {n:'Gunung Merbabu',s:2263,r:8716,p:1215},
   {n:'Baluran',s:1627,r:0,p:434},
-  {n:'Gunung Gede - Pangrango',s:1888,r:320,p:1298}],
- bench:{n:'Ujung Kulon',s:19832,r:0,p:460},
+  {n:'Gunung Gede - Pangrango',s:1888,r:320,p:1298},
+  {n:'Gunung Merapi',s:1489,r:4627,p:1369}],
+ // Sumatra parks within 500 km of Ujung Kulon (nearest edge to nearest edge, from the protected-area outlines on this page), ranked among themselves; Bukit Barisan Selatan removed (only 4,420 ha suitable forest)
+ parksS:[{n:'Kerinci Seblat',s:245840,r:49338,p:83,d:441},
+  {n:'Sembilang',s:21986,r:7107,p:64,d:475},
+  {n:'Way Kambas',s:20696,r:1837,p:285,d:163}],
+ bench:{n:'Ujung Kulon',s:19832,r:5171,p:460},
  topn:3
 };
 /* ============ end DATA ============ */
@@ -496,15 +505,21 @@ function parks(){
  `<tr class="hot"><td>·</td><td data-l="${T('National park','Taman nasional')}">${DATA.bench.n} <span class="flag">${T('(current population, benchmark)','(populasi saat ini, pembanding)')}</span></td><td class="num" data-l="${T('Suitable forest in park (ha)','Hutan sesuai di taman (ha)')}">${fmt(DATA.bench.s)}</td><td class="num">${fmt(DATA.bench.r)}</td><td class="num">${fmt(DATA.bench.p)}</td></tr>`;
  $('pnote').innerHTML=T('Suitable forest = forest today with suitability above 0.8. Ranking is the average of three ranks (equal weights). The table shows the top '+DATA.topn+' of '+DATA.parks.length+' parks that scored.','Hutan sesuai = hutan saat ini dengan kesesuaian di atas 0,8. Peringkat adalah rerata tiga peringkat (bobot sama). Tabel menampilkan '+DATA.topn+' teratas dari '+DATA.parks.length+' taman yang mendapat skor.')}
 
+function parksS(){
+ const P=(DATA.parksS||[]);
+ $('parksS').innerHTML=P.length?P.map((p,i)=>{const small=p.s<2500;
+  return `<tr><td class="num" data-l="#">${i+1}</td><td data-l="${T('National park','Taman nasional')}">${p.n}${small?' <span class="flag">'+T('[about one model cell]','[sekitar satu sel model]')+'</span>':''}</td><td class="num" data-l="${T('Suitable forest in park (ha)','Hutan sesuai di taman (ha)')}">${fmt(p.s)}</td><td class="num" data-l="${T('Within 10 km (ha)','Dalam 10 km (ha)')}">${fmt(p.r)}</td><td class="num" data-l="${T('People per km²','Orang per km²')}">${fmt(p.p)}</td><td class="num" data-l="${T('Distance to Ujung Kulon (km)','Jarak ke Ujung Kulon (km)')}">${p.d}</td></tr>`}).join(''):`<tr><td colspan="6">${T('Results will be added after the next model run.','Hasil akan ditambahkan setelah model dijalankan lagi.')}</td></tr>`;
+ $('pnoteS').innerHTML=P.length?T('Sumatra parks with suitable forest and within 500 km of Ujung Kulon, ranked among themselves. Bukit Barisan Selatan (86 km away) is left out because it holds only 4,420 ha of suitable forest, far less than the others. Distance is from the nearest edge of each park.','Taman Sumatra dengan hutan sesuai dan berjarak kurang dari 500 km dari Ujung Kulon, diberi peringkat di antara mereka. Bukit Barisan Selatan (86 km) tidak disertakan karena hutan sesuainya hanya 4.420 ha, jauh lebih sedikit dari yang lain. Jarak dihitung dari tepi terdekat tiap taman.'):'';}
+
 /* ---- language ---- */
 const EN={};document.querySelectorAll('[data-t]').forEach(el=>EN[el.dataset.t]=el.innerHTML);
 function setLang(l){LANG=l;try{localStorage.setItem('jrLang',l)}catch(e){}
  document.documentElement.lang=l;document.title=l==='id'?window.I18N.title:EN.title;
  document.querySelectorAll('[data-t]').forEach(el=>{const k=el.dataset.t;if(k==='title')return;el.innerHTML=l==='id'?(window.I18N[k]||EN[k]):EN[k]});
  const lb=$('langbtn');lb.innerHTML=l==='id'?'<span class="lf">English</span><span class="ls">English</span>':'<span class="lf">Bahasa Indonesia</span><span class="ls">Bahasa</span>';lb.lang=l==='id'?'en':'id';
- cards();segs();imp();parks();mapMsg();lcUI();lcBuild()}
+ cards();segs();imp();parks();parksS();mapMsg();lcUI();lcBuild()}
 $('langbtn').addEventListener('click',()=>setLang(LANG==='id'?'en':'id'));
-cards();imp();parks();lcUI();
+cards();imp();parks();parksS();lcUI();
 if(LANG==='id')setLang('id');
 /* ---- loader: the maps are shown only after the three images are ready and a short run-through has played ---- */
 (function(){
