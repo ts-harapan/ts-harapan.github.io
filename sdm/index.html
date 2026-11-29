@@ -128,9 +128,16 @@ a{color:var(--acc)}
 .seg button .sci{font-size:.82em;color:inherit;opacity:.75}
 .card .lab .sci{text-transform:none;letter-spacing:0}
 .mapmsg{font:13px "Space Mono",monospace;color:var(--acc);min-height:1.4em}
+.cres{margin:0 0 14px;padding:10px 12px;border-left:3px solid var(--acc);background:#0f130f;border-radius:0 8px 8px 0;font-size:14px;line-height:1.5}
 .curves{display:grid;gap:14px}
 .curve{background:#0f130f;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .curve h4{margin:0;font:600 14px/1.3 Inter,sans-serif;color:var(--ink)}.curve h4 small{display:block;font-weight:400;color:var(--mute);font-size:12px}
+.curve.anim .ln{stroke-dasharray:1;stroke-dashoffset:1}
+.curve.anim .bd{clip-path:inset(0 100% 0 0)}
+.curve.anim.go .ln{animation:cdraw 1.8s cubic-bezier(.45,.05,.3,1) forwards}
+.curve.anim.go .bd{animation:creveal 1.8s cubic-bezier(.45,.05,.3,1) forwards}
+@keyframes cdraw{to{stroke-dashoffset:0}}
+@keyframes creveal{to{clip-path:inset(0 0 0 0)}}
 .curve .cdef{margin:6px 0 0;font-size:12px;line-height:1.4;color:var(--mute)}
 .curve svg{display:block;width:100%;height:auto;margin-top:6px}
 .curve text{font:11px "Space Mono",monospace;fill:#aab0a2}
@@ -214,7 +221,8 @@ a{color:var(--acc)}
  </div>
  <div class="prec">
   <div class="lab" data-t="rc1">Response curves</div>
-  <p class="note" style="margin:8px 0 12px" data-t="rc2">How suitability changes along one predictor while the others are held at their average at the records. Only the predictors that together carry about 60% or more of the model are shown. Shaded band = range across 10 models.</p>
+  <p class="note" style="margin:8px 0 12px" data-t="rc2">How suitability changes along one predictor while the others are held at their average at the records. The three predictors that contribute most are shown. Shaded band = range across 10 models.</p>
+  <p class="cres" id="curres"></p>
   <div class="curves" id="curves"></div>
  </div>
 </div></section>
@@ -248,7 +256,7 @@ a{color:var(--acc)}
 </main>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-<script>window.I18N={"title":"Kesesuaian habitat badak jawa","t0":"← Kembali ke Halaman Utama","t1":"Kesesuaian habitat badak jawa","t3":"Tiga model regional","t4":"AUC: 0.7–0.8 = Cukup; 0,8–0,9 = Baik; 0,9–1,0 = Sangat baik","t5":"Peta kesesuaian badak jawa dan tutupan lahan historis","t6":"Gulir atau pakai +/− untuk zoom, seret untuk menggeser. Sel merah mirip dengan iklim, medan dan air tempat catatan lama. Pakai menu Peta di atas peta untuk mengganti kesesuaian dengan tutupan lahan historis (1880 atau 1920) dan melihat hutan tempat catatan itu berasal. Ini kesesuaian relatif, bukan jumlah badak dan bukan mutu habitat.","t7":"Kelompok","t8":"Opasitas kesesuaian","lc1":"Peta","pa1":"Kawasan lindung","pa2":"Jawa","pa3":"Sumatra","lc4":"Tutupan lahan historis","lc2":"Di mana hutan pada tahun 1800-an dan awal 1900-an? Pilih lapisan untuk menggambarnya di bawah catatan.","lc3":"Tampilkan lapisan kesesuaian","t9":"Tampilkan catatan","t10":"Kesesuaian","t11":"rendah","t12":"tinggi","n1":"Badak jawa Sunda <i class=\"sci\">(Rhinoceros sondaicus sondaicus)</i>","n2":"Badak jawa Vietnam <i class=\"sci\">(Rhinoceros sondaicus annamiticus)</i>","n3":"Badak India kecil <i class=\"sci\">(Rhinoceros sondaicus inermis)</i>","n4":"Catatan masa kini, Ujung Kulon","t13":"Simbol putih adalah catatan sejarah, dijarangkan satu per sel 5 km. Titik merah adalah keberadaan saat ini, Ujung Kulon. Tanjung Morawa, tepat di luar Medan, menandai dua badak jawa yang ditembak di sana pada 1883 (arahkan kursor ke simbol).","t14":"Apa yang menggerakkan model","t15":"Setiap prediktor dilepas satu per satu dan model diuji ulang. Persentase adalah bagian dari total penurunan AUC yang disebabkan prediktor itu. Prediktor yang tidak menambah apa pun bernilai 0%. Bagian di bawah sekitar 10% masih dalam derau uji.","rc1":"Kurva respons","rc2":"Perubahan kesesuaian sepanjang satu prediktor, sementara prediktor lain ditahan pada rerata di sel catatan. Hanya prediktor yang bersama-sama menyumbang sekitar 60% atau lebih dari model yang ditampilkan. Pita bayangan = rentang 10 model.","t21":"Taman nasional di Jawa sebagai calon populasi kedua","t22":"Kesesuaian habitat hanya saringan pertama. Hunter-Ayad dkk. (2020) menyarankan menilai lokasi pelepasan dari habitat ditambah penyebaran dan ancaman. Taman diurutkan dengan tiga kriteria berbobot sama: hutan sesuai di dalam taman, hutan sesuai dalam 10 km di sekelilingnya, dan jiwa per km² dalam 10 km. Ujung Kulon, populasi saat ini, menjadi pembanding dan tidak diurutkan.","t23":"Taman nasional","t24":"Hutan sesuai di dalam taman (ha)","t25":"Hutan sesuai dalam 10 km (ha)","t26":"Jiwa per km² dalam 10 km","t31":"Batasan","t32":"Kesesuaian bukan mutu habitat atau kepadatan badak. Sebagian besar catatan bersifat historis, kebanyakan dari abad ke-19 dan awal abad ke-20, sehingga peta menunjukkan tempat badak tercatat pada masa lalu, bukan tempat mereka hidup sekarang. Catatan lama badak jawa mengumpul di dataran tinggi Jawa Barat, sehingga wilayah pegunungan diuntungkan. Sumatra hanya punya 3 catatan Sunda, jadi skornya tidak pasti. Taman seluas sekitar 2.500 ha hanyalah satu sel model, sehingga peringkat taman kecil nyaris seri. Hutan berasal dari tutupan pohon Hansen (60%+ tahun 2000, tanpa kehilangan sampai 2023) dan dipakai hanya setelah pemodelan.","t33":"Sumber","s2":"Catatan badak: Granger dkk. 2026 dalam Data S1A dan Whitten dkk. 1997.","s7":"Richards J.F. & Flint E.P. 1994. Historic Land Use and Carbon Estimates for South and Southeast Asia, 1880–1980. ORNL/CDIAC NDP-046. doi:10.3334/CDIAC/LUE.NDP046. Garis zona sesuai hasil ekspor Earth Engine, disederhanakan sekitar 4 km pada rekonstruksi asli.","s6":"Model dijalankan di Google Earth Engine. Garis daratan: LSIB Departemen Luar Negeri AS (domain publik).","x0":"Juga di situs ini","x1":"Hanya sekitar 50–100 badak jawa yang tersisa, semuanya di taman ini. Bandingkan bagaimana perlindungan, pemulihan habitat, dan penangkaran dapat membantu pemulihannya.","x2":"Jelajahi simulasi pemulihan →"};</script>
+<script>window.I18N={"title":"Kesesuaian habitat badak jawa","t0":"← Kembali ke Halaman Utama","t1":"Kesesuaian habitat badak jawa","t3":"Tiga model regional","t4":"AUC: 0.7–0.8 = Cukup; 0,8–0,9 = Baik; 0,9–1,0 = Sangat baik","t5":"Peta kesesuaian badak jawa dan tutupan lahan historis","t6":"Gulir atau pakai +/− untuk zoom, seret untuk menggeser. Sel merah mirip dengan iklim, medan dan air tempat catatan lama. Pakai menu Peta di atas peta untuk mengganti kesesuaian dengan tutupan lahan historis (1880 atau 1920) dan melihat hutan tempat catatan itu berasal. Ini kesesuaian relatif, bukan jumlah badak dan bukan mutu habitat.","t7":"Kelompok","t8":"Opasitas kesesuaian","lc1":"Peta","pa1":"Kawasan lindung","pa2":"Jawa","pa3":"Sumatra","lc4":"Tutupan lahan historis","lc2":"Di mana hutan pada tahun 1800-an dan awal 1900-an? Pilih lapisan untuk menggambarnya di bawah catatan.","lc3":"Tampilkan lapisan kesesuaian","t9":"Tampilkan catatan","t10":"Kesesuaian","t11":"rendah","t12":"tinggi","n1":"Badak jawa Sunda <i class=\"sci\">(Rhinoceros sondaicus sondaicus)</i>","n2":"Badak jawa Vietnam <i class=\"sci\">(Rhinoceros sondaicus annamiticus)</i>","n3":"Badak India kecil <i class=\"sci\">(Rhinoceros sondaicus inermis)</i>","n4":"Catatan masa kini, Ujung Kulon","t13":"Simbol putih adalah catatan sejarah, dijarangkan satu per sel 5 km. Titik merah adalah keberadaan saat ini, Ujung Kulon. Tanjung Morawa, tepat di luar Medan, menandai dua badak jawa yang ditembak di sana pada 1883 (arahkan kursor ke simbol).","t14":"Apa yang menggerakkan model","t15":"Setiap prediktor dilepas satu per satu dan model diuji ulang. Persentase adalah bagian dari total penurunan AUC yang disebabkan prediktor itu. Prediktor yang tidak menambah apa pun bernilai 0%. Bagian di bawah sekitar 10% masih dalam derau uji.","rc1":"Kurva respons","rc2":"Perubahan kesesuaian sepanjang satu prediktor, sementara prediktor lain ditahan pada rerata di sel catatan. Tiga prediktor yang paling besar sumbangannya ditampilkan. Pita bayangan = rentang 10 model.","t21":"Taman nasional di Jawa sebagai calon populasi kedua","t22":"Kesesuaian habitat hanya saringan pertama. Hunter-Ayad dkk. (2020) menyarankan menilai lokasi pelepasan dari habitat ditambah penyebaran dan ancaman. Taman diurutkan dengan tiga kriteria berbobot sama: hutan sesuai di dalam taman, hutan sesuai dalam 10 km di sekelilingnya, dan jiwa per km² dalam 10 km. Ujung Kulon, populasi saat ini, menjadi pembanding dan tidak diurutkan.","t23":"Taman nasional","t24":"Hutan sesuai di dalam taman (ha)","t25":"Hutan sesuai dalam 10 km (ha)","t26":"Jiwa per km² dalam 10 km","t31":"Batasan","t32":"Kesesuaian bukan mutu habitat atau kepadatan badak. Sebagian besar catatan bersifat historis, kebanyakan dari abad ke-19 dan awal abad ke-20, sehingga peta menunjukkan tempat badak tercatat pada masa lalu, bukan tempat mereka hidup sekarang. Catatan lama badak jawa mengumpul di dataran tinggi Jawa Barat, sehingga wilayah pegunungan diuntungkan. Sumatra hanya punya 3 catatan Sunda, jadi skornya tidak pasti. Taman seluas sekitar 2.500 ha hanyalah satu sel model, sehingga peringkat taman kecil nyaris seri. Hutan berasal dari tutupan pohon Hansen (60%+ tahun 2000, tanpa kehilangan sampai 2023) dan dipakai hanya setelah pemodelan.","t33":"Sumber","s2":"Catatan badak: Granger dkk. 2026 dalam Data S1A dan Whitten dkk. 1997.","s7":"Richards J.F. & Flint E.P. 1994. Historic Land Use and Carbon Estimates for South and Southeast Asia, 1880–1980. ORNL/CDIAC NDP-046. doi:10.3334/CDIAC/LUE.NDP046. Garis zona sesuai hasil ekspor Earth Engine, disederhanakan sekitar 4 km pada rekonstruksi asli.","s6":"Model dijalankan di Google Earth Engine. Garis daratan: LSIB Departemen Luar Negeri AS (domain publik).","x0":"Juga di situs ini","x1":"Hanya sekitar 50–100 badak jawa yang tersisa, semuanya di taman ini. Bandingkan bagaimana perlindungan, pemulihan habitat, dan penangkaran dapat membantu pemulihannya.","x2":"Jelajahi simulasi pemulihan →"};</script>
 
 <script>
 /* ============ DATA: replace the items marked PLACEHOLDER after the final run ============ */
@@ -408,7 +416,7 @@ function segs(){
 if($('gseg')){$('gseg').innerHTML=`<button type="button" data-k="all" aria-pressed="${GROUP==='all'}">${T('All three groups','Ketiga kelompok')}</button>`+KEYS.map(k=>`<button type="button" data-k="${k}" aria-pressed="${k===GROUP}">${SYMS[k]} ${nm(k,true)}</button>`).join('');
  $('gseg').querySelectorAll('button').forEach(b=>b.onclick=()=>{GROUP=b.dataset.k;showGroup()});}
  $('iseg').innerHTML=KEYS.map(k=>`<button type="button" data-k="${k}" aria-pressed="${k===IGROUP}">${SYMS[k]} ${nm(k,true)}</button>`).join('');
- $('iseg').querySelectorAll('button').forEach(b=>b.onclick=()=>{IGROUP=b.dataset.k;imp()})}
+ $('iseg').querySelectorAll('button').forEach(b=>b.onclick=()=>{IGROUP=b.dataset.k;ANIMNEXT=true;imp()})}
 document.querySelectorAll('.sym-key input').forEach(c=>c.onchange=()=>{SHOW[c.dataset.sk]=c.checked;if(c.dataset.sk==='pa')document.querySelectorAll('.pasub').forEach(x=>{x.disabled=!c.checked;x.parentNode.style.opacity=c.checked?1:.45});applyLayers()});
 $('op').oninput=()=>(GROUP==='all'?KEYS:[GROUP]).forEach(k=>overlays[k].setOpacity($('op').value/100));
 
@@ -436,18 +444,49 @@ const DEF={bio04:['BIO4: how much the monthly mean temperature varies through th
  bio19:['BIO19: rainfall of the coldest quarter, the total over the three consecutive months with the lowest mean temperature at each location.','BIO19: curah hujan kuartal terdingin, yaitu total tiga bulan berurutan dengan suhu rerata terendah di tiap lokasi.'],
  hand:['Height above the nearest drainage (MERIT Hydro): how far a cell sits above the closest stream channel.','Tinggi di atas drainase terdekat (MERIT Hydro): seberapa tinggi sebuah sel di atas alur sungai terdekat.'],
  water:['Surface water (JRC): the share of years in which the cell held water.','Air permukaan (JRC): persentase tahun ketika sel itu berair.']};
+const CURRES={
+ sun:['Sundaic Javan rhinos are associated with near-equatorial lowland conditions, where it is warm all year with almost no cool season. The climate is rainy with a short, mild dry spell, not a harsh dry season. Mild seasonality is the kind of climate where forest openings, regrowth and river-edge vegetation can persist.','Badak jawa Sunda berkaitan dengan kondisi dataran rendah dekat khatulistiwa, yang hangat sepanjang tahun dengan hampir tanpa musim dingin. Iklimnya basah dengan musim kering pendek dan ringan, bukan musim kering yang keras. Musiman yang ringan adalah iklim tempat bukaan hutan, regenerasi, dan vegetasi tepi sungai dapat bertahan.'],
+ ich:['Suitability is highest where temperature seasonality is low (about 1 °C, with a second peak near 3 °C) and the driest month gets about 12–15 mm of rain; it declines as the driest month becomes wetter.','Kesesuaian tertinggi di tempat dengan musiman suhu rendah (sekitar 1 °C, dengan puncak kedua dekat 3 °C) dan bulan terkering menerima sekitar 12–15 mm hujan; kesesuaian menurun ketika bulan terkering makin basah.'],
+ ind:['Suitability stays high (about 0.7–0.8) across low to moderate temperature seasonality (about 1–3.5 °C) and drops sharply above about 3.5 °C.','Kesesuaian tetap tinggi (sekitar 0,7–0,8) pada musiman suhu rendah hingga sedang (sekitar 1–3,5 °C) dan turun tajam di atas sekitar 3,5 °C.']};
+let ANIMNEXT=true;   // the curves animate once on page load and once after each change of group, never otherwise
+const REDUCED=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+const smooth=a=>a.map((v,i)=>i===0||i===a.length-1?v:(a[i-1]+2*v+a[i+1])/4);   // one light [1 2 1] pass, ends kept
+function spl(p,cont){   // Catmull-Rom spline through the points, written as cubic Beziers
+ let d=(cont?'L':'M')+p[0][0].toFixed(1)+' '+p[0][1].toFixed(1);
+ for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],c=p[i+1],e=p[i+2]||c;
+  d+='C'+(b[0]+(c[0]-a[0])/6).toFixed(1)+' '+(b[1]+(c[1]-a[1])/6).toFixed(1)+' '+(c[0]-(e[0]-b[0])/6).toFixed(1)+' '+(c[1]-(e[1]-b[1])/6).toFixed(1)+' '+c[0].toFixed(1)+' '+c[1].toFixed(1)}
+ return d}
+let curveIO=null,CSESS=0;
 function curves(){
+ if(CURRES[IGROUP])$('curres').innerHTML='<b>'+T('Result','Hasil')+'.</b> '+T(CURRES[IGROUP][0],CURRES[IGROUP][1]);
  const d=DATA.imp[IGROUP],cv=DATA.curves[IGROUP];if(!d||!cv){$('curves').innerHTML='';return}
- let cum=0,pick=[];for(const r of d.rows){if(cum>=60)break;pick.push(r);cum+=r.pct}
+ const pick=d.rows.slice(0,3);   // the three predictors that contribute most
+ const anim=ANIMNEXT&&!REDUCED;
  $('curves').innerHTML=pick.map(r=>{const c=cv[r.v];if(!c)return '';
   const W=320,H=190,L=38,R=10,Tp=10,B=40,pw=W-L-R,ph=H-Tp-B,x0=c.x[0],x1=c.x[c.x.length-1];
   const X=v=>L+(v-x0)/(x1-x0)*pw,Y=v=>Tp+(1-v)*ph;
-  const band=c.x.map((x,i)=>X(x).toFixed(1)+','+Y(c.hi[i]).toFixed(1)).join(' ')+' '+c.x.map((x,i)=>[X(x).toFixed(1),Y(c.lo[i]).toFixed(1)]).reverse().map(p=>p.join(',')).join(' ');
-  const line=c.x.map((x,i)=>X(x).toFixed(1)+','+Y(c.m[i]).toFixed(1)).join(' ');
+  const sm=smooth(c.m),sh=smooth(c.hi),sl=smooth(c.lo);
+  const pt=(arr)=>c.x.map((x,i)=>[X(x),Y(arr[i])]);
+  const band=spl(pt(sh))+spl(pt(sl).reverse(),true)+'Z';
+  const line=spl(pt(sm));   // drawn from the left-hand end, so the animation runs left to right
   const u=XU[r.v]||['',0],fx=v=>u[1]?v.toFixed(1):Math.round(v);
   const yt=[0,.5,1].map(v=>`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#2b2f2b"/><text x="${L-5}" y="${Y(v)+4}" text-anchor="end">${v}</text>`).join('');
   const xt=[0,.5,1].map(f=>{const v=x0+(x1-x0)*f;return `<text x="${X(v)}" y="${H-Tp-14}" text-anchor="${f===0?'start':f===1?'end':'middle'}">${fx(v)}</text>`}).join('');
-  return `<div class="curve"><h4>${r.v} · ${r.pct}% <small>${T(r.d[0],r.d[1])}</small></h4>${DEF[r.v]?`<p class="cdef">${T(DEF[r.v][0],DEF[r.v][1])}</p>`:''}<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${r.v} ${T('response curve','kurva respons')}">${yt}<polygon points="${band}" fill="#e8783f" fill-opacity=".22"/><polyline points="${line}" fill="none" stroke="#e8783f" stroke-width="2.2" stroke-linejoin="round"/><line x1="${L}" x2="${L}" y1="${Tp}" y2="${Tp+ph}" stroke="#555"/><line x1="${L}" x2="${W-R}" y1="${Tp+ph}" y2="${Tp+ph}" stroke="#555"/>${xt}<text x="${L+pw/2}" y="${H-2}" text-anchor="middle">${T(r.d[0],r.d[1])} (${u[0]})</text><text transform="translate(10 ${Tp+ph/2}) rotate(-90)" text-anchor="middle">${T('Suitability','Kesesuaian')}</text></svg></div>`}).join('')}
+  return `<div class="curve${anim?' anim':''}"><h4>${r.v} · ${r.pct}% <small>${T(r.d[0],r.d[1])}</small></h4>${DEF[r.v]?`<p class="cdef">${T(DEF[r.v][0],DEF[r.v][1])}</p>`:''}<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${r.v} ${T('response curve','kurva respons')}">${yt}<path class="bd" d="${band}" fill="#e8783f" fill-opacity=".22"/><path class="ln" pathLength="1" d="${line}" fill="none" stroke="#e8783f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><line x1="${L}" x2="${L}" y1="${Tp}" y2="${Tp+ph}" stroke="#555"/><line x1="${L}" x2="${W-R}" y1="${Tp+ph}" y2="${Tp+ph}" stroke="#555"/>${xt}<text x="${L+pw/2}" y="${H-2}" text-anchor="middle">${T(r.d[0],r.d[1])} (${u[0]})</text><text transform="translate(10 ${Tp+ph/2}) rotate(-90)" text-anchor="middle">${T('Suitability','Kesesuaian')}</text></svg></div>`}).join('')
+ if(curveIO){curveIO.disconnect();curveIO=null}
+ const sess=++CSESS;
+ if(anim){   // one curve at a time: each starts when it is on screen and the one before it has finished
+  const cards=[...document.querySelectorAll('#curves .curve.anim')],vis=new Set();let idx=0,busy=false;
+  const next=()=>{if(sess!==CSESS||busy)return;
+   if(idx>=cards.length){ANIMNEXT=false;return}
+   const c=cards[idx];if(!vis.has(c))return;
+   busy=true;idx++;c.classList.add('go');
+   c.querySelector('.ln').addEventListener('animationend',()=>{busy=false;next()},{once:true})};
+  if('IntersectionObserver' in window){
+   curveIO=new IntersectionObserver(en=>{en.forEach(e=>{if(e.isIntersecting)vis.add(e.target)});next()},{threshold:.3});
+   cards.forEach(c=>curveIO.observe(c))}
+  else{cards.forEach(c=>vis.add(c));next()}}
+}
 
 /* ---- parks ---- */
 function parks(){
