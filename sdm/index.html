@@ -361,7 +361,7 @@ KEYS.forEach(k=>{
  overlays[k]=L.imageOverlay(DATA.maps[k],DATA.bounds[k],{opacity:.8,interactive:false});
 });
 map.createPane('forest');map.getPane('forest').style.zIndex=300;   // below suitability and land cover
-const HAN=L.imageOverlay('maps/forest_hansen.png',[[-8.8046,81.3335],[28.5698,116.2869]],{pane:'forest',opacity:.9,interactive:false});
+const HAN=L.imageOverlay('maps/forest_hansen.png',[[-8.9562,94.8980],[6.3062,114.7059]],{pane:'forest',opacity:.9,interactive:false});
 function mapMsg(){const on=GROUP==='all'?KEYS:[GROUP];let bad=[];
  on.forEach(k=>{const im=new Image();im.onerror=()=>{bad.push(DATA.maps[k]);$('mapmsg').textContent=T('Map image not found: ','Gambar peta tidak ditemukan: ')+bad.join(', ')};im.src=DATA.maps[k]});
  $('mapmsg').textContent=''}
