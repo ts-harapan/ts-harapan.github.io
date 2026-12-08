@@ -31,6 +31,7 @@ h2{font-size:clamp(22px,2.4vw,30px);margin-bottom:10px}h3{font-size:17px}
 .strip{position:relative;overflow:hidden;background:radial-gradient(ellipse 70% 120% at 85% 0%,rgba(232,120,63,.22),transparent 60%),radial-gradient(ellipse 50% 90% at 0% 100%,rgba(31,111,168,.25),transparent 60%),#0b0d0b;border-bottom:1px solid rgba(242,241,234,.18);padding-block:clamp(16px,2.2vw,28px)}
 .strip::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(141,255,168,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(141,255,168,.07) 1px,transparent 1px),linear-gradient(rgba(141,255,168,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(141,255,168,.035) 1px,transparent 1px);background-size:80px 80px,80px 80px,16px 16px,16px 16px;-webkit-mask-image:linear-gradient(180deg,#000 40%,transparent);mask-image:linear-gradient(180deg,#000 40%,transparent);pointer-events:none}
 .strip::after{content:"";position:absolute;left:0;right:0;top:0;height:40%;background:linear-gradient(180deg,transparent,rgba(141,255,168,.07),transparent);animation:scan 6s linear infinite;pointer-events:none}
+.gwell{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 40%,rgba(0,0,0,.25));mask-image:linear-gradient(180deg,#000 40%,rgba(0,0,0,.25))}.strip.has-gw::before{display:none}
 @keyframes scan{from{transform:translateY(-100%)}to{transform:translateY(260%)}}
 @media(prefers-reduced-motion:reduce){.strip::after{display:none}}
 .strip .wrap{position:relative;z-index:1}
@@ -182,7 +183,7 @@ a{color:var(--acc)}
 </style>
 </head>
 <body>
-<header class="band strip"><div class="wrap">
+<header class="band strip"><canvas class="gwell" aria-hidden="true"></canvas><div class="wrap">
 <div class="topbar"><div class="navl"><a class="back" href="../index.html" data-t="t0">← Back to Main Page</a></div><button type="button" class="back langbtn" id="langbtn" lang="id"><span class="lf">Bahasa Indonesia</span><span class="ls">Bahasa</span></button></div>
 <h1><span data-t="t1">Javan rhino habitat suitability</span></h1>
 </div></header>
@@ -546,6 +547,64 @@ if(LANG==='id')setLang('id');
    setTimeout(()=>$('mload').classList.add('done'),350)},wait)};
  ks.forEach(u=>{const im=new Image();im.onload=im.onerror=fin;im.src=u});
  setTimeout(()=>{if(loaded<ks.length){loaded=ks.length-1;fin()}},15000);
+})();
+</script>
+<script>
+/* Header grid: a wireframe that bends into a gravity well under the cursor and pulses */
+(function(){
+ const strip=document.querySelector('.strip'),cv=strip&&strip.querySelector('.gwell');
+ if(!cv||!cv.getContext)return;
+ const ctx=cv.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ strip.classList.add('has-gw');
+ let W=0,H=0,dpr=1,raf=0,t0=performance.now();
+ const m={x:-1e4,y:-1e4,vx:0,vy:0,tx:-1e4,ty:-1e4,s:0,ts:0};       // eased cursor and well strength
+ const MAJ=80,MIN=16,STEP=4;
+ function size(){const r=strip.getBoundingClientRect();dpr=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;
+  cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);draw(performance.now())}
+ // A heavy sheet: the grid sinks into a smooth basin under the cursor (like a weight on stretched fabric),
+ // with a gentle inward pull. The basin is wider than tall to suit a short header.
+ function warp(x,y,t){
+  if(m.s<.002)return[x,y,0];
+  const dx=m.x-x,dy=m.y-y,RX=210,RY=130,ux=dx/RX,uy=dy/RY,q=ux*ux+uy*uy,d=Math.hypot(dx,dy)+1e-6;
+  const well=Math.exp(-q*.5),u=Math.sqrt(q);
+  const swell=1+.09*Math.sin(t*1.05);                                  // slow, heavy breathing
+  const sink=m.s*swell*well*44;                                         // depth of the basin, drawn as a downward sag
+  const pull=Math.min(m.s*swell*u*well*30,d*.7);                        // soft inward pull, strongest on the rim
+  return[x+dx/d*pull,y+dy/d*pull*.6+sink,m.s*well];
+ }
+ function line(x0,y0,x1,y1,t,a,lw){
+  const len=Math.hypot(x1-x0,y1-y0),n=Math.max(1,Math.ceil(len/STEP));
+  let p=warp(x0,y0,t);
+  for(let i=1;i<=n;i++){
+   const q=warp(x0+(x1-x0)*i/n,y0+(y1-y0)*i/n,t),g=(p[2]+q[2])/2;
+   ctx.strokeStyle=g>.02?`rgba(${Math.round(141+91*g)},${Math.round(255-135*g)},${Math.round(168-105*g)},${a+g*.55})`:`rgba(141,255,168,${a})`;
+   ctx.lineWidth=lw+g*.6;ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.lineTo(q[0],q[1]);ctx.stroke();p=q}
+ }
+ function draw(now){
+  const t=(now-t0)/1000;ctx.clearRect(0,0,W,H);
+  // the grid runs one major cell past every edge, so lines pulled into the well are replaced from outside (no empty bands)
+  const X0=-MAJ,X1=W+MAJ,Y0=-MAJ,Y1=H+MAJ;
+  for(let x=X0;x<=X1;x+=MIN){if(((x%MAJ)+MAJ)%MAJ)line(x+.5,Y0,x+.5,Y1,t,.035,1)}
+  for(let y=Y0;y<=Y1;y+=MIN){if(((y%MAJ)+MAJ)%MAJ)line(X0,y+.5,X1,y+.5,t,.035,1)}
+  for(let x=X0;x<=X1;x+=MAJ)line(x+.5,Y0,x+.5,Y1,t,.07,1);
+  for(let y=Y0;y<=Y1;y+=MAJ)line(X0,y+.5,X1,y+.5,t,.07,1);
+  if(m.s>.02){                                            // soft glow at the bottom of the well
+   const g=ctx.createRadialGradient(m.x,m.y,0,m.x,m.y,120);
+   g.addColorStop(0,`rgba(232,120,63,${.18*m.s*(1+.15*Math.sin(t*1.25))})`);g.addColorStop(1,'rgba(232,120,63,0)');
+   ctx.fillStyle=g;ctx.fillRect(m.x-120,m.y-120,240,240)}
+ }
+ function tick(now){
+  m.vx=(m.vx+(m.tx-m.x)*.03)*.86;m.vy=(m.vy+(m.ty-m.y)*.03)*.86;m.x+=m.vx;m.y+=m.vy;   // heavy spring: lags and settles
+  m.s+=(m.ts-m.s)*(m.ts>m.s?.035:.025);
+  draw(now);
+  if(m.ts>0||m.s>.003||Math.abs(m.vx)+Math.abs(m.vy)>.05)raf=requestAnimationFrame(tick);else{m.s=0;raf=0;draw(now)}
+ }
+ function go(){if(!raf&&!reduce)raf=requestAnimationFrame(tick)}
+ strip.addEventListener('pointermove',e=>{const r=strip.getBoundingClientRect();m.tx=e.clientX-r.left;m.ty=e.clientY-r.top;
+  if(m.s<.01){m.x=m.tx;m.y=m.ty;m.vx=m.vy=0}m.ts=1;go()});
+ strip.addEventListener('pointerleave',()=>{m.ts=0;go()});
+ addEventListener('resize',size);
+ size();
 })();
 </script>
 </body>
