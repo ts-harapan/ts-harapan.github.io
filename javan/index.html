@@ -12,7 +12,7 @@
    PICTURE: projected rhino numbers under five strategies, plus Desy's calving record against the captive sanctuary.
    COLOUR and TYPE: site black #0b0d0b, paper ink #f2f1ea, accent orange #e8783f, strategy hues; Oxanium titles, Space Grotesk, Inter, Space Mono labels.
    LAYOUT: grid header, census cards, breeding timeline, simulator (controls | chart), results table, start-year sweep, methods. */
-:root{color-scheme:dark;--bg:#0b0d0b;--ink:#f2f1ea;--mute:#a3a89d;--line:rgba(242,241,234,.16);--card:#131813;--acc:#e8783f;--c0:#e8783f;--c1:#f2f1ea;--c2:#8dffa8;--c3:#6fb7ff;--c4:#c9a0ff}
+:root{color-scheme:dark;--bg:#0b0d0b;--ink:#f2f1ea;--mute:#a3a89d;--line:rgba(242,241,234,.16);--card:#131813;--acc:#3d9bff;--c0:#e8783f;--c1:#f2f1ea;--c2:#8dffa8;--c3:#6fb7ff;--c4:#c9a0ff}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -20,7 +20,7 @@ h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-heigh
 h2{font-size:clamp(22px,2.4vw,30px);margin-bottom:10px}h3{font-size:17px}
 .band{padding:clamp(22px,3.5vw,48px) max(4vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.strip{position:relative;overflow:hidden;background:radial-gradient(ellipse 70% 120% at 85% 0%,rgba(232,120,63,.22),transparent 60%),radial-gradient(ellipse 50% 90% at 0% 100%,rgba(31,111,168,.25),transparent 60%),#0b0d0b;border-bottom:1px solid rgba(242,241,234,.18);padding-block:clamp(16px,2.2vw,28px)}
+.strip{position:relative;overflow:hidden;background:radial-gradient(ellipse 70% 120% at 85% 0%,rgba(61,155,255,.24),transparent 60%),radial-gradient(ellipse 50% 90% at 0% 100%,rgba(31,111,168,.25),transparent 60%),#0b0d0b;border-bottom:1px solid rgba(242,241,234,.18);padding-block:clamp(16px,2.2vw,28px)}
 .strip::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(141,255,168,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(141,255,168,.07) 1px,transparent 1px),linear-gradient(rgba(141,255,168,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(141,255,168,.035) 1px,transparent 1px);background-size:80px 80px,80px 80px,16px 16px,16px 16px;-webkit-mask-image:linear-gradient(180deg,#000 40%,transparent);mask-image:linear-gradient(180deg,#000 40%,transparent);pointer-events:none}
 .strip::after{content:"";position:absolute;left:0;right:0;top:0;height:40%;background:linear-gradient(180deg,transparent,rgba(141,255,168,.07),transparent);animation:scan 6s linear infinite;pointer-events:none}
 @keyframes scan{from{transform:translateY(-100%)}to{transform:translateY(260%)}}
@@ -87,10 +87,43 @@ a{color:var(--acc)}
 .src li{margin-bottom:6px;font-size:14px;color:#cfd3c8}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9.5em;text-align:start}.stack td:first-child{padding-inline-start:0;font-weight:600}.stack td:first-child::before{content:none}.stack td::before{content:attr(data-l);float:inline-start;width:9em;margin-inline-start:-9.5em;color:var(--mute);white-space:normal}}
 .rdot{cursor:pointer;outline:none}.rdot .ryr{opacity:0;transition:opacity .15s;pointer-events:none}.rdot:hover .ryr,.rdot:focus .ryr{opacity:1}
+
+/* ===== Apple liquid-glass layer ===== */
+.back,.minebtn{color:#f6f6f3;background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 1px rgba(255,255,255,.12),0 4px 14px rgba(0,0,0,.28);text-shadow:0 1px 1px rgba(0,0,0,.25);transition:transform .25s cubic-bezier(.3,1.4,.5,1),background .2s,box-shadow .2s}
+.back:hover,.minebtn:hover{color:#fff;border-color:rgba(255,255,255,.5);background:linear-gradient(180deg,rgba(255,255,255,.32),rgba(255,255,255,.14));transform:translateY(-1px)}
+.back:active,.minebtn:active{transform:scale(.97)}
+.card,.ctl,.chart{position:relative;border-radius:22px;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.04) 45%,rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.2);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 1px 0 0 rgba(255,255,255,.12),inset 0 -1px 1px rgba(255,255,255,.08),0 10px 30px rgba(0,0,0,.35)}
+.card{padding:18px 22px}.ctl{padding:20px}
+.card.hot .big{color:#7cc0ff}
+select{border-radius:14px;background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.3);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.seg{width:fit-content;max-width:100%;gap:2px;background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.22);border-radius:22px;padding:3px;box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 6px 20px rgba(0,0,0,.25);-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)}
+.seg button{border:0;border-radius:999px;background:transparent;color:inherit;transition:background .25s,box-shadow .25s}
+.seg button[aria-pressed=true]{color:#fff;background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.1));border:1px solid rgba(255,255,255,.4);box-shadow:inset 0 1px 1px rgba(255,255,255,.6),inset 0 -1px 2px rgba(255,255,255,.2),0 3px 10px rgba(0,0,0,.3);text-shadow:0 1px 1px rgba(0,0,0,.3)}
+.seg input.segin{border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2)}
+.seg input.segin.on{background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.1));color:#fff;border-color:rgba(255,255,255,.4);box-shadow:inset 0 1px 1px rgba(255,255,255,.6),0 3px 10px rgba(0,0,0,.3)}
+/* switch */
+.chk input[type=checkbox]{-webkit-appearance:none;appearance:none;flex:none;position:relative;width:46px;height:20px;margin:2px 8px 2px 2px;border-radius:999px;background:rgba(120,120,128,.35);box-shadow:inset 0 1px 3px rgba(0,0,0,.2),0 0 0 .5px rgba(255,255,255,.25);cursor:pointer;transition:background .6s ease,box-shadow .6s;overflow:visible;accent-color:initial}
+.chk input[type=checkbox]::before{content:"";position:absolute;top:1.5px;left:1.5px;width:27px;height:17px;border-radius:999px;box-sizing:border-box;background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(255,255,255,.78));border:1px solid rgba(255,255,255,.7);box-shadow:inset 0 1px 1px #fff,0 2px 5px rgba(0,0,0,.22),0 .5px 1px rgba(0,0,0,.2);transition:transform .75s cubic-bezier(.25,1.08,.4,1),width .3s}
+.chk input[type=checkbox]:checked{background:#34c759}
+.chk input[type=checkbox]:checked::before{transform:translateX(16px)}
+.chk input[type=checkbox]:active::before{width:31px}
+.chk input[type=checkbox]:checked:active::before{transform:translateX(12px)}
+.chk input[type=checkbox]:focus-visible{outline:2px solid rgba(10,132,255,.7);outline-offset:3px}
+/* glass range slider */
+input[type=range]{-webkit-appearance:none;appearance:none;height:22px;margin:0;background:transparent;border:0;padding:0;cursor:pointer;--p:50%}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:999px;background:linear-gradient(90deg,#1b4fc9 0,#2a68db var(--p),rgba(150,155,165,.3) var(--p));box-shadow:inset 0 1px 2px rgba(0,0,0,.35),inset 0 -1px 1px rgba(255,255,255,.1)}
+input[type=range]::-moz-range-track{height:6px;border-radius:999px;background:rgba(150,155,165,.3)}
+input[type=range]::-moz-range-progress{height:6px;border-radius:999px;background:linear-gradient(90deg,#1b4fc9,#2a68db)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:18px;margin-top:-6px;border-radius:999px;box-sizing:border-box;background:linear-gradient(160deg,#f6f8fc,#d9dee7 60%,#eceff5);border:1px solid rgba(255,255,255,.75);box-shadow:inset 2px 0 2px -1px #2a68db,inset 0 1px 1px -.5px #fff,inset -1px -1px 2px -.5px rgba(255,255,255,.85),-3px 0 3px -1px #1f5bd0,-5px 0 6px -3px rgba(31,91,208,.75),0 3px 8px rgba(0,0,0,.25),0 1px 1px rgba(0,0,0,.2);transition:transform .35s cubic-bezier(.25,1.2,.4,1)}
+input[type=range]:active::-webkit-slider-thumb{transform:scale(1.1)}
+input[type=range]::-moz-range-thumb{width:27px;height:17px;border-radius:999px;background:#eceff5;border:1px solid rgba(255,255,255,.75);box-shadow:0 3px 8px rgba(0,0,0,.25)}
+.ctl .chk{display:flex;align-items:flex-start;gap:6px}.chk input[type=checkbox]{margin-top:4px}.seg{border-radius:20px}
+.fig.scroll{border-radius:22px;padding:14px 16px;background:linear-gradient(145deg,rgba(255,255,255,.1),rgba(255,255,255,.03) 45%,rgba(255,255,255,.07));border:1px solid rgba(255,255,255,.2);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 10px 30px rgba(0,0,0,.35)}
+.gwell{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 40%,rgba(0,0,0,.25));mask-image:linear-gradient(180deg,#000 40%,rgba(0,0,0,.25))}.strip.has-gw::before{display:none}
 </style>
 </head>
 <body>
-<header class="band strip"><div class="wrap">
+<header class="band strip"><canvas class="gwell" aria-hidden="true"></canvas><div class="wrap">
 <div class="topbar"><div class="navl"><a class="back" href="../index.html" data-t="t0">← Back to Main Page</a></div><button type="button" class="back langbtn" id="langbtn" lang="id"><span class="lf">Bahasa Indonesia</span><span class="ls">Bahasa</span></button></div>
 <h1 data-t="t1">Javan rhino recovery simulation</h1>
 <p data-t="t2">How many Javan rhinos are left decides what to do next. This model projects the Ujung Kulon population from two starting counts and compares full protection, habitat recovery and captive breeding, including when to start and which mitochondrial haplotypes to catch.</p>
@@ -582,6 +615,65 @@ $('langbtn').addEventListener('click',()=>setLang(LANG==='id'?'en':'id'));
 if(LANG==='id')setLang('id');
 run();
 }
+</script>
+<script>(function(){function f(o){o.style.setProperty('--p',(o.value-o.min)/(o.max-o.min)*100+'%')}document.querySelectorAll('input[type=range]').forEach(function(o){f(o);o.addEventListener('input',function(){f(o)})})})();</script>
+<script>
+/* Header grid: a wireframe that bends into a gravity well under the cursor and pulses */
+(function(){
+ const strip=document.querySelector('.strip'),cv=strip&&strip.querySelector('.gwell');
+ if(!cv||!cv.getContext)return;
+ const ctx=cv.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ strip.classList.add('has-gw');
+ let W=0,H=0,dpr=1,raf=0,t0=performance.now();
+ const m={x:-1e4,y:-1e4,vx:0,vy:0,tx:-1e4,ty:-1e4,s:0,ts:0};       // eased cursor and well strength
+ const MAJ=80,MIN=16,STEP=4;
+ function size(){const r=strip.getBoundingClientRect();dpr=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;
+  cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);draw(performance.now())}
+ // A heavy sheet: the grid sinks into a smooth basin under the cursor (like a weight on stretched fabric),
+ // with a gentle inward pull. The basin is wider than tall to suit a short header.
+ function warp(x,y,t){
+  if(m.s<.002)return[x,y,0];
+  const dx=m.x-x,dy=m.y-y,RX=210,RY=130,ux=dx/RX,uy=dy/RY,q=ux*ux+uy*uy,d=Math.hypot(dx,dy)+1e-6;
+  const well=Math.exp(-q*.5),u=Math.sqrt(q);
+  const swell=1+.09*Math.sin(t*1.05);                                  // slow, heavy breathing
+  const sink=m.s*swell*well*44;                                         // depth of the basin, drawn as a downward sag
+  const pull=Math.min(m.s*swell*u*well*30,d*.7);                        // soft inward pull, strongest on the rim
+  return[x+dx/d*pull,y+dy/d*pull*.6+sink,m.s*well];
+ }
+ function line(x0,y0,x1,y1,t,a,lw){
+  const len=Math.hypot(x1-x0,y1-y0),n=Math.max(1,Math.ceil(len/STEP));
+  let p=warp(x0,y0,t);
+  for(let i=1;i<=n;i++){
+   const q=warp(x0+(x1-x0)*i/n,y0+(y1-y0)*i/n,t),g=(p[2]+q[2])/2;
+   ctx.strokeStyle=g>.02?`rgba(${Math.round(141-80*g)},${Math.round(255-100*g)},${Math.round(168+87*g)},${a+g*.55})`:`rgba(141,255,168,${a})`;
+   ctx.lineWidth=lw+g*.6;ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.lineTo(q[0],q[1]);ctx.stroke();p=q}
+ }
+ function draw(now){
+  const t=(now-t0)/1000;ctx.clearRect(0,0,W,H);
+  // the grid runs one major cell past every edge, so lines pulled into the well are replaced from outside (no empty bands)
+  const X0=-MAJ,X1=W+MAJ,Y0=-MAJ,Y1=H+MAJ;
+  for(let x=X0;x<=X1;x+=MIN){if(((x%MAJ)+MAJ)%MAJ)line(x+.5,Y0,x+.5,Y1,t,.035,1)}
+  for(let y=Y0;y<=Y1;y+=MIN){if(((y%MAJ)+MAJ)%MAJ)line(X0,y+.5,X1,y+.5,t,.035,1)}
+  for(let x=X0;x<=X1;x+=MAJ)line(x+.5,Y0,x+.5,Y1,t,.07,1);
+  for(let y=Y0;y<=Y1;y+=MAJ)line(X0,y+.5,X1,y+.5,t,.07,1);
+  if(m.s>.02){                                            // soft glow at the bottom of the well
+   const g=ctx.createRadialGradient(m.x,m.y,0,m.x,m.y,120);
+   g.addColorStop(0,`rgba(232,120,63,${.18*m.s*(1+.15*Math.sin(t*1.25))})`);g.addColorStop(1,'rgba(232,120,63,0)');
+   ctx.fillStyle=g;ctx.fillRect(m.x-120,m.y-120,240,240)}
+ }
+ function tick(now){
+  m.vx=(m.vx+(m.tx-m.x)*.03)*.86;m.vy=(m.vy+(m.ty-m.y)*.03)*.86;m.x+=m.vx;m.y+=m.vy;   // heavy spring: lags and settles
+  m.s+=(m.ts-m.s)*(m.ts>m.s?.035:.025);
+  draw(now);
+  if(m.ts>0||m.s>.003||Math.abs(m.vx)+Math.abs(m.vy)>.05)raf=requestAnimationFrame(tick);else{m.s=0;raf=0;draw(now)}
+ }
+ function go(){if(!raf&&!reduce)raf=requestAnimationFrame(tick)}
+ strip.addEventListener('pointermove',e=>{const r=strip.getBoundingClientRect();m.tx=e.clientX-r.left;m.ty=e.clientY-r.top;
+  if(m.s<.01){m.x=m.tx;m.y=m.ty;m.vx=m.vy=0}m.ts=1;go()});
+ strip.addEventListener('pointerleave',()=>{m.ts=0;go()});
+ addEventListener('resize',size);
+ size();
+})();
 </script>
 </body>
 </html>
