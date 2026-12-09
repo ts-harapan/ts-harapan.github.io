@@ -104,8 +104,8 @@ a{color:var(--acc)}
 @media(max-width:860px){.cards3{grid-template-columns:1fr}}
 .card .sym{font-size:20px;margin-right:6px;color:#cfd3c8}
 .card .big small{font-size:.38em;color:var(--mute);margin-left:6px;letter-spacing:.02em}
-.mapwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,290px);gap:18px;align-items:start}
-@media(max-width:900px){.mapwrap{grid-template-columns:1fr}}
+.mapwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,290px);gap:18px;align-items:stretch}
+@media(max-width:900px){.mapwrap{grid-template-columns:1fr}.mctl{height:auto;overflow:visible}}
 @media(max-width:900px){.mapwrap{grid-template-columns:1fr}}
 #map{height:clamp(420px,66vh,680px);border:1px solid var(--line);border-radius:10px;background:#1a1e1a}
 .leaflet-container{font-family:Inter,sans-serif}
@@ -163,7 +163,7 @@ a{color:var(--acc)}
 .mctl .ramp{height:7px;margin-top:5px}.mctl .rampl{font-size:10px;margin-top:2px}.mctl .lcsum{margin-top:10px;font-size:11px;line-height:1.35;color:#d6d9cf}.lcsum p{margin:0 0 5px;color:var(--mute)}.lcsum div{display:flex;justify-content:space-between;gap:8px}.lcsum b{font-family:"Space Mono",monospace;font-weight:400;color:var(--ink);white-space:nowrap}.lcsum i{font-style:normal;color:var(--mute)}
 .mctl .lcramp{height:7px;margin-top:5px}.mctl .lcrl{font-size:10px;margin-top:2px}
 .mctl .sym-key{gap:3px;font-size:11px;line-height:1.25;border-top:1px solid var(--line);padding-top:7px;margin-top:2px}.mctl .sym-key .kc{display:flex;gap:6px;align-items:flex-start;cursor:pointer}.mctl .sym-key .kcs{margin-left:22px;opacity:.45}.mctl .sym-key .kt{display:flex;gap:6px;align-items:flex-start}.mctl .sym-key input{margin:1px 0 0;flex:none;cursor:pointer}.mctl .sym-key .mk{width:10px;height:10px;margin-top:2px}.mctl .sym-key .sci{font-size:.9em;color:var(--mute)}
-.mctl{background:var(--card,#141813);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.mctl{align-self:start;height:var(--mh,auto);overflow-y:auto;overscroll-behavior:contain;background:var(--card,#141813);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
 .mctl [hidden]{display:none!important}
 .mctl .lab{margin:0}.mctl select{min-height:38px;width:100%;font-size:14px}.mctl .seg button{min-height:34px;font-size:13px}
 .mload{position:absolute;inset:0;z-index:1000;display:grid;place-items:center;border-radius:10px;overflow:hidden;background:#0b0d0b;transition:opacity .7s ease,visibility .7s}
@@ -369,7 +369,7 @@ const POP=L.imageOverlay('maps/population_worldpop.png',[[-8.9562,94.8980],[6.30
 map.createPane('pla');map.getPane('pla').style.zIndex=305;   // tree plantations, just above tree cover
 const PLA=L.imageOverlay('maps/plantations_sdpt.png',[[-8.9507,94.8985],[6.3015,114.7027]],{pane:'pla',opacity:.9,interactive:false});
 map.createPane('grp');map.getPane('grp').style.zIndex=410;
-const GRL=L.imageOverlay('maps/granger_regional.png',[[-8.925,80.935],[36.615,127.915]],{pane:'grp',opacity:.8,interactive:false});
+const GRL=L.imageOverlay('maps/granger_regional.png',[[-8.925,80.935],[36.615,127.915]],{pane:'grp',opacity:1,interactive:false});
 function mapMsg(){const on=GROUP==='all'?KEYS:[GROUP];let bad=[];
  on.forEach(k=>{const im=new Image();im.onerror=()=>{bad.push(DATA.maps[k]);$('mapmsg').textContent=T('Map image not found: ','Gambar peta tidak ditemukan: ')+bad.join(', ')};im.src=DATA.maps[k]});
  $('mapmsg').textContent=''}
@@ -422,7 +422,7 @@ function applyLayers(){
  const on=GROUP==='all'?KEYS:[GROUP];
  on.forEach(k=>{if(LC.layer==='suit'){overlays[k].addTo(map);overlays[k].setOpacity($('op').value/100)}if(SHOW[k])recLayers[k].addTo(map)});
  if(SHOW.han)HAN.addTo(map);
- if(SHOW.gr){GRL.addTo(map);GRL.setOpacity($('op').value/100)}
+ if(SHOW.gr)GRL.addTo(map)
  if(SHOW.pop)POP.addTo(map);$('popleg').hidden=!SHOW.pop;
  if(SHOW.pla)PLA.addTo(map);$('plaleg').hidden=!SHOW.pla;
  if(SHOW.pres)presLayer.addTo(map);
@@ -439,7 +439,7 @@ if($('gseg')){$('gseg').innerHTML=`<button type="button" data-k="all" aria-press
  $('iseg').innerHTML=KEYS.map(k=>`<button type="button" data-k="${k}" aria-pressed="${k===IGROUP}">${SYMS[k]} ${nm(k,true)}</button>`).join('');
  $('iseg').querySelectorAll('button').forEach(b=>b.onclick=()=>{IGROUP=b.dataset.k;ANIMNEXT=true;imp()})}
 document.querySelectorAll('.sym-key input').forEach(c=>c.onchange=()=>{SHOW[c.dataset.sk]=c.checked;if(c.dataset.sk==='pa')document.querySelectorAll('.pasub').forEach(x=>{x.disabled=!c.checked;x.parentNode.style.opacity=c.checked?1:.45});applyLayers()});
-$('op').oninput=()=>{GRL.setOpacity($('op').value/100);(GROUP==='all'?KEYS:[GROUP]).forEach(k=>overlays[k].setOpacity($('op').value/100));if(lcLayer)lcLayer.setStyle({fillOpacity:lcOp(.88),opacity:lcOp(.55)})};
+$('op').oninput=()=>{(GROUP==='all'?KEYS:[GROUP]).forEach(k=>overlays[k].setOpacity($('op').value/100));if(lcLayer)lcLayer.setStyle({fillOpacity:lcOp(.88),opacity:lcOp(.55)})};
 
 
 /* ---- importance ---- */
@@ -610,6 +610,11 @@ if(LANG==='id')setLang('id');
  addEventListener('resize',size);
  size();
 })();
+</script>
+<script>
+/* layer panel is always exactly as tall as the map */
+(function(){const m=document.getElementById('map'),c=document.getElementById('mctl');if(!m||!c)return;
+const f=()=>{c.style.setProperty('--mh',innerWidth>900?m.offsetHeight+'px':'auto')};f();addEventListener('resize',f);if(window.ResizeObserver)new ResizeObserver(f).observe(m)})();
 </script>
 </body>
 </html>
