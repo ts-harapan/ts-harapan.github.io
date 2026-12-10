@@ -169,7 +169,7 @@ a{color:var(--acc)}
 .mctl input[type=range]{height:18px;margin:0}
 .mctl #opw{display:flex;flex-direction:column;gap:2px}
 .mctl .lab,.mctl label.note{margin:0;line-height:1.2}
-.mctl .ramp{margin-top:3px}.mctl #suitleg,.mctl #lcleg{margin-top:2px}
+.mctl .ramp{margin-top:3px}.mctl #suitleg,.mctl #lcleg{margin-top:2px}.mctl #lcleg{margin-top:-6px}.mctl #lcleg .lcsum{margin-top:0}.mctl #lcleg .lcsum p{margin:0 0 6px}
 .mctl [hidden]{display:none!important}
 .mctl .lab{margin:0}.mctl select{min-height:38px;width:100%;font-size:14px}.mctl .seg button{min-height:34px;font-size:13px}
 .mload{position:absolute;inset:0;z-index:1000;display:grid;place-items:center;border-radius:10px;overflow:hidden;background:#0b0d0b;transition:opacity .7s ease,visibility .7s}
@@ -314,7 +314,7 @@ a{color:var(--acc)}
   <div class="mload" id="mload" role="status" aria-live="polite"><div class="mcore"><div class="cells" id="cells"></div><div class="mstep" id="mstep">Preparing suitability model</div><div class="mbar"><i id="mfill"></i></div><div class="mpow">Powered by <b>Google Earth Engine</b></div></div></div></div>
   <div class="mapmsg" id="mapmsg"></div>
   <p class="note" style="margin:8px 0 0"  data-t="t13">Open symbols are historical records, thinned to one per 5 km cell. The red dot is the present occurrence, Ujung Kulon.</p>
-  <div class="card" id="lccard" hidden style="margin-top:12px"><div class="lab" data-t="lc4">Historical land cover (Klein Goldewijk et al. 2017)</div><div class="note" id="lcinfo"></div></div></div>
+  <div class="card" id="lccard" hidden style="margin-top:12px"><div class="note" id="lcinfo"></div></div></div>
  <div class="mctl" id="mctl"><label for="lcsel" class="lab" data-t="lc1">Map</label><select id="lcsel"></select><div class="seg" id="lcyear" hidden></div><div id="opw"><label for="op" class="note" data-t="t8">Opacity</label><input type="range" id="op" min="0" max="100" value="80" style="width:100%"></div>
    <div id="suitleg"><div class="lab" data-t="t10">Suitability</div><div class="ramp"></div><div class="rampl"><span data-t="t11">low</span><span>0.5</span><span data-t="t12">high</span></div></div>
    <div id="lcleg" hidden><div id="lcsum" class="lcsum"></div></div>
@@ -492,12 +492,12 @@ function ramp(pal,t){t=Math.max(0,Math.min(1,t));const x=t*(pal.length-1),i=Math
 const pc=v=>Math.round(v*100)+'%';
 map.createPane('lc');map.getPane('lc').style.zIndex=350;
 const lcOp=()=>Math.min(1,$('op').value/80*.9);
-const HG=[['urban','b57fc9',['Urban/dense','Perkotaan/padat']],['farm','cc5500',['Farmland','Lahan pertanian']],['crop','d4b84a',['Cropland','Lahan tanam']],['forest','1b7837',['Forest','Hutan']],['open','a6dc8f',['Open natural','Lahan alami terbuka']]];
+const HG=[['urban','b57fc9',['Urban/dense','Perkotaan/padat']],['farm','cc5500',['Farmland','Lahan pertanian']],['crop','d4b84a',['Cropland','Lahan tanam']],['forest','1b7837',['Natural forest','Hutan alami']],['open','a6dc8f',['Open natural','Lahan alami terbuka']]];
 const HSUM={'1880':[3,16,9,67,5],'1900':[2,19,13,61,4]};
 function lcDef(){return LC.layer==='hist'}
 function lcBuild(){
   if(lcLayer){map.removeLayer(lcLayer);lcLayer=null}
-  const d=lcDef();$('lccard').hidden=!d;$('suitleg').hidden=!!d;$('lcyear').hidden=!d;
+  const d=lcDef();$('lccard').hidden=!(d&&lcSel);$('suitleg').hidden=!!d;$('lcyear').hidden=!d;
   if(!d){$('lcleg').hidden=true;return}
   lcLayer=L.imageOverlay(HIST.img[LC.year],HIST.b,{pane:'lc',opacity:lcOp(),interactive:false}).addTo(map);
   $('lcleg').hidden=false;lcSummary()}
@@ -505,7 +505,7 @@ function lcSummary(){
   const y=LC.year,v=HSUM[y],p=HSUM['1880'];
   const rows=HG.map((g,i)=>[g,i]).sort((x,y)=>v[y[1]]-v[x[1]]).map(([g,i])=>{const dd=v[i]-p[i],ch=y==='1900'?` <i>(${dd>0?'+':dd<0?'-':''}${Math.abs(dd)} ${T('since 1880','sejak 1880')})</i>`:'';
    return `<div><span><i class="sw" style="background:#${g[1]}"></i>${T(g[2][0],g[2][1])}</span><span><b>${v[i]}%</b>${ch}</span></div>`}).join('');
-  $('lcsum').innerHTML=`<p>${T('Average land use in '+y,'Rata-rata penggunaan lahan pada '+y)}</p>`+rows}
+  $('lcsum').innerHTML=`<p>${T('Average land use in '+y+' (Klein Goldewijk et al. 2017)','Rata-rata penggunaan lahan pada '+y+' (Klein Goldewijk dkk. 2017)')}</p>`+rows}
 const hcv={};
 function hcheck(y,cb){if(hcv[y]){cb(hcv[y]);return}const im=new Image();im.onload=()=>{const c=document.createElement('canvas');c.width=im.width;c.height=im.height;const x=c.getContext('2d');x.drawImage(im,0,0);hcv[y]={x,w:im.width,h:im.height};cb(hcv[y])};im.src=HIST.img[y]}
 function hclass(o,ll){const m=la=>Math.log(Math.tan(Math.PI/4+la*Math.PI/360)),B=HIST.b,S=B[0][0],W=B[0][1],N=B[1][0],E=B[1][1];
@@ -513,7 +513,7 @@ function hclass(o,ll){const m=la=>Math.log(Math.tan(Math.PI/4+la*Math.PI/360)),B
   const px=Math.min(o.w-1,Math.floor((ll.lng-W)/(E-W)*o.w)),py=Math.min(o.h-1,Math.floor((m(N)-m(ll.lat))/(m(N)-m(S))*o.h)),d=o.x.getImageData(px,py,1,1).data;
   if(d[3]===0)return -1;const hx=[d[0],d[1],d[2]].map(v=>('0'+v.toString(16)).slice(-2)).join('');return HG.findIndex(g=>g[1]===hx)}
 function lcInfo(ll){
-  if(!lcDef())return;lcSel=ll;
+  if(!lcDef())return;lcSel=ll;$('lccard').hidden=false;
   hcheck('1880',a=>hcheck('1900',b=>{const f=o=>{const k=hclass(o,ll);return k<0?T('outside the mapped area','di luar area peta'):T(HG[k][2][0],HG[k][2][1])};
    $('lcinfo').innerHTML=`<b>${ll.lat.toFixed(2)}, ${ll.lng.toFixed(2)}</b><table><tbody><tr><td>1880</td><td class="num">${f(a)}</td></tr><tr><td>1900</td><td class="num">${f(b)}</td></tr></tbody></table>`}))}
 map.on('click',e=>{if(lcDef())lcInfo(e.latlng)});
