@@ -4,14 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-t="t1">Javan rhino recovery simulation</title>
+<script>try{if(localStorage.getItem("jrMode")==="light")document.documentElement.dataset.mode="light"}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&family=Oxanium:wght@300;400&display=swap" rel="stylesheet">
 <style>
-/* VOICE: a field-station briefing — calm, exact, every number traceable.
-   IDEA: a population-viability console: the census board up top, the scenario bench below.
-   PICTURE: projected rhino numbers under five strategies, plus Desy's calving record against the captive sanctuary.
-   COLOUR and TYPE: site black #0b0d0b, paper ink #f2f1ea, accent orange #e8783f, strategy hues; Oxanium titles, Space Grotesk, Inter, Space Mono labels.
-   LAYOUT: grid header, census cards, breeding timeline, simulator (controls | chart), results table, start-year sweep, methods. */
 :root{color-scheme:dark;--bg:#0b0d0b;--ink:#f2f1ea;--mute:#a3a89d;--line:rgba(242,241,234,.16);--card:#131813;--acc:#3d9bff;--c0:#e8783f;--c1:#f2f1ea;--c2:#8dffa8;--c3:#6fb7ff;--c4:#c9a0ff}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
@@ -20,21 +16,21 @@ h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-heigh
 h2{font-size:clamp(22px,2.4vw,30px);margin-bottom:10px}h3{font-size:17px}
 .band{padding:clamp(22px,3.5vw,48px) max(4vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.strip{position:relative;overflow:hidden;background:radial-gradient(ellipse 70% 120% at 85% 0%,rgba(61,155,255,.24),transparent 60%),radial-gradient(ellipse 50% 90% at 0% 100%,rgba(31,111,168,.25),transparent 60%),#0b0d0b;border-bottom:1px solid rgba(242,241,234,.18);padding-block:clamp(16px,2.2vw,28px)}
-.strip::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(141,255,168,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(141,255,168,.07) 1px,transparent 1px),linear-gradient(rgba(141,255,168,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(141,255,168,.035) 1px,transparent 1px);background-size:80px 80px,80px 80px,16px 16px,16px 16px;-webkit-mask-image:linear-gradient(180deg,#000 40%,transparent);mask-image:linear-gradient(180deg,#000 40%,transparent);pointer-events:none}
-.strip::after{content:"";position:absolute;left:0;right:0;top:0;height:40%;background:linear-gradient(180deg,transparent,rgba(141,255,168,.07),transparent);animation:scan 6s linear infinite;pointer-events:none}
-@keyframes scan{from{transform:translateY(-100%)}to{transform:translateY(260%)}}
-@media(prefers-reduced-motion:reduce){.strip::after{display:none}}
-.strip .wrap{position:relative;z-index:1}
-.strip h1{font-family:Oxanium,"Space Mono",monospace;font-weight:300;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(26px,3.6vw,48px);line-height:1.04}
-.strip p{color:#cfd3c8;max-width:66ch;margin:12px 0 0;font-size:16px}
-.back{display:inline-block;font:500 12px "Space Grotesk",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#f2f1ea;text-decoration:none;border:1px solid #f2f1ea;border-radius:999px;padding:10px 16px;margin-bottom:14px;transition:.2s}.back:hover{border-color:var(--acc);color:var(--acc)}
-.topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}.topbar .back{margin-bottom:0}.langbtn{background:transparent;min-height:0;font-size:12px;cursor:pointer;margin-left:auto}.langbtn .ls{display:none}.navl{display:flex;flex-wrap:wrap;gap:10px;flex:1 1 0;min-width:0}.langbtn{flex:0 0 auto}.minebtn{border-color:var(--acc);color:var(--acc);margin:0}.nextsim{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}.nextsim p{margin:6px 0 0;color:#cfd3c8;max-width:60ch}.minebtn:hover{background:var(--acc);color:#10120f}@media(max-width:480px){.topbar{flex-wrap:nowrap;align-items:flex-start}.topbar .back{padding:10px 12px;letter-spacing:.1em}.langbtn .lf{display:none}.langbtn .ls{display:inline}}
+
+
+
+
+
+
+
+
+.back{display:inline-block;font:500 12px "Space Grotesk",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--hi);text-decoration:none;border:1px solid #f2f1ea;border-radius:999px;padding:10px 16px;margin-bottom:14px;transition:.2s}.back:hover{border-color:var(--acc);color:var(--acc)}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}.topbar .back{margin-bottom:0}.langbtn{background:transparent;min-height:0;font-size:12px;cursor:pointer;margin-left:auto}.langbtn .ls{display:none}.navl{display:flex;flex-wrap:wrap;gap:10px;flex:1 1 0;min-width:0}.langbtn{flex:0 0 auto}.minebtn{border-color:var(--acc);color:var(--acc);margin:0}.nextsim{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}.nextsim p{margin:6px 0 0;color:var(--t2);max-width:60ch}.minebtn:hover{background:var(--acc);color:#10120f}@media(max-width:480px){.topbar{flex-wrap:nowrap;align-items:flex-start}.topbar .back{padding:10px 12px;letter-spacing:.1em}.langbtn .lf{display:none}.langbtn .ls{display:inline}}
 .lab{font:400 12px "Space Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
 .card .big{font:300 clamp(34px,4.4vw,56px)/1 Oxanium,"Space Mono",monospace;margin:8px 0 8px;white-space:nowrap}
-.card p{margin:0;color:#cfd3c8;font-size:14px}
+.card p{margin:0;color:var(--t2);font-size:14px}
 .card.hot .big{color:var(--acc)}
 @media(max-width:760px){.cards{grid-template-columns:1fr}}
 .two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start}
@@ -51,10 +47,10 @@ h2{font-size:clamp(22px,2.4vw,30px);margin-bottom:10px}h3{font-size:17px}
 .ctl{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
 .ctl fieldset{border:0;margin:0;padding:0;display:grid;gap:12px}
 .ctl legend{font:600 13px "Space Grotesk",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);padding:0;margin-bottom:6px}
-.ctl label{font-size:14px;color:#d6d9cf;display:block;margin-bottom:6px}
+.ctl label{font-size:14px;color:var(--t2);display:block;margin-bottom:6px}
 .ctl label b{color:var(--ink);font-weight:600}
 .seg{display:flex;flex-wrap:wrap;gap:6px}
-button,select{font:inherit;font-size:15px;border-radius:8px;border:1px solid var(--line);background:#0f130f;color:var(--ink);min-height:44px;padding:0 12px;cursor:pointer}
+button,select{font:inherit;font-size:15px;border-radius:8px;border:1px solid var(--line);background:var(--well);color:var(--ink);min-height:44px;padding:0 12px;cursor:pointer}
 .seg button{font-size:14px;padding:0 10px}
 .seg button[aria-pressed=true]{background:var(--acc);color:#10120f;border-color:var(--acc)}
 button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
@@ -64,12 +60,12 @@ input[type=range]{width:100%;accent-color:var(--acc);height:28px}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:end}.grid3 .note{display:block;line-height:1.25;margin-bottom:4px}
 .grid3 select{width:100%;padding:0 6px}
 .out{display:grid;gap:14px}
-.startbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}.startbar .seg button{font-size:15px;padding:0 14px}.seg input.segin{font:inherit;font-size:15px;width:9ch;min-height:44px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:#0f130f;color:var(--ink);text-align:center;-moz-appearance:textfield}.seg input.segin::-webkit-inner-spin-button,.seg input.segin::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.seg input.segin::placeholder{color:var(--ink);opacity:1}.seg input.segin.on{background:var(--acc);color:#10120f;border-color:var(--acc)}.seg input.segin.on::placeholder{color:#10120f;opacity:.6}.seg input.segin:focus{outline:2px solid var(--acc);outline-offset:2px}
+.startbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}.startbar .seg button{font-size:15px;padding:0 14px}.seg input.segin{font:inherit;font-size:15px;width:9ch;min-height:44px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--well);color:var(--ink);text-align:center;-moz-appearance:textfield}.seg input.segin::-webkit-inner-spin-button,.seg input.segin::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.seg input.segin::placeholder{color:var(--ink);opacity:1}.seg input.segin.on{background:var(--acc);color:#10120f;border-color:var(--acc)}.seg input.segin.on::placeholder{color:#10120f;opacity:.6}.seg input.segin:focus{outline:2px solid var(--acc);outline-offset:2px}
 .headline{font:500 clamp(18px,1.8vw,22px)/1.35 "Space Grotesk",sans-serif;margin:0;min-height:3em}
 .headline em{font-style:normal;color:var(--acc)}
 .chart{position:relative;height:clamp(300px,46vh,460px);background:var(--card);border:1px solid var(--line);border-radius:10px}
 .chart svg{position:absolute;inset:0;width:100%;height:100%}
-.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:#d6d9cf}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--t2)}
 .legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .legend .leghd{flex-basis:100%;color:var(--ink);font:600 13px "Space Grotesk",sans-serif;letter-spacing:.04em}
 .legend i{width:18px;height:3px;border-radius:2px;display:inline-block}
@@ -82,25 +78,24 @@ td .sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-righ
 .num{white-space:nowrap;font-variant-numeric:tabular-nums}
 .scroll{overflow-x:auto}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
-.cols p{color:#cfd3c8;font-size:15px}
+.cols p{color:var(--t2);font-size:15px}
 a{color:var(--acc)}
-.src li{margin-bottom:6px;font-size:14px;color:#cfd3c8}
+.src li{margin-bottom:6px;font-size:14px;color:var(--t2)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9.5em;text-align:start}.stack td:first-child{padding-inline-start:0;font-weight:600}.stack td:first-child::before{content:none}.stack td::before{content:attr(data-l);float:inline-start;width:9em;margin-inline-start:-9.5em;color:var(--mute);white-space:normal}}
-.rdot{cursor:pointer;outline:none}.rdot .ryr{opacity:0;transition:opacity .15s;pointer-events:none}.rdot:hover .ryr,.rdot:focus .ryr{opacity:1}
 
 /* ===== Apple liquid-glass layer ===== */
-.back,.minebtn{color:#f6f6f3;background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 1px rgba(255,255,255,.12),0 4px 14px rgba(0,0,0,.28);text-shadow:0 1px 1px rgba(0,0,0,.25);transition:transform .25s cubic-bezier(.3,1.4,.5,1),background .2s,box-shadow .2s}
-.back:hover,.minebtn:hover{color:#fff;border-color:rgba(255,255,255,.5);background:linear-gradient(180deg,rgba(255,255,255,.32),rgba(255,255,255,.14));transform:translateY(-1px)}
+.back,.minebtn{color:var(--hi);background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 1px rgba(255,255,255,.12),0 4px 14px rgba(0,0,0,.28);text-shadow:0 1px 1px rgba(0,0,0,.25);transition:transform .25s cubic-bezier(.3,1.4,.5,1),background .2s,box-shadow .2s}
+.back:hover,.minebtn:hover{color:var(--hi);border-color:rgba(255,255,255,.5);background:linear-gradient(180deg,rgba(255,255,255,.32),rgba(255,255,255,.14));transform:translateY(-1px)}
 .back:active,.minebtn:active{transform:scale(.97)}
 .card,.ctl,.chart{position:relative;border-radius:22px;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.04) 45%,rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.2);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 1px 0 0 rgba(255,255,255,.12),inset 0 -1px 1px rgba(255,255,255,.08),0 10px 30px rgba(0,0,0,.35)}
 .card{padding:18px 22px}.ctl{padding:20px}
-.card.hot .big{color:#7cc0ff}
+.card.hot .big{color:var(--acc2)}
 select{border-radius:14px;background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.3);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .seg{width:fit-content;max-width:100%;gap:2px;background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.22);border-radius:22px;padding:3px;box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 6px 20px rgba(0,0,0,.25);-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)}
 .seg button{border:0;border-radius:999px;background:transparent;color:inherit;transition:background .25s,box-shadow .25s}
-.seg button[aria-pressed=true]{color:#fff;background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.1));border:1px solid rgba(255,255,255,.4);box-shadow:inset 0 1px 1px rgba(255,255,255,.6),inset 0 -1px 2px rgba(255,255,255,.2),0 3px 10px rgba(0,0,0,.3);text-shadow:0 1px 1px rgba(0,0,0,.3)}
+.seg button[aria-pressed=true]{color:var(--hi);background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.1));border:1px solid rgba(255,255,255,.4);box-shadow:inset 0 1px 1px rgba(255,255,255,.6),inset 0 -1px 2px rgba(255,255,255,.2),0 3px 10px rgba(0,0,0,.3);text-shadow:0 1px 1px rgba(0,0,0,.3)}
 .seg input.segin{border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2)}
-.seg input.segin.on{background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.1));color:#fff;border-color:rgba(255,255,255,.4);box-shadow:inset 0 1px 1px rgba(255,255,255,.6),0 3px 10px rgba(0,0,0,.3)}
+.seg input.segin.on{background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.1));color:var(--hi);border-color:rgba(255,255,255,.4);box-shadow:inset 0 1px 1px rgba(255,255,255,.6),0 3px 10px rgba(0,0,0,.3)}
 /* switch */
 .chk input[type=checkbox]{-webkit-appearance:none;appearance:none;flex:none;position:relative;width:46px;height:20px;margin:2px 8px 2px 2px;border-radius:999px;background:rgba(120,120,128,.35);box-shadow:inset 0 1px 3px rgba(0,0,0,.2),0 0 0 .5px rgba(255,255,255,.25);cursor:pointer;transition:background .6s ease,box-shadow .6s;overflow:visible;accent-color:initial}
 .chk input[type=checkbox]::before{content:"";position:absolute;top:1.5px;left:1.5px;width:27px;height:17px;border-radius:999px;box-sizing:border-box;background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(255,255,255,.78));border:1px solid rgba(255,255,255,.7);box-shadow:inset 0 1px 1px #fff,0 2px 5px rgba(0,0,0,.22),0 .5px 1px rgba(0,0,0,.2);transition:transform .75s cubic-bezier(.25,1.08,.4,1),width .3s}
@@ -119,7 +114,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.1)}
 input[type=range]::-moz-range-thumb{width:27px;height:17px;border-radius:999px;background:#eceff5;border:1px solid rgba(255,255,255,.75);box-shadow:0 3px 8px rgba(0,0,0,.25)}
 .ctl .chk{display:flex;align-items:flex-start;gap:6px}.chk input[type=checkbox]{margin-top:4px}.seg{border-radius:20px}
 .fig.scroll{border-radius:22px;padding:14px 16px;background:linear-gradient(145deg,rgba(255,255,255,.1),rgba(255,255,255,.03) 45%,rgba(255,255,255,.07));border:1px solid rgba(255,255,255,.2);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 10px 30px rgba(0,0,0,.35)}
-.gwell{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 40%,rgba(0,0,0,.25));mask-image:linear-gradient(180deg,#000 40%,rgba(0,0,0,.25))}.strip.has-gw::before{display:none}
+
 /* slider: verbatim port of the SDM opacity slider rules */
 input[type=range]{-webkit-appearance:none;appearance:none;height:30px;margin:0;background:transparent;cursor:pointer;--p:80%}
 input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:999px;background:linear-gradient(90deg,#0a84ff var(--p),rgba(120,120,128,.3) var(--p))}
@@ -142,42 +137,85 @@ input[type=range]::-webkit-slider-thumb{width:28px;height:18px;margin-top:-6px;b
 input[type=range]:active::-webkit-slider-thumb{transform:scale(1.1)}
 input[type=range]::-moz-range-thumb{width:27px;height:17px}
 input[type=range],input[type=range]{border:0!important;background:transparent!important;padding:0!important;min-height:0!important;box-shadow:none!important}
+html{scroll-padding-top:64px}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.tbar{position:sticky;top:0;z-index:1100;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(2.4vw,16px)}
+.tbar .tin{max-width:1480px;height:56px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.tbar .navl{display:flex;flex:none;width:auto;min-width:0;margin:0}.tbar h1{margin:0 auto 0 0;font-family:inherit;font-size:17px;font-weight:600;line-height:1.2;letter-spacing:0;text-transform:none;color:var(--hi);white-space:nowrap}
+.tbar .icb{display:grid;place-items:center;box-sizing:border-box;flex:none;width:36px;height:36px;padding:0;margin:0;border:0;border-radius:9px;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;color:var(--t3);cursor:pointer}.tbar .icb:hover{background:rgba(255,255,255,.1);color:var(--hi)}
+.tbar #homebtn{width:30px;height:30px;background:#fff;color:#151716}.tbar #homebtn:hover{background:#dfe3da;color:#151716}
+.tl{display:flex;align-items:center;gap:4px}.tl a{font-size:15px;line-height:20px;color:var(--t3);padding:8px 10px;text-decoration:none;white-space:nowrap}.tl a:hover,.tl a[aria-current]{color:var(--hi)}
+:is(.tbar,.side) :is(a,button):focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.docs{display:grid;grid-template-columns:232px minmax(0,1fr);gap:0 36px;box-sizing:border-box;max-width:calc(1480px + 2*max(2.4vw,16px));margin:0 auto;padding:0 max(2.4vw,16px);align-items:start}.docs main{min-width:0}.docs .band{padding-inline:0}.docs .wrap{max-width:none}
+.side{position:sticky;top:57px;max-height:calc(100vh - 57px);overflow-y:auto;box-sizing:border-box;padding:34px 0 24px}
+.mg{display:flex;flex-direction:column;gap:2px;margin:0 0 22px}.mg b{font-size:13px;font-weight:600;line-height:20px;color:var(--t3);padding:0 12px 6px}.mg a{font-size:15px;line-height:21px;color:var(--t3);text-decoration:none;border-radius:10px;padding:7px 12px}.mg a:hover{color:var(--hi)}.mg a[aria-current]{color:var(--hi);background:rgba(255,255,255,.1)}
+
+.lead{margin:0 0 20px;max-width:80ch;font-size:17px;line-height:1.6;color:var(--t2)}@media(max-width:760px){.lead{font-size:15px}}@media(min-width:701px){.docs .mapwrap{grid-template-columns:minmax(0,1fr) minmax(230px,290px);align-items:start}.docs #map,.docs .mctl{box-sizing:border-box;height:660px;overflow-y:auto}.docs #map{overflow:hidden}}
+:root{--hh:57px}.subb{display:none}
+@media(max-width:1080px){:root{--hh:101px}html{scroll-padding-top:108px}.subb{display:block;height:44px;margin:0 calc(-1*max(2.4vw,16px));padding:0 max(2.4vw,16px);border-top:1px solid var(--line)}#mnub{display:flex;align-items:center;gap:12px;width:100%;height:43px;min-height:0;padding:0;border:0;border-radius:0;background:none;color:var(--hi);font:500 15px/1 Inter,system-ui,sans-serif;text-align:left}#mnub svg{color:var(--t3);flex:none}
+.docs{display:block}.side{position:static;padding:0;max-height:none;overflow:visible}#tnav{display:none;position:fixed;z-index:1090;left:0;top:var(--hh);width:min(320px,100%);max-height:calc(100vh - var(--hh));overflow-y:auto;box-sizing:border-box;background:var(--bg);border:solid var(--line);border-width:0 1px 1px 0;box-shadow:0 18px 30px rgba(0,0,0,.35);padding:16px max(1vw,8px) 4px}#tnav.open{display:block}.mg{margin-bottom:14px}.mg a{padding-block:9px}}
+@media(max-width:700px){.docs .mapwrap{grid-template-columns:minmax(0,1fr)}.docs .mctl{height:auto;overflow:visible}}
+@media(max-width:480px){.tbar .tin{gap:8px}.tbar h1{font-size:15px}}@media(max-width:389px){.tbar h1{font-size:13.5px}}@media(max-width:350px){.tbar .tin{gap:3px}.tbar .icb:not(#homebtn){width:32px}.tbar h1{font-size:12px}}
+:root,.mload,.nbox{--t2:#cfd3c8;--t3:#a9ada5;--hi:#fff;--well:#0f130f;--acc2:#7cc0ff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.tbar #homebtn{display:flex;align-items:center;gap:12px;width:auto;height:auto;background:none;color:var(--hi);font:700 20px/1.2 "Space Grotesk",sans-serif;letter-spacing:.18em;text-transform:none;text-shadow:none;white-space:nowrap}.tbar #homebtn:hover{background:none;color:var(--hi);transform:none}.tbar .navl{margin-right:auto}@media(max-width:600px){.tbar #homebtn{font-size:12px;letter-spacing:.1em}.tl{gap:0}.tl a{font-size:13px;padding:8px 6px}.tbar .tin{gap:2px}.tbar .icb:not(#homebtn){width:32px}}@media(max-width:370px){.tbar .tin{height:80px;flex-wrap:wrap;align-content:center;gap:0 4px}.tl{order:9;flex-basis:100%;margin-left:-6px}.tl a{padding-block:5px}:root{--hh:125px}html{scroll-padding-top:132px}}#modebtn span{display:grid}#modebtn .moon{display:none}
+.drv .drow{grid-template-columns:repeat(2,minmax(0,1fr))}.drv #curves{display:contents}.drv .drow>.gcard{display:flex;flex-direction:column}.drv .bars{flex:1;align-content:space-evenly}#inote:empty{display:none}@media(max-width:700px){.drv .drow{grid-template-columns:minmax(0,1fr)}}
+.bar .tip{background:var(--card);-webkit-backdrop-filter:none;backdrop-filter:none;border-color:var(--line);box-shadow:0 8px 22px rgba(0,0,0,.35)}@media(max-width:600px){.bar .tip{white-space:normal}}.bar:focus:not(:focus-visible){outline:0}
+.curve svg{cursor:crosshair;touch-action:pan-y}.curve svg:focus:not(:focus-visible){outline:0}.curve svg:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:6px}.rd{pointer-events:none}.rd[hidden]{display:none}.rd line{stroke:var(--t3);stroke-width:1;stroke-dasharray:3 3}.rd circle{fill:var(--acc);stroke:var(--hi);stroke-width:1.5}.rd rect{fill:var(--card);stroke:var(--acc)}.curve .rd text{fill:var(--hi);font:600 11.5px Inter,sans-serif;white-space:pre}
+.apa{list-style:none;padding:0;margin:14px 0 0}.apa li{padding-left:1.8em;text-indent:-1.8em;margin-bottom:12px;line-height:1.55;overflow-wrap:anywhere;max-width:100ch}.apa li[hidden]{display:none}#srcn h3{margin:22px 0 10px}#srcn .src{padding-left:1.2em;margin:0;max-width:100ch}#srcb,.more{margin-top:14px;min-height:40px;padding:0 18px;border-radius:999px;background:none;color:var(--hi);font-size:14px}.rank tr[hidden],.more[hidden]{display:none!important}@media(hover:hover){.tbar .icb:not(#homebtn){min-height:0}}#srcb:hover,.more:hover{background:rgba(127,127,127,.16)}
+html[data-mode=light]{color-scheme:light;--bg:#fbfbf9;--ink:#1a1d1a;--mute:#5a6058;--line:rgba(20,25,20,.17);--card:#fff;--acc:#1467c8;--t2:#3a403a;--t3:#5a6058;--hi:#111411;--well:#f0f1ed;--acc2:#1467c8}
+[data-mode=light] .mload,[data-mode=light] .nbox{color-scheme:dark;--ink:#f2f1ea;--mute:#a3a89d;--t2:#cfd3c8;--t3:#a9ada5;--hi:#fff}[data-mode=light] .nbox{background-color:#0b0d0b;box-shadow:none}
+[data-mode=light] #modebtn .sun{display:none}[data-mode=light] #modebtn .moon{display:grid}
+[data-mode=light] :is(.gcard,.curve,.card,#iseg button){background:#fff;border-color:var(--line);box-shadow:0 1px 3px rgba(0,0,0,.07)}[data-mode=light] #iseg button:hover{border-color:rgba(20,25,20,.4)}[data-mode=light] #iseg button[aria-pressed=true]{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+[data-mode=light] .mg a[aria-current],[data-mode=light] .tbar .icb:not(#homebtn):hover{background:rgba(20,25,20,.08)}
+[data-mode=light] .curve text{fill:var(--mute)}[data-mode=light] .curve .rd text{fill:var(--hi)}[data-mode=light] .curve .ln{stroke:#1467c8;filter:none}[data-mode=light] .curve .bd{fill:#1467c8;fill-opacity:.15}[data-mode=light] .curve svg line[stroke="#2b2f2b"]{stroke:rgba(20,25,20,.13)}[data-mode=light] .curve svg line[stroke="#555"]{stroke:rgba(20,25,20,.45)}
+[data-mode=light] .bar .tr{background:#e8eae4;border-color:transparent;box-shadow:none}[data-mode=light] .bar .fl{box-shadow:none}[data-mode=light] .bar:hover{background:rgba(20,25,20,.04)}
+[data-mode=light] .back:not(.icb){color:var(--hi);background:#fff;border-color:rgba(20,25,20,.3);box-shadow:none;text-shadow:none}[data-mode=light] .back:not(.icb):hover{background:#f0f1ed}
+[data-mode=light] .seg{background:#e8eae4;border-color:transparent;box-shadow:none}[data-mode=light] .seg button[aria-pressed=true]{background:#fff;border-color:var(--line);box-shadow:0 1px 3px rgba(0,0,0,.15);text-shadow:none}[data-mode=light] .hot td{color:#b3261e}[data-mode=light] .ramp,[data-mode=light] #lcramp{border-color:rgba(20,25,20,.25)!important;box-shadow:none}
+.lgw{position:relative;flex:none}.lgm{display:none;position:absolute;right:0;top:100%;padding-top:8px;z-index:1200}.lgw.open .lgm{display:block}.lgm>div{min-width:148px;padding:5px;background:var(--bg);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 28px rgba(0,0,0,.35)}.lgm button{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:36px;margin:0;padding:8px 10px;border:0;border-radius:7px;background:none;box-shadow:none;color:var(--t2);font:400 15px/20px Inter,system-ui,sans-serif;text-align:left;cursor:pointer}.lgm button:hover{background:rgba(255,255,255,.08);color:var(--hi)}.lgm button[aria-pressed=true]{color:var(--hi);font-weight:500}.lgm button[aria-pressed=true]::after{content:"";width:5px;height:10px;margin:-3px 3px 0 12px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}.tbar .icb:not(#homebtn){width:36px;transition:background .15s,color .15s;transform:none}.lgw.open #langbtn{background:rgba(255,255,255,.1);color:var(--hi)}[data-mode=light] .lgw.open #langbtn,[data-mode=light] .lgm button:hover{background:rgba(20,25,20,.08)}[data-mode=light] .lgm>div{box-shadow:0 12px 28px rgba(0,0,0,.14)}@media(max-width:400px){.tbar .icb:not(#homebtn){width:32px;height:32px}}
+:is(#map,.mload,.mctl,.gcard,.curve,.card,.chart,.nbox,#iseg button,.lgm>div,.leaflet-bar,.leaflet-popup-content-wrapper,.leaflet-tooltip,.bar,.bar .tip,.mctl select,.mg a,.tbar .icb,.more,#srcb,.minebtn,.popleg,.plaleg,.lc-tip,.curve svg){border-radius:12px!important}
+.leaflet-bar{overflow:hidden}@media(max-width:700px) and (hover:hover){.docs #map,.docs .mctl{box-sizing:border-box;height:640px}.docs .mctl{overflow-y:auto}}
+#srcb,.more{display:inline-flex;align-items:center;justify-content:center;width:44px;height:36px;min-height:0;padding:0}#srcb svg,.more svg{transition:transform .2s}#srcb[aria-expanded=true] svg,.more[aria-expanded=true] svg{transform:rotate(180deg)}
+
+/* ---- this page ---- */
+:root{--red:#ff4b3e;--grid:rgba(242,241,234,.1)}html[data-mode=light]{--red:#c62b1f;--grid:rgba(20,25,20,.1);--c0:#c8571b;--c1:#1a1d1a;--c2:#1c8a43;--c3:#1467c8;--c4:#7a45d6}
+.sh{font-size:20px;margin:26px 0 0}.cards{margin-top:14px}.cards .card p{color:var(--t2)}
+.brd{align-items:start}.brd p{margin:0 0 14px;color:var(--t2)}.brd p.note{color:var(--mute)}.brd .fig{margin-bottom:12px}
+.gcard{border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.04) 45%,rgba(255,255,255,.08))}.ptab{padding:8px 14px}.ptab tr:last-child td{border-bottom:0}.ckb{padding:14px 16px}
+.docs main{container-type:inline-size}.sim{grid-template-columns:minmax(270px,330px) minmax(0,1fr)}@media(max-width:960px){.sim .out{order:0}}@container(max-width:820px){.sim,.two,.two[style]{grid-template-columns:minmax(0,1fr)}.sim .out{order:-1}}
+.fig.scroll,.ctl,.seg,select,.seg input.segin{border-radius:12px!important}.seg button{border-radius:9px!important}
+#checks h2,#precedents h2,#breeding h2{margin-bottom:16px}.card h3{margin-bottom:6px}.headline{font-size:18px}#tb td:first-child{min-width:170px}#tb td:nth-child(2){white-space:normal;min-width:110px}@media(max-width:600px){#tb td,#tb td:first-child{min-width:0!important}}.seg{box-sizing:border-box}.ctl .seg{flex-wrap:nowrap}.ctl .seg button{white-space:nowrap}#poach button{padding:0 6px;font-size:13px}@media(max-width:359px){.ctl .seg button{font-size:12.5px;padding:0 6px}#poach button{padding:0 3px;font-size:11.5px}}@media(max-width:600px){.legend span,.stack td{white-space:normal!important}}.ctl label,.startbar{max-width:100%}
+#leg{display:grid;grid-template-columns:max-content max-content;grid-template-rows:repeat(4,auto);grid-auto-flow:column;gap:7px 44px;justify-content:start;align-items:center;margin:14px 0 18px}#leg .leghd{grid-row:1;grid-column:1/-1;margin:0;width:auto}#leg span{display:grid;grid-template-columns:20px 1fr;gap:10px;align-items:center;margin:0;line-height:20px}#leg span i{width:20px;margin:0}@container (max-width:640px){#leg{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-auto-flow:row}#leg .leghd{grid-row:auto}#leg span{white-space:normal}}.out{container-type:inline-size}
+.chart svg{cursor:crosshair}.ctip{position:absolute;z-index:3;top:12px;left:0;pointer-events:none;min-width:190px;max-width:260px;padding:9px 11px;border-radius:12px;background:var(--bg);border:1px solid var(--line);box-shadow:0 8px 22px rgba(0,0,0,.35);font-size:12.5px;line-height:1.35}.ctip[hidden]{display:none}.ctip b{display:block;font-size:13px;margin-bottom:4px}.ctip div{display:grid;grid-template-columns:10px 1fr auto;gap:7px;align-items:baseline;color:var(--t2);padding:1px 0}.ctip i{width:9px;height:9px;border-radius:50%}.ctip strong{color:var(--hi);font-variant-numeric:tabular-nums}
+[data-mode=light] :is(.ctl,.chart,.fig.scroll){background:#fff;border-color:var(--line);box-shadow:0 1px 3px rgba(0,0,0,.07)}[data-mode=light] :is(select,.seg input.segin){background:#fff;color:var(--ink);border-color:var(--line);box-shadow:none}[data-mode=light] .seg input.segin.on{background:#fff;border-color:var(--acc)}[data-mode=light] .chk input[type=checkbox]:not(:checked){background:#c3c8bf}
 </style>
 </head>
 <body>
-<header class="band strip"><canvas class="gwell" aria-hidden="true"></canvas><div class="wrap">
-<div class="topbar"><div class="navl"><a class="back" href="../index.html" data-t="t0">← Back to Main Page</a></div><button type="button" class="back langbtn" id="langbtn" lang="id"><span class="lf">Bahasa Indonesia</span><span class="ls">Bahasa</span></button></div>
-<h1 data-t="t1">Javan rhino recovery simulation</h1>
-<p data-t="t2">How many Javan rhinos are left decides what to do next. This model projects the Ujung Kulon population from two starting counts and compares full protection, habitat recovery and captive breeding, including when to start and which mitochondrial haplotypes to catch.</p>
-</div></header>
+<header class="tbar" id="top"><div class="tin"><div class="navl"><a class="back icb" id="homebtn" href="../index.html" title="Back to main page"><span>TRY SURYA HARAPAN</span></a></div><h1 class="sr"><span data-t="t1">Javan rhino recovery simulation</span></h1><nav class="tl" aria-label="Main page"><a href="../index.html#papers" data-t="nv1">Research</a><a href="../index.html#project" data-t="nv2">Project</a></nav><div class="lgw" id="lgw"><button type="button" class="icb" id="langbtn" aria-label="Language" aria-haspopup="true" aria-expanded="false" aria-controls="lgm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.600 3.800 9s-1.200 6.400-3.800 9c-2.600-2.600-3.800-5.600-3.800-9s1.200-6.400 3.800-9z"/></svg></button><div class="lgm" id="lgm"><div><button type="button" lang="en" data-l="en">English</button><button type="button" lang="id" data-l="id">Indonesia</button></div></div></div><button type="button" class="icb" id="modebtn" aria-label="Light mode" title="Light mode"><span class="sun"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"/></svg></span><span class="moon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></span></button></div><div class="subb"><button type="button" id="mnub" aria-expanded="false" aria-controls="tnav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18M3 12h12M3 19h15"/></svg><span id="mnun"></span></button></div></header>
 
+<div class="docs"><aside class="side"><nav id="tnav" aria-label="Sections"><div class="mg"><b data-t="mg1">Getting started</b><a href="#now" data-t="mi1">Population today</a><a href="#breeding" data-t="mi2">Breeding rate</a><a href="#precedents" data-t="mi3">Precedents</a></div><div class="mg"><b data-t="mg2">Simulation</b><a href="#sim" data-t="mi4">Scenario bench</a><a href="#startyear" data-t="mi5">When to start</a></div><div class="mg"><b data-t="mg3">About the model</b><a href="#assume" data-t="mi6">Assumptions</a><a href="#checks" data-t="mi7">Model checks</a><a href="#sources" data-t="mi8">Sources</a></div></nav></aside>
 <main>
-<section class="band"><div class="wrap">
-<div class="lab" data-t="t3">How many are left?</div>
+<section class="band" id="now"><div class="wrap">
+<h2 data-t="t1">Javan rhino recovery simulation</h2>
+<p class="lead" data-t="t2">How many Javan rhinos are left decides what to do next. This model projects the Ujung Kulon population from two starting counts and compares full protection, habitat recovery and captive breeding, including when to start and which mitochondrial haplotypes to catch.</p>
+<h3 class="sh" data-t="t3">How many are left?</h3>
 <div class="cards">
  <div class="card"><div class="lab" data-t="t4">Government, 2025</div><div class="big">87–100</div><p data-t="t5">Ministry of Forestry estimate for Ujung Kulon. Modelled at the low end, 87.</p></div>
- <div class="card hot"><div class="lab">IUCN / IRF, 2025</div><div class="big">≈50</div><p data-t="t6">76 estimated in 2022, minus 26 rhinos (mostly males) that poachers confessed to killing in 2019–2023.</p></div>
+ <div class="card hot"><div class="lab">IRF, 2025</div><div class="big">≈50</div><p data-t="t6">76 estimated in 2022, minus 26 rhinos (mostly males) that poachers confessed to killing in 2019–2023.</p></div>
 </div>
 </div></section>
 
-<section class="band" style="padding-top:0"><div class="wrap two">
- <div>
-  <h2 data-t="t7">How fast can a female breed?</h2>
-  <p style="color:#cfd3c8;margin-top:0" data-t="t8">Desy, a wild female in Ujung Kulon, has had five calves since 2013, one every 3.4 years on average. That matches the 33% yearly breeding rate used in the 2016 PHVA. At the Sumatran Rhino Sanctuary in Way Kambas, the most successful mother, Ratu, had three calves in 2012–2023, one every 5.6 years. Rosa had one calf after eight pregnancy losses, and Delilah, born at the sanctuary, had her first in 2023.</p>
-  <div class="fig scroll"><svg id="tl" style="min-width:560px" viewBox="0 0 720 300" role="img" aria-label="Timeline of calves per mother: Desy in the wild versus Ratu, Rosa and Delilah at the Sumatran Rhino Sanctuary"></svg></div>
-  <p class="note" style="display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:4px"><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#e8783f;margin-right:6px"></i><span data-t="t9">Javan rhino</span></span><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#6fb7ff;margin-right:6px"></i><span data-t="t10">Sumatran rhino</span></span></p>
-  <p class="note" style="margin-top:0" data-t="t11">There is no record of Javan rhinos breeding in captivity, so the model uses the Sumatran Rhino Sanctuary (SRS) record for captive breeding. Model rates: wild ≈ 0.33 births per adult female per year; SRS-like ≈ 0.12 (5 births from 3 mothers over about 42 breeding-age female-years, 2012–2025).</p>
- </div>
- <div class="prec">
-  <div class="lab" data-t="t12">Precedents</div>
-  <div class="card"><h3>Nepal: from Chitwan to new sites</h3><p data-t="t13">Nepal moved 104 greater one-horned rhinos out of Chitwan in 1986–2023 to Bardia, Suklaphanta and Koshi Tappu, 88 of them to Bardia. Bardia's rhinos still fell from 67 in 2000 to 22 by 2008 during a poaching surge, so more were moved in. <b style="color:#ff4b3e">New sites only grow when protection holds.</b></p></div>
-  <div class="card"><h3>Santiapillai &amp; Suprahman, 1986</h3><p data-t="t14">With 54 rhinos, they advised waiting until the population reached about 80, and starting with free-range breeding of a few animals inside the park complex.</p></div>
- </div>
+<section class="band" id="breeding" style="border-top:1px solid var(--line)"><div class="wrap">
+<h2 data-t="t7">How fast can a female breed?</h2>
+<div class="two brd"><div><div class="fig scroll"><svg id="tl" style="min-width:520px" viewBox="0 0 720 300" role="img" aria-label="Timeline of calves per mother: Desy in the wild versus Ratu, Rosa and Delilah at the Sumatran Rhino Sanctuary"></svg></div><p class="note" style="display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:4px"><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c0);margin-right:6px"></i><span data-t="t9">Javan rhino</span></span><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c3);margin-right:6px"></i><span data-t="t10">Sumatran rhino</span></span></p></div><div><p data-t="t8">Desy, a wild female in Ujung Kulon, has had five calves since 2013, one every 3.4 years on average. That matches the 33% yearly breeding rate used in the 2016 PHVA. At the Sumatran Rhino Sanctuary in Way Kambas, the most successful mother, Ratu, had three calves in 2012–2023, one every 5.6 years. Rosa had one calf after eight pregnancy losses, and Delilah, born at the sanctuary, had her first in 2023.</p><p class="note" data-t="t11">There is no record of Javan rhinos breeding in captivity, so the model uses the Sumatran Rhino Sanctuary (SRS) record for captive breeding. Model rates: wild ≈ 0.33 births per adult female per year; SRS-like ≈ 0.12 (5 births from 3 mothers over about 42 breeding-age female-years, 2012–2025).</p></div></div>
+</div></section>
+<section class="band" id="precedents" style="border-top:1px solid var(--line)"><div class="wrap">
+<h2 data-t="t12">Precedents</h2>
+<div class="cards" style="margin-top:14px"><div class="card"><h3>Nepal: from Chitwan to new sites</h3><p data-t="t13">Nepal moved 104 greater one-horned rhinos out of Chitwan in 1986–2023 to Bardia, Suklaphanta and Koshi Tappu, 88 of them to Bardia. Bardia's rhinos still fell from 67 in 2000 to 22 by 2008 during a poaching surge, so more were moved in. <b style="color:var(--red)">New sites only grow when protection holds.</b></p></div><div class="card"><h3>Santiapillai &amp; Suprahman, 1986</h3><p data-t="t14">With 54 rhinos, they advised waiting until the population reached about 80, and starting with free-range breeding of a few animals inside the park complex.</p></div></div>
 </div></section>
 
 <section class="band" id="sim" style="border-top:1px solid var(--line)"><div class="wrap">
 <h2 data-t="t15">Scenario bench</h2>
-<p class="note" style="margin-top:0" data-t="t16">Each run simulates every rhino, year by year from 2026 to 2126: births, deaths, inbreeding and mitochondrial lineage. The orange line lets poaching continue; the other four assume full protection (no more poaching). 200 runs per strategy; lines show the median of all runs.</p>
+<p class="lead" data-t="t16">Each run simulates every rhino, year by year from 2026 to 2126: births, deaths, inbreeding and mitochondrial lineage. The orange line lets poaching continue; the other four assume full protection (no more poaching). 200 runs per strategy; lines show the median of all runs.</p>
 <div class="sim">
  <form class="ctl" id="ctl" onsubmit="return false">
   <fieldset><legend data-t="t17">Population</legend>
@@ -203,23 +241,23 @@ input[type=range],input[type=range]{border:0!important;background:transparent!im
  </form>
  <div class="out">
   <div class="startbar"><span class="lab" data-t="t36">Starting population</span><div class="seg" id="n0"></div></div>
-  <p class="headline" id="head">Running the model…</p>
-  <div class="chart" id="chart"><svg id="cv" aria-label="Projected Javan rhino numbers under five strategies"></svg><span class="busy" id="busy"></span></div>
+  <p class="sr" aria-live="polite" id="head">Running the model…</p>
+  <div class="chart" id="chart"><svg id="cv" aria-label="Projected Javan rhino numbers under five strategies"></svg><span class="busy" id="busy"></span><div class="ctip" id="ctip" hidden></div></div>
   <div class="legend" id="leg"></div>
-  <div class="scroll"><table class="stack"><thead><tr><th data-t="t37">Strategy</th><th data-t="t38">Reaches target</th><th>Median 2050</th><th>Median 2126</th><th data-t="t39">Extinction risk</th><th data-t="t40">Haplotype 2 kept</th><th data-t="t41">Gene diversity kept</th></tr></thead><tbody id="tb"></tbody></table></div>
+  <div class="scroll gcard ptab"><table class="stack"><thead><tr><th data-t="t37">Strategy</th><th data-t="t38">Reaches target</th><th>Median 2050</th><th>Median 2126</th><th data-t="t39">Extinction risk</th><th data-t="t40">Haplotype 2 kept</th><th data-t="t41">Gene diversity kept</th></tr></thead><tbody id="tb"></tbody></table></div>
   <p class="note" id="tnote"></p>
  </div>
 </div>
 </div></section>
 
-<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+<section class="band" id="startyear" style="border-top:1px solid var(--line)"><div class="wrap">
 <h2 data-t="t42">When should captive breeding start?</h2>
-<p class="note" style="margin-top:0" data-t="t43">Full protection, habitat recovery and captive breeding in JRSCA together, with the settings above, changing only the start year.</p>
-<div class="scroll"><table class="stack"><thead><tr><th data-t="t25">Start year</th><th data-t="t44">Founders moved</th><th data-t="t38">Reaches target</th><th>Median 2050</th><th data-t="t45">JRSCA group alive in 2126</th><th data-t="t40">Haplotype 2 kept</th><th data-t="t39">Extinction risk</th></tr></thead><tbody id="sw"><tr><td colspan="7" class="note">Waiting for the main run…</td></tr></tbody></table></div>
+<p class="lead" data-t="t43">Full protection, habitat recovery and captive breeding in JRSCA together, with the settings above, changing only the start year.</p>
+<div class="scroll gcard ptab"><table class="stack"><thead><tr><th data-t="t25">Start year</th><th data-t="t44">Founders moved</th><th data-t="t38">Reaches target</th><th>Median 2050</th><th data-t="t45">JRSCA group alive in 2126</th><th data-t="t40">Haplotype 2 kept</th><th data-t="t39">Extinction risk</th></tr></thead><tbody id="sw"><tr><td colspan="7" class="note">Waiting for the main run…</td></tr></tbody></table></div>
 <p class="note" id="swnote"></p>
 </div></section>
 
-<section class="band" style="border-top:1px solid var(--line)"><div class="wrap cols">
+<section class="band" id="assume" style="border-top:1px solid var(--line)"><div class="wrap cols">
  <div><h2 data-t="t46">What "full protection" means here</h2>
   <p data-t="t47">In the model it means no rhinos are poached from 2027 onward. In the 2016 PHVA, adult mortality was the parameter with the largest effect on growth, and poaching was the only threat that drove modelled populations extinct. In practice that takes intensive Rhino Protection Unit patrols, camera-trap monitoring that would detect missing animals, secure handling of monitoring data, and support from villages around the park.</p></div>
  <div><h2 data-t="t48">Haplotypes and sex ratio</h2>
@@ -227,33 +265,38 @@ input[type=range],input[type=range]{border:0!important;background:transparent!im
  <div><h2 data-t="t50">Model and limits</h2>
   <p data-t="t51">Parameters follow the 2016 Javan rhino PHVA: first breeding at 7 years, last at 35, 33% of adult females breeding each year (falling to 16% near capacity), mortality of 15% for calves, 2% for ages 1–6 and 4% for adults, 80% of males in the breeding pool, 20% environmental variation and inbreeding depression of 6.29 lethal equivalents (this model also assumes half of these are lethal alleles that selection can purge, the Vortex default). Run with the PHVA's own settings, it gives a mean of about 53 rhinos after 100 years (PHVA baseline mean 56). Poaching removes adults, three times more often males. Because breeding rises as numbers fall, poaching here hurts less than in the PHVA, which found 1% a year gave a 6% extinction risk and 2% a year a 68% risk over 100 years. Numbers are projections for comparing strategies, not forecasts.</p></div>
 </div></section>
-<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+<section class="band" id="checks" style="border-top:1px solid var(--line)"><div class="wrap">
 <h2 id="ckh">Model checks</h2>
 <div class="two" style="gap:28px">
- <div><h3 id="ck1h" style="margin:0 0 6px"></h3><p class="note" id="ck1p"></p><table id="ck1" style="width:100%;border-collapse:collapse;font-size:14px"></table><p class="note" id="ck1n" style="margin-top:8px"></p></div>
- <div><h3 id="ck2h" style="margin:0 0 6px"></h3><p class="note" id="ck2p"></p><svg id="ck2" viewBox="0 0 560 300" style="width:100%;height:auto;display:block" role="img"></svg><p class="note" id="ck2n" style="margin-top:8px"></p></div>
+ <div><h3 id="ck1h" style="margin:0 0 6px"></h3><p class="note" id="ck1p"></p><div class="scroll gcard ptab"><table id="ck1" style="width:100%;border-collapse:collapse;font-size:14px"></table></div><p class="note" id="ck1n" style="margin-top:8px"></p></div>
+ <div><h3 id="ck2h" style="margin:0 0 6px"></h3><p class="note" id="ck2p"></p><div class="gcard ckb"><svg id="ck2" viewBox="0 0 560 300" style="width:100%;height:auto;display:block" role="img"></svg></div><p class="note" id="ck2n" style="margin-top:8px"></p></div>
 </div>
 </div></section>
 
-<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+<section class="band" id="sources" style="border-top:1px solid var(--line)"><div class="wrap">
 <h2 data-t="t52">Sources</h2>
-<ol class="src">
-<li data-t="t53">Haryono M., Miller P.S., Lees C. et al. (eds) 2016. <i>Population and Habitat Viability Assessment for the Javan Rhino</i>. IUCN/SSC Conservation Breeding Specialist Group. Source of model parameters.</li>
-<li data-t="t54">Putra W.P.B., Syamsudin M. &amp; Firdaus A.Y. 2020. Population structure analysis of Javan rhinoceros at Ujung Kulon National Park, West Java. <i>Buletin Plasma Nutfah</i> 26(2): 103–108. Source of the 1.2:1 male:female sex ratio (68 rhinos, 2019).</li>
-<li>Santiapillai C. &amp; Suprahman H. 1986. The proposed translocation of the Javan rhinoceros. <i>Biological Conservation</i> 38: 11–19.</li>
-<li data-t="t55">ANTARA, 2025. Ministry of Forestry estimate of 87–100 Javan rhinos; Operation Merah Putih translocation to JRSCA.</li>
-<li data-t="t56">International Rhino Foundation / IUCN SSC Asian Rhino Specialist Group, 2025. Javan rhino estimate falls from 76 to about 50 after 26 rhinos were poached, mostly males.</li>
-<li data-t="t57">The Kathmandu Post, 2026. 104 rhinos translocated from Chitwan, 1986–2023. Thapa K. et al. 2013. <i>Oryx</i> 47: 345–351; Bardia decline from 67 in 2000 to 22 by 2008, and the Asian Rhino Specialist Group recommendation that founder populations exceed 100. Mongabay, 2017.</li>
-</ol>
+<ul class="src apa" id="src">
+<li>ANTARA News. (2025, August 8). <i>Ministry claims Indonesia sole guardian of Javan rhinos</i>. <a href="https://en.antaranews.com/news/372125/ministry-claims-indonesia-sole-guardian-of-javan-rhinos" target="_blank" rel="noopener">https://en.antaranews.com/news/372125/ministry-claims-indonesia-sole-guardian-of-javan-rhinos</a></li>
+<li>Hance, J. (2025, August 13). <i>Javan rhino numbers plunge; Sumatran rhinos remain near extinction: Report</i>. Mongabay. <a href="https://news.mongabay.com/2025/08/javan-rhino-numbers-plunge-sumatran-rhinos-remain-near-extinction-report/" target="_blank" rel="noopener">https://news.mongabay.com/2025/08/javan-rhino-numbers-plunge-sumatran-rhinos-remain-near-extinction-report/</a></li>
+<li>Haryono, M., Miller, P. S., Lees, C., Ramono, W., Purnomo, A., Long, B., Sectionov, I., Waladi Isnan, B. D., Aji, B. D., Talukdar, B., &amp; Ellis, S. (Eds.). (2016). <i>Population and habitat viability assessment for the Javan rhino</i>. IUCN/SSC Conservation Breeding Specialist Group. <a href="https://portals.iucn.org/library/node/45904" target="_blank" rel="noopener">https://portals.iucn.org/library/node/45904</a></li>
+<li hidden>International Rhino Foundation. (2025, August 7). <i>Report: Global rhino count shows Javan rhinos dwindling in Southeast Asia, black rhinos increase in Africa</i> [Press release]. <a href="https://rhinos.org/blog/news-room/global-rhino-population-estimates-2025/" target="_blank" rel="noopener">https://rhinos.org/blog/news-room/global-rhino-population-estimates-2025/</a></li>
+<li hidden>Paudel, R. K., &amp; Paudel, M. (2026, June 5). Wildlife translocation falls short of conservation goals. <i>The Kathmandu Post</i>. <a href="https://kathmandupost.com/national/2026/06/05/wildlife-translocation-falls-short-of-conservation-goals" target="_blank" rel="noopener">https://kathmandupost.com/national/2026/06/05/wildlife-translocation-falls-short-of-conservation-goals</a></li>
+<li hidden>Putra, W. P. B., Syamsudin, M., &amp; Firdaus, A. Y. (2020). Population structure analysis of Javan rhinoceros at Ujung Kulon National Park, West Java. <i>Buletin Plasma Nutfah</i>, <i>26</i>(2), 103–108.</li>
+<li hidden>Santiapillai, C., &amp; Suprahman, H. (1986). The proposed translocation of the Javan rhinoceros <i>Rhinoceros sondaicus</i>. <i>Biological Conservation</i>, <i>38</i>(1), 11–19. <a href="https://doi.org/10.1016/0006-3207(86)90016-9" target="_blank" rel="noopener">https://doi.org/10.1016/0006-3207(86)90016-9</a></li>
+<li hidden>Thapa, K., Nepal, S., Thapa, G., Bhatta, S. R., &amp; Wikramanayake, E. (2013). Past, present and future conservation of the greater one-horned rhinoceros <i>Rhinoceros unicornis</i> in Nepal. <i>Oryx</i>, <i>47</i>(3), 345–351. <a href="https://doi.org/10.1017/S0030605311001670" target="_blank" rel="noopener">https://doi.org/10.1017/S0030605311001670</a></li>
+<li hidden>Triferna, P., &amp; Adji, R. (2025, August 29). <i>Forestry Ministry starts operation to translocate two Javan rhinos</i>. ANTARA News. <a href="https://jatim.antaranews.com/berita/967645/forestry-ministry-starts-operation-to-translocate-two-javan-rhinos" target="_blank" rel="noopener">https://jatim.antaranews.com/berita/967645/forestry-ministry-starts-operation-to-translocate-two-javan-rhinos</a></li>
+</ul>
+<div id="srcn" hidden><h3 data-t="sn">Data notes</h3><ul class="src"><li data-t="n1">Model parameters: Haryono et al. (2016).</li><li data-t="n2">Sex ratio of 1.2 males per female (68 rhinos, 2019): Putra et al. (2020).</li><li data-t="n3">Government estimate of 87–100 rhinos: ANTARA News (2025). Operation Merah Putih, the translocation to JRSCA: Triferna and Adji (2025).</li><li data-t="n4">Decline from 76 to about 50 rhinos: International Rhino Foundation (2025). The 26 rhinos poached, mostly males: Hance (2025).</li><li data-t="n5">104 rhinos moved from Chitwan, 1986–2023: Paudel and Paudel (2026). Bardia decline from 67 in 2000 to 22 by 2008, and the Asian Rhino Specialist Group recommendation that founder populations exceed 100: Thapa et al. (2013); Mongabay, 2017.</li></ul></div>
+<button type="button" id="srcb" aria-expanded="false" aria-controls="src"></button>
 </div></section>
 <section class="band" style="border-top:1px solid var(--line)"><div class="wrap nextsim">
- <div><div class="lab" data-t="mine0">Also in Ujung Kulon</div><p data-t="mine1">Sea mining off the park's coast is another recent threat. See how its impact could spread with real ocean currents.</p></div>
- <a class="back minebtn" href="../mining/index.html" data-t="mine">Explore sea mining simulation →</a>
+ <div><p data-t="mine1">A second habitat needs suitable forest. See where the habitat suitability model finds it on Java and Sumatra.</p></div>
+ <a class="back minebtn" href="../sdm/index.html" data-t="mine">Explore habitat suitability →</a>
 </div></section>
-</main>
+</main></div>
 
-<script>window.I18N={"mine":"Jelajahi simulasi tambang laut →","mine0":"Juga di Ujung Kulon","mine1":"Tambang laut di lepas pantai taman nasional adalah ancaman terbaru lainnya. Lihat bagaimana dampaknya dapat menyebar mengikuti arus laut nyata.","t0": "← Kembali ke Halaman Utama", "t1": "Simulasi pemulihan badak jawa", "t2": "Jumlah badak jawa yang tersisa menentukan langkah selanjutnya. Simulasi ini memproyeksikan populasi Ujung Kulon dari dua angka awal dan membandingkan perlindungan penuh, pemulihan habitat, dan penangkaran JRSCA, termasuk kapan dimulai dan pertimbangan haplotipe mitokondria.", "t3": "Berapa yang tersisa?", "t4": "Pemerintah, 2025", "t5": "Perkiraan Kementerian Kehutanan untuk Ujung Kulon. Dimodelkan pada batas bawah, 87.", "t6": "76 individu diperkirakan pada 2022, dikurangi 26 badak (sebagian besar jantan) yang diakui pemburu telah dibunuh pada 2019–2023.", "t7": "Seberapa cepat betina dapat berkembang biak?", "t8": "Desy, betina liar di Ujung Kulon, telah melahirkan lima anak sejak 2013, rata-rata satu anak setiap 3,4 tahun. Angka ini sesuai dengan laju perkembangbiakan tahunan 33% yang digunakan dalam PHVA 2016. Sedangkan spesies Badak Sumatra di Suaka Rhino Sumatera (SRS) Way Kambas, induk paling berhasil, Ratu, melahirkan tiga anak pada 2012–2023, satu setiap 5,6 tahun. Rosa melahirkan satu anak setelah delapan kali keguguran, dan Delilah, yang lahir di suaka, melahirkan anak pertamanya pada 2023.", "t9": "Badak jawa", "t10": "Badak sumatera", "t11": "Belum ada catatan badak jawa berkembang biak di penangkaran, sehingga model memakai catatan Suaka Rhino Sumatera (SRS) untuk penangkaran. Laju dalam model: liar ≈ 0,33 kelahiran per betina dewasa per tahun; mirip SRS ≈ 0,12 (5 kelahiran dari 3 induk selama sekitar 42 tahun-betina usia kawin, 2012–2025).", "t12": "Preseden", "t13": "Nepal memindahkan 104 badak india bercula satu dari Chitwan pada 1986–2023 ke Bardia, Suklaphanta dan Koshi Tappu, 88 di antaranya ke Bardia. Badak di Bardia tetap turun dari 67 pada 2000 menjadi 22 pada 2008 saat lonjakan perburuan, sehingga lebih banyak badak didatangkan. <b style=\"color:#ff4b3e\">Lokasi baru dapat diusulkan jika perlindungan kawasan terjamin.</b>", "t14": "Dengan 54 badak, mereka menyarankan menunggu hingga populasi mencapai sekitar 80, lalu memulai pengembangbiakan semi-alami beberapa individu di dalam kawasan taman nasional.", "t15": "Simulasi skenario", "t16": "Setiap simulasi menghitung setiap badak, tahun demi tahun dari 2026 hingga 2126: kelahiran, kematian, perkawinan sedarah, dan garis keturunan mitokondria. Garis oranye membiarkan perburuan berlanjut; empat garis lainnya mengasumsikan perlindungan penuh (tanpa perburuan lagi). 200 simulasi per strategi; garis menunjukkan median seluruh simulasi.", "t17": "Populasi", "t18": "Jantan dalam populasi: <b id=\"maleV\"></b>", "t19": "Betina pembawa haplotipe 2: <b id=\"h2V\"></b>", "t20": "Daya dukung Ujung Kulon", "t21": "Ancaman", "t22": "Laju perburuan dalam skenario perburuan (individu dewasa dibunuh per tahun, sebagian besar jantan). Laju perburuan 2019–2023 (26 badak dibunuh) sekitar 7% per tahun.", "t23": "Tsunami atau bencana (1% per tahun, membunuh separuh populasi) dan wabah penyakit (2% per tahun, membunuh 10%)", "t24": "Penangkaran di JRSCA", "t24n": "JRSCA (Javan Rhino Study and Conservation Area)", "t25": "Tahun mulai", "t26": "Individu pendiri yang ditangkap dari Ujung Kulon", "t27": "Betina, haplotipe 1", "t28": "Betina, haplotipe 2", "t29": "Jantan", "t30": "Kinerja perkembangbiakan di lokasi", "t31": "Daya tampung lokasi penangkaran", "t32": "Kematian saat penangkapan per individu: <b id=\"capV\"></b>", "t33": "Tambahkan satu jantan dari Ujung Kulon setiap 8 tahun", "t34": "Target pemulihan", "t35": "80: ukuran yang ditetapkan Santiapillai &amp; Suprahman (1986) sebelum translokasi apa pun. 100: ukuran yang direkomendasikan Asian Rhino Specialist Group untuk populasi badak baru di Nepal.", "t36": "Populasi awal", "t37": "Strategi", "t38": "Mencapai target", "t39": "Risiko kepunahan", "t40": "Haplotipe 2 bertahan", "t41": "Keragaman genetik tersisa", "t42": "Kapan penangkaran sebaiknya dimulai?", "t43": "Perlindungan penuh, pemulihan habitat, dan penangkaran di JRSCA sekaligus, dengan pengaturan di atas, hanya mengubah tahun mulai.", "t44": "Pendiri dipindahkan", "t45": "Kelompok JRSCA bertahan pada 2126", "t46": "Arti \"perlindungan penuh\" di sini", "t47": "Dalam model, ini berarti tidak ada badak yang diburu mulai 2027. Dalam PHVA 2016, kematian individu dewasa adalah parameter yang paling berpengaruh terhadap pertumbuhan, dan perburuan adalah satu-satunya ancaman yang membuat populasi dalam model punah. Dalam praktiknya, ini memerlukan patroli intensif Rhino Protection Unit, pemantauan kamera jebak yang dapat mendeteksi badak yang hilang, pengamanan data pemantauan, dan dukungan desa-desa di sekitar taman nasional.", "t48": "Haplotipe dan rasio jenis kelamin", "t49": "DNA mitokondria hanya diwariskan dari induk ke anak, sehingga suatu haplotipe hanya bertahan melalui betinanya. Jika haplotipe 2 jarang, kehilangan beberapa betinanya dapat menghapusnya. Model ini mengikuti setiap garis keturunan betina, sehingga terlihat apakah suatu strategi mempertahankan haplotipe 2. Rekaman video trap di Ujung Kulon menunjukkan populasi yang sedikit lebih banyak jantan: 36 jantan dan 32 betina dari 68 badak yang teridentifikasi pada 2019; di antara individu dewasa, 28 jantan dan 23 betina, sekitar 1,2 jantan per betina (Putra dkk. 2020). Karena itu, populasi bawaan dalam model terdiri dari 53% jantan. Dengan lebih sedikit betina, lebih sedikit anak yang lahir setiap tahun, dan haplotipe 2 bergantung pada lebih sedikit induk.", "t50": "Model dan keterbatasannya", "t51": "Parameter mengikuti PHVA badak jawa 2016: kawin pertama pada umur 7 tahun, terakhir pada 35 tahun, 33% betina dewasa berkembang biak setiap tahun (turun menjadi 16% saat mendekati daya dukung), kematian 15% untuk anak, 2% untuk umur 1–6 tahun dan 4% untuk dewasa, 80% jantan ikut kawin, variasi lingkungan 20%, dan depresi perkawinan sedarah sebesar 6,29 lethal equivalents (model ini juga mengasumsikan separuhnya adalah alel letal yang dapat tersingkir oleh seleksi, sesuai bawaan Vortex). Dengan pengaturan PHVA sendiri, model menghasilkan rata-rata sekitar 53 badak setelah 100 tahun (rata-rata baseline PHVA 56). Perburuan menyasar individu dewasa, tiga kali lebih sering jantan. Karena laju kelahiran naik saat jumlah turun, dampak perburuan di sini lebih ringan daripada di PHVA, yang menemukan perburuan 1% per tahun memberi risiko kepunahan 6% dan 2% per tahun memberi risiko 68% dalam 100 tahun. Angka-angka ini adalah proyeksi untuk membandingkan strategi, bukan ramalan.", "t52": "Sumber", "t53": "Haryono M., Miller P.S., Lees C. dkk. (ed.) 2016. <i>Population and Habitat Viability Assessment for the Javan Rhino</i>. IUCN/SSC Conservation Breeding Specialist Group. Sumber parameter model.", "t54": "Putra W.P.B., Syamsudin M. &amp; Firdaus A.Y. 2020. Population structure analysis of Javan rhinoceros at Ujung Kulon National Park, West Java. <i>Buletin Plasma Nutfah</i> 26(2): 103–108. Sumber rasio jantan:betina 1,2:1 (68 badak, 2019).", "t55": "ANTARA, 2025. Perkiraan Kementerian Kehutanan sebanyak 87–100 badak jawa; translokasi Operasi Merah Putih ke JRSCA.", "t56": "International Rhino Foundation / IUCN SSC Asian Rhino Specialist Group, 2025. Perkiraan badak jawa turun dari 76 menjadi sekitar 50 setelah 26 badak diburu, sebagian besar jantan.", "t57": "The Kathmandu Post, 2026. 104 badak ditranslokasi dari Chitwan, 1986–2023. Thapa K. dkk. 2013. <i>Oryx</i> 47: 345–351; penurunan di Bardia dari 67 pada 2000 menjadi 22 pada 2008, dan rekomendasi Asian Rhino Specialist Group agar populasi pendiri lebih dari 100. Mongabay, 2017."};</script>
-<script id="pvasrc" type="text/plain">// Javan rhino individual-based PVA (Vortex-style), after Haryono et al. 2016 PHVA parameters.
+<script>window.I18N={"mine": "Jelajahi kesesuaian habitat →", "mine1": "Habitat kedua membutuhkan hutan yang sesuai. Lihat lokasinya di Jawa dan Sumatra menurut model kesesuaian habitat.", "t1": "Simulasi pemulihan badak jawa", "t2": "Jumlah badak jawa yang tersisa menentukan langkah selanjutnya. Simulasi ini memproyeksikan populasi Ujung Kulon dari dua angka awal dan membandingkan perlindungan penuh, pemulihan habitat, dan penangkaran JRSCA, termasuk kapan dimulai dan pertimbangan haplotipe mitokondria.", "t3": "Berapa yang tersisa?", "t4": "Pemerintah, 2025", "t5": "Perkiraan Kementerian Kehutanan untuk Ujung Kulon. Dimodelkan pada batas bawah, 87.", "t6": "76 individu diperkirakan pada 2022, dikurangi 26 badak (sebagian besar jantan) yang diakui pemburu telah dibunuh pada 2019–2023.", "t7": "Seberapa cepat betina dapat berkembang biak?", "t8": "Desy, betina liar di Ujung Kulon, telah melahirkan lima anak sejak 2013, rata-rata satu anak setiap 3,4 tahun. Angka ini sesuai dengan laju perkembangbiakan tahunan 33% yang digunakan dalam PHVA 2016. Sedangkan spesies Badak Sumatra di Suaka Rhino Sumatera (SRS) Way Kambas, induk paling berhasil, Ratu, melahirkan tiga anak pada 2012–2023, satu setiap 5,6 tahun. Rosa melahirkan satu anak setelah delapan kali keguguran, dan Delilah, yang lahir di suaka, melahirkan anak pertamanya pada 2023.", "t9": "Badak jawa", "t10": "Badak sumatera", "t11": "Belum ada catatan badak jawa berkembang biak di penangkaran, sehingga model memakai catatan Suaka Rhino Sumatera (SRS) untuk penangkaran. Laju dalam model: liar ≈ 0,33 kelahiran per betina dewasa per tahun; mirip SRS ≈ 0,12 (5 kelahiran dari 3 induk selama sekitar 42 tahun-betina usia kawin, 2012–2025).", "t12": "Preseden", "t13": "Nepal memindahkan 104 badak india bercula satu dari Chitwan pada 1986–2023 ke Bardia, Suklaphanta dan Koshi Tappu, 88 di antaranya ke Bardia. Badak di Bardia tetap turun dari 67 pada 2000 menjadi 22 pada 2008 saat lonjakan perburuan, sehingga lebih banyak badak didatangkan. <b style=\"color:var(--red)\">Lokasi baru dapat diusulkan jika perlindungan kawasan terjamin.<\/b>", "t14": "Dengan 54 badak, mereka menyarankan menunggu hingga populasi mencapai sekitar 80, lalu memulai pengembangbiakan semi-alami beberapa individu di dalam kawasan taman nasional.", "t15": "Simulasi skenario", "t16": "Setiap simulasi menghitung setiap badak, tahun demi tahun dari 2026 hingga 2126: kelahiran, kematian, perkawinan sedarah, dan garis keturunan mitokondria. Garis oranye membiarkan perburuan berlanjut; empat garis lainnya mengasumsikan perlindungan penuh (tanpa perburuan lagi). 200 simulasi per strategi; garis menunjukkan median seluruh simulasi.", "t17": "Populasi", "t18": "Jantan dalam populasi: <b id=\"maleV\"><\/b>", "t19": "Betina pembawa haplotipe 2: <b id=\"h2V\"><\/b>", "t20": "Daya dukung Ujung Kulon", "t21": "Ancaman", "t22": "Laju perburuan dalam skenario perburuan (individu dewasa dibunuh per tahun, sebagian besar jantan). Laju perburuan 2019–2023 (26 badak dibunuh) sekitar 7% per tahun.", "t23": "Tsunami atau bencana (1% per tahun, membunuh separuh populasi) dan wabah penyakit (2% per tahun, membunuh 10%)", "t24": "Penangkaran di JRSCA", "t24n": "JRSCA (Javan Rhino Study and Conservation Area)", "t25": "Tahun mulai", "t26": "Individu pendiri yang ditangkap dari Ujung Kulon", "t27": "Betina, haplotipe 1", "t28": "Betina, haplotipe 2", "t29": "Jantan", "t30": "Kinerja perkembangbiakan di lokasi", "t31": "Daya tampung lokasi penangkaran", "t32": "Kematian saat penangkapan per individu: <b id=\"capV\"><\/b>", "t33": "Tambahkan satu jantan dari Ujung Kulon setiap 8 tahun", "t34": "Target pemulihan", "t35": "80: ukuran yang ditetapkan Santiapillai &amp; Suprahman (1986) sebelum translokasi apa pun. 100: ukuran yang direkomendasikan Asian Rhino Specialist Group untuk populasi badak baru di Nepal.", "t36": "Populasi awal", "t37": "Strategi", "t38": "Mencapai target", "t39": "Risiko kepunahan", "t40": "Haplotipe 2 bertahan", "t41": "Keragaman genetik tersisa", "t42": "Kapan penangkaran sebaiknya dimulai?", "t43": "Perlindungan penuh, pemulihan habitat, dan penangkaran di JRSCA sekaligus, dengan pengaturan di atas, hanya mengubah tahun mulai.", "t44": "Pendiri dipindahkan", "t45": "Kelompok JRSCA bertahan pada 2126", "t46": "Arti \"perlindungan penuh\" di sini", "t47": "Dalam model, ini berarti tidak ada badak yang diburu mulai 2027. Dalam PHVA 2016, kematian individu dewasa adalah parameter yang paling berpengaruh terhadap pertumbuhan, dan perburuan adalah satu-satunya ancaman yang membuat populasi dalam model punah. Dalam praktiknya, ini memerlukan patroli intensif Rhino Protection Unit, pemantauan kamera jebak yang dapat mendeteksi badak yang hilang, pengamanan data pemantauan, dan dukungan desa-desa di sekitar taman nasional.", "t48": "Haplotipe dan rasio jenis kelamin", "t49": "DNA mitokondria hanya diwariskan dari induk ke anak, sehingga suatu haplotipe hanya bertahan melalui betinanya. Jika haplotipe 2 jarang, kehilangan beberapa betinanya dapat menghapusnya. Model ini mengikuti setiap garis keturunan betina, sehingga terlihat apakah suatu strategi mempertahankan haplotipe 2. Rekaman video trap di Ujung Kulon menunjukkan populasi yang sedikit lebih banyak jantan: 36 jantan dan 32 betina dari 68 badak yang teridentifikasi pada 2019; di antara individu dewasa, 28 jantan dan 23 betina, sekitar 1,2 jantan per betina (Putra dkk. 2020). Karena itu, populasi bawaan dalam model terdiri dari 53% jantan. Dengan lebih sedikit betina, lebih sedikit anak yang lahir setiap tahun, dan haplotipe 2 bergantung pada lebih sedikit induk.", "t50": "Model dan keterbatasannya", "t51": "Parameter mengikuti PHVA badak jawa 2016: kawin pertama pada umur 7 tahun, terakhir pada 35 tahun, 33% betina dewasa berkembang biak setiap tahun (turun menjadi 16% saat mendekati daya dukung), kematian 15% untuk anak, 2% untuk umur 1–6 tahun dan 4% untuk dewasa, 80% jantan ikut kawin, variasi lingkungan 20%, dan depresi perkawinan sedarah sebesar 6,29 lethal equivalents (model ini juga mengasumsikan separuhnya adalah alel letal yang dapat tersingkir oleh seleksi, sesuai bawaan Vortex). Dengan pengaturan PHVA sendiri, model menghasilkan rata-rata sekitar 53 badak setelah 100 tahun (rata-rata baseline PHVA 56). Perburuan menyasar individu dewasa, tiga kali lebih sering jantan. Karena laju kelahiran naik saat jumlah turun, dampak perburuan di sini lebih ringan daripada di PHVA, yang menemukan perburuan 1% per tahun memberi risiko kepunahan 6% dan 2% per tahun memberi risiko 68% dalam 100 tahun. Angka-angka ini adalah proyeksi untuk membandingkan strategi, bukan ramalan.", "t52": "Sumber", "mg1": "Mulai", "mi1": "Populasi saat ini", "mi2": "Laju perkembangbiakan", "mi3": "Preseden", "mg2": "Simulasi", "mi4": "Simulasi skenario", "mi5": "Kapan dimulai", "mg3": "Tentang model", "mi6": "Asumsi", "mi7": "Pengujian model", "mi8": "Sumber", "nv1": "Riset", "nv2": "Proyek", "sn": "Catatan data", "n1": "Parameter model: Haryono dkk. (2016).", "n2": "Rasio 1,2 jantan per betina (68 badak, 2019): Putra dkk. (2020).", "n3": "Perkiraan pemerintah 87–100 badak: ANTARA News (2025). Operasi Merah Putih, translokasi ke JRSCA: Triferna dan Adji (2025).", "n4": "Penurunan dari 76 menjadi sekitar 50 badak: International Rhino Foundation (2025). 26 badak yang diburu, sebagian besar jantan: Hance (2025).", "n5": "104 badak dipindahkan dari Chitwan, 1986–2023: Paudel dan Paudel (2026). Penurunan di Bardia dari 67 pada 2000 menjadi 22 pada 2008, dan rekomendasi Asian Rhino Specialist Group agar populasi pendiri lebih dari 100: Thapa dkk. (2013); Mongabay, 2017."}</script>
+<script id="pvasrc">// Javan rhino individual-based PVA (Vortex-style), after Haryono et al. 2016 PHVA parameters.
 // Works in a browser Web Worker and in Node (module.exports).
 var PVA = (function () {
   function rng(seed) { let a = seed >>> 0; return function () { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
@@ -450,18 +493,18 @@ const f1=v=>LANG==='id'?v.toFixed(1).replace('.',','):v.toFixed(1);
 function drawTL(){
  const svg=$('tl'),x0=150,x1=700,y0=2012,y1=2027,X=y=>x0+(y-y0)/(y1-y0)*(x1-x0);
  const rows=[
-  {m:'Desy',sub:T('Wild, Ujung Kulon','Liar, Ujung Kulon'),col:'#e8783f',c:[[2013,'Arjuna'],[2015,'Arum'],[2018,'Hawa'],[2024,'Syauki'],[2026.78,T('Oct 2026','Okt 2026')]]},
-  {m:'Ratu',sub:T('Control, SRS','Kontrol, SRS'),col:'#6fb7ff',c:[[2012.48,'Andatu'],[2016.36,'Delilah'],[2023.75,'Anggi']]},
-  {m:'Rosa',sub:T('Control, SRS','Kontrol, SRS'),col:'#6fb7ff',c:[[2022.23,'Sedah Mirah']]},
-  {m:'Delilah',sub:T('Control, SRS','Kontrol, SRS'),col:'#6fb7ff',c:[[2023.9,'Indra']]}];
+  {m:'Desy',sub:T('Wild, Ujung Kulon','Liar, Ujung Kulon'),col:'var(--c0)',c:[[2013,'Arjuna'],[2015,'Arum'],[2018,'Hawa'],[2024,'Syauki'],[2026.78,T('Oct 2026','Okt 2026')]]},
+  {m:'Ratu',sub:T('Control, SRS','Kontrol, SRS'),col:'var(--c3)',c:[[2012.48,'Andatu'],[2016.36,'Delilah'],[2023.75,'Anggi']]},
+  {m:'Rosa',sub:T('Control, SRS','Kontrol, SRS'),col:'var(--c3)',c:[[2022.23,'Sedah Mirah']]},
+  {m:'Delilah',sub:T('Control, SRS','Kontrol, SRS'),col:'var(--c3)',c:[[2023.9,'Indra']]}];
  const top=34,gap=62,H=top+gap*rows.length+16;svg.setAttribute('viewBox',`0 0 720 ${H}`);
  let h='';
- for(let y=2012;y<=2026;y+=2){h+=`<line x1="${X(y)}" x2="${X(y)}" y1="14" y2="${H-30}" stroke="rgba(242,241,234,.10)"/><text x="${X(y)}" y="${H-10}" fill="#a3a89d" font-size="12" font-family="Space Mono,monospace" text-anchor="middle">${y}</text>`}
+ for(let y=2012;y<=2026;y+=2){h+=`<line x1="${X(y)}" x2="${X(y)}" y1="14" y2="${H-30}" stroke="var(--grid)"/><text x="${X(y)}" y="${H-10}" fill="var(--mute)" font-size="12" font-family="Space Mono,monospace" text-anchor="middle">${y}</text>`}
  rows.forEach((r,k)=>{const cy=top+k*gap+8;
-  if(k===1)h+=`<line x1="0" x2="${x1}" y1="${cy-34}" y2="${cy-34}" stroke="rgba(242,241,234,.18)" stroke-dasharray="3 4"/>`;
-  h+=`<text x="0" y="${cy-2}" fill="#f2f1ea" font-size="14" font-family="Space Grotesk,sans-serif" font-weight="600">${r.m}</text><text x="0" y="${cy+15}" fill="#a3a89d" font-size="12" font-family="Inter,sans-serif">${r.sub}</text>`;
+  if(k===1)h+=`<line x1="0" x2="${x1}" y1="${cy-34}" y2="${cy-34}" stroke="var(--line)" stroke-dasharray="3 4"/>`;
+  h+=`<text x="0" y="${cy-2}" fill="var(--ink)" font-size="14" font-family="Space Grotesk,sans-serif" font-weight="600">${r.m}</text><text x="0" y="${cy+15}" fill="var(--mute)" font-size="12" font-family="Inter,sans-serif">${r.sub}</text>`;
   h+=`<line x1="${x0}" x2="${x1}" y1="${cy}" y2="${cy}" stroke="${r.col}" stroke-opacity=".45"/>`;
-  r.c.forEach(([y,n],i)=>{h+=`<circle cx="${X(y)}" cy="${cy}" r="8" fill="${r.col}"/><text x="${X(y)}" y="${cy-14}" fill="#f2f1ea" font-size="12" font-family="Inter,sans-serif" text-anchor="${X(y)>660?'end':'middle'}">${n}</text>`});
+  r.c.forEach(([y,n],i)=>{h+=`<circle cx="${X(y)}" cy="${cy}" r="8" fill="${r.col}"/><text x="${X(y)}" y="${cy-14}" fill="var(--ink)" font-size="12" font-family="Inter,sans-serif" text-anchor="${X(y)>660?'end':'middle'}">${n}</text>`});
  });
  svg.innerHTML=h;
 }
@@ -487,7 +530,7 @@ function drawChecks(){
  const pct=v=>(v>0?'+':'')+v.toFixed(1).replace('.',LANG==='id'?',':'.');
  rows.forEach((r,i)=>{const y=20+i*rh+rh/2,a=x(r[3]),b=x(r[4]);
   h+=`<text x="${L-10}" y="${y-2}" text-anchor="end" font-size="13" fill="var(--ink)">${T(r[0],r[1])}</text><text x="${L-10}" y="${y+13}" text-anchor="end" font-size="11" fill="var(--mute)">${LANG==='id'?r[2].replace('rhinos','badak'):r[2]}</text>`;
-  h+=`<rect x="${a}" y="${y-7}" width="${Math.max(3,b-a)}" height="14" rx="3" fill="var(--acc)" opacity=".85"/>${r[3]<5?`<text x="${a+5}" y="${y+4}" font-size="11" fill="#10120f" font-family="Space Mono,monospace">${r[3]}</text>`:`<text x="${a-6}" y="${y+4}" text-anchor="end" font-size="11" fill="var(--mute)" font-family="Space Mono,monospace">${r[3]}</text>`}<text x="${b+6}" y="${y+4}" font-size="11" fill="var(--mute)" font-family="Space Mono,monospace">${r[4]}</text><circle cx="${x(47)}" cy="${y}" r="4" fill="var(--ink)"/>`;
+  h+=`<rect x="${a}" y="${y-7}" width="${Math.max(3,b-a)}" height="14" rx="3" fill="var(--acc)" opacity=".85"/>${r[3]<5?`<text x="${a+5}" y="${y+4}" font-size="11" fill="var(--bg)" font-family="Space Mono,monospace">${r[3]}</text>`:`<text x="${a-6}" y="${y+4}" text-anchor="end" font-size="11" fill="var(--mute)" font-family="Space Mono,monospace">${r[3]}</text>`}<text x="${b+6}" y="${y+4}" font-size="11" fill="var(--mute)" font-family="Space Mono,monospace">${r[4]}</text><circle cx="${x(47)}" cy="${y}" r="4" fill="var(--ink)"/>`;
   h+=`<text x="${W-2}" y="${y+4}" text-anchor="end" font-size="11" fill="var(--mute)" font-family="Space Mono,monospace">${r[5]===r[6]?pct(r[5])+'%':pct(r[5])+' to '.replace(' to ',LANG==='id'?' s.d. ':' to ')+pct(r[6])+'%'}</text>`});
  h+=`<text x="${(L+R)/2}" y="${36+rows.length*rh}" text-anchor="middle" font-size="12" fill="var(--mute)">${T('rhinos after 100 years (median)','jumlah badak setelah 100 tahun (median)')}</text>`;
  $('ck2').setAttribute('viewBox',`0 0 ${W} ${44+rows.length*rh}`);$('ck2').innerHTML=h;
@@ -498,7 +541,7 @@ const st={n0c:false,n0:87,male:53,h2:25,kuk:80,poach:0,cat:true,start:2028,fH1:3
 function seg(id,opts,key){const el=$(id);el.innerHTML=opts.map(([v,t])=>`<button type="button" data-v="${v}" aria-pressed="${v==st[key]}">${t}</button>`).join('');
  el.onclick=e=>{const b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));st[key]=+b.dataset.v;go()}}
 function segs(){
-seg('n0',[[87,T('Gov. ~87','Pemerintah ~87')],[50,'IUCN ≈50']],'n0');
+seg('n0',[[87,T('Gov. ~87','Pemerintah ~87')],[50,'IRF ≈50']],'n0');
 {const el=$('n0'),inp=document.createElement('input');inp.type='number';inp.min=10;inp.max=200;inp.step=1;inp.inputMode='numeric';inp.className='segin';inp.placeholder=T('Custom','Kustom');inp.setAttribute('aria-label',T('Custom starting population (10–200)','Populasi awal kustom (10–200)'));el.appendChild(inp);
  if(st.n0c)inp.value=st.n0;
  const mark=()=>{el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',!st.n0c&&+x.dataset.v===st.n0));inp.classList.toggle('on',st.n0c)};
@@ -523,13 +566,13 @@ $('exch').addEventListener('change',e=>{st.exch=e.target.checked;go()});
 lbl();
 
 const STR=[
- {k:'po',en:'Poaching continues, no other action',id:'Perburuan berlanjut, tanpa tindakan lain',c:'var(--c0)',hex:'#e8783f'},
- {k:'fp',en:'Full protection only',id:'Perlindungan penuh saja',c:'var(--c1)',hex:'#f2f1ea'},
- {k:'hb',en:'Protection + habitat (+20 capacity from 2030)',id:'Perlindungan + habitat (+20 daya dukung mulai 2030)',c:'var(--c2)',hex:'#8dffa8'},
- {k:'cb',en:'Protection + captive breeding',id:'Perlindungan + penangkaran',c:'var(--c3)',hex:'#6fb7ff'},
- {k:'all',en:'Protection + habitat + captive breeding',id:'Perlindungan + habitat + penangkaran',c:'var(--c4)',hex:'#c9a0ff'}];
+ {k:'po',en:'Poaching continues, no other action',id:'Perburuan berlanjut, tanpa tindakan lain',c:'var(--c0)',hex:'var(--c0)'},
+ {k:'fp',en:'Full protection only',id:'Perlindungan penuh saja',c:'var(--c1)',hex:'var(--c1)'},
+ {k:'hb',en:'Protection + habitat (+20 capacity from 2030)',id:'Perlindungan + habitat (+20 daya dukung mulai 2030)',c:'var(--c2)',hex:'var(--c2)'},
+ {k:'cb',en:'Protection + captive breeding',id:'Perlindungan + penangkaran',c:'var(--c3)',hex:'var(--c3)'},
+ {k:'all',en:'Protection + habitat + captive breeding',id:'Perlindungan + habitat + penangkaran',c:'var(--c4)',hex:'var(--c4)'}];
 STR.forEach(s=>Object.defineProperty(s,'name',{get(){return T(s.en,s.id)}}));
-function legend(){$('leg').innerHTML='<b class="leghd">'+T('Scenario','Skenario')+'</b>'+STR.map(s=>`<span><i style="background:${s.hex}"></i>${s.name}</span>`).join('')+'<span><i style="background:repeating-linear-gradient(90deg,#a3a89d 0 4px,transparent 4px 8px)"></i>Target</span><span><i style="background:rgba(201,160,255,.35);height:10px"></i>'+T('10–90% of runs, all three actions','10–90% simulasi, ketiga tindakan')+'</span>';}
+function legend(){$('leg').innerHTML='<b class="leghd">'+T('Scenario','Skenario')+'</b>'+STR.map(s=>`<span><i style="background:${s.hex}"></i>${s.name}</span>`).join('')+'<span><i style="background:var(--c4);opacity:.35;height:10px"></i>'+T('10–90% of runs, all three actions','10–90% simulasi, ketiga tindakan')+'</span>';}
 legend();
 
 function params(kind,start){
@@ -545,7 +588,7 @@ let W=null,job=0;
 try{W=new Worker(URL.createObjectURL(new Blob([$('pvasrc').textContent+`
 onmessage=e=>{const {id,list,iters,target}=e.data;for(const it of list){const s=PVA.simulate(it.P,iters,target,it.seed);postMessage({id,key:it.key,s})}postMessage({id,done:true})}`],{type:'text/javascript'})));W.onerror=()=>{W=null;run()}}catch(e){W=null}
 let PVAlocal=null;
-function localRun(list,iters,target,cb,done){if(!PVAlocal){const f=new Function('const module=undefined;'+$('pvasrc').textContent+';return PVA;');PVAlocal=f.call({})}
+function localRun(list,iters,target,cb,done){PVAlocal=window.PVA;
  let i=0;const step=()=>{if(i>=list.length){done();return}const it=list[i++];cb(it.key,PVAlocal.simulate(it.P,iters,target,it.seed));setTimeout(step,0)};step()}
 function runJobs(list,iters,target,cb,done){const id=++job;
  if(W){W.onmessage=e=>{if(e.data.id!==job)return;if(e.data.done)done();else cb(e.data.key,e.data.s)};W.postMessage({id,list,iters,target})}
@@ -564,25 +607,27 @@ function first100(){let b=null;for(const s2 of STR){const r=R[s2.k];if(!r)contin
 function draw(){
  const svg=$('cv'),W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
  const pad={l:58,r:14,t:16,b:46},Y0=2026,Y1=2126;
- let maxV=st.tgt*1.15;for(const k in R)for(const v of R[k].hi)maxV=Math.max(maxV,v);maxV=Math.ceil(maxV/20)*20;
+ let maxV=st.n0*1.15;for(const k in R)for(const v of R[k].hi)maxV=Math.max(maxV,v);maxV=Math.ceil(maxV/20)*20;
  const X=y=>pad.l+(y-Y0)/(Y1-Y0)*(W-pad.l-pad.r),Yv=v=>H-pad.b-(v/maxV)*(H-pad.t-pad.b);
  let h='';const small=W<520;
- for(let v=0;v<=maxV;v+=maxV>160?40:20)h+=`<line x1="${pad.l}" x2="${W-pad.r}" y1="${Yv(v)}" y2="${Yv(v)}" stroke="rgba(242,241,234,.08)"/><text x="${pad.l-6}" y="${Yv(v)+4}" fill="#a3a89d" font-size="11" text-anchor="end" font-family="Space Mono,monospace">${v}</text>`;
- for(let y=2026;y<=2126;y+=small?25:20)h+=`<text x="${X(y)}" y="${H-pad.b+18}" fill="#a3a89d" font-size="11" text-anchor="middle" font-family="Space Mono,monospace">${y}</text>`;
- h+=`<text x="${(pad.l+W-pad.r)/2}" y="${H-6}" fill="#a3a89d" font-size="12" text-anchor="middle" font-family="Space Mono,monospace">${T('Year','Tahun')}</text><text transform="translate(14,${(pad.t+H-pad.b)/2}) rotate(-90)" fill="#a3a89d" font-size="12" text-anchor="middle" font-family="Space Mono,monospace">${T('Individuals','Jumlah individu')}</text>`;
- h+=`<line x1="${pad.l}" x2="${W-pad.r}" y1="${Yv(st.tgt)}" y2="${Yv(st.tgt)}" stroke="#a3a89d" stroke-dasharray="4 4"/><text x="${W-pad.r-4}" y="${Yv(st.tgt)-6}" fill="#a3a89d" font-size="11" text-anchor="end" font-family="Space Mono,monospace">${T('target','target')} ${st.tgt}</text>`;
- const best=R.all;if(best){let a='',b='';best.hi.forEach((v,i)=>a+=`${i?'L':'M'}${X(Y0+i).toFixed(1)},${Yv(v).toFixed(1)}`);for(let i=best.lo.length-1;i>=0;i--)b+=`L${X(Y0+i).toFixed(1)},${Yv(best.lo[i]).toFixed(1)}`;h+=`<path d="${a}${b}Z" fill="rgba(201,160,255,.12)"/>`}
+ for(let v=0;v<=maxV;v+=maxV>160?40:20)h+=`<line x1="${pad.l}" x2="${W-pad.r}" y1="${Yv(v)}" y2="${Yv(v)}" stroke="var(--grid)"/><text x="${pad.l-6}" y="${Yv(v)+4}" fill="var(--mute)" font-size="11" text-anchor="end" font-family="Space Mono,monospace">${v}</text>`;
+ for(let y=2026;y<=2126;y+=small?25:20)h+=`<text x="${X(y)}" y="${H-pad.b+18}" fill="var(--mute)" font-size="11" text-anchor="middle" font-family="Space Mono,monospace">${y}</text>`;
+ h+=`<text x="${(pad.l+W-pad.r)/2}" y="${H-6}" fill="var(--mute)" font-size="12" text-anchor="middle" font-family="Space Mono,monospace">${T('Year','Tahun')}</text><text transform="translate(14,${(pad.t+H-pad.b)/2}) rotate(-90)" fill="var(--mute)" font-size="12" text-anchor="middle" font-family="Space Mono,monospace">${T('Individuals','Jumlah individu')}</text>`;
+ const best=R.all;if(best){let a='',b='';best.hi.forEach((v,i)=>a+=`${i?'L':'M'}${X(Y0+i).toFixed(1)},${Yv(v).toFixed(1)}`);for(let i=best.lo.length-1;i>=0;i--)b+=`L${X(Y0+i).toFixed(1)},${Yv(best.lo[i]).toFixed(1)}`;h+=`<path d="${a}${b}Z" fill="var(--c4)" fill-opacity=".13"/>`}
  for(const s of STR){const r=R[s.k];if(!r)continue;let d='';r.med.forEach((v,i)=>d+=`${i?'L':'M'}${X(Y0+i).toFixed(1)},${Yv(v).toFixed(1)}`);h+=`<path d="${d}" fill="none" stroke="${s.hex}" stroke-width="${s.k==='all'?3:2}" stroke-linejoin="round"/>`;
   if(s.k==='cb'||s.k==='all'){/* founders mark */}}
- let lastLX=-1e9;const dots=[];for(const s2 of STR){const r=R[s2.k];if(!r)continue;const k=r.med.findIndex(v=>v>=100);if(k>0)dots.push({k,yr:2026+k,cx:X(2026+k),cy:Yv(r.med[k]),name:s2.name})}
- dots.sort((a,b)=>a.yr-b.yr);
- dots.forEach((d,i)=>{h+=`<g class="rdot" tabindex="0"><circle cx="${d.cx}" cy="${d.cy}" r="13" fill="transparent"/><circle cx="${d.cx}" cy="${d.cy}" r="5" fill="#ff4b3e" stroke="#0b0d0b" stroke-width="1.5"/><text class="ryr" x="${d.cx}" y="${d.cy+22}" fill="#ff4b3e" font-size="12" font-weight="700" font-family="Space Mono,monospace" text-anchor="middle" paint-order="stroke" stroke="#131813" stroke-width="4">${d.yr}</text></g>`;
-  const end=d.cx-pad.l>165||d.cx>W-190,tx=end?d.cx-8:d.cx+8,an=end?'end':'start',halo='paint-order="stroke" stroke="#131813" stroke-width="4" stroke-linejoin="round"';
-  if(i===0){h+=`<text x="${tx}" y="${d.cy-(end?12:30)}" fill="#ff4b3e" font-size="11" font-family="Space Mono,monospace" text-anchor="${an}" ${halo}>${T('rhino reintroduction possible','reintroduksi badak memungkinkan')}</text>`;lastLX=d.cx+170}
-  });
- h+=`<line x1="${X(st.start)}\" x2="${X(st.start)}" y1="${pad.t}" y2="${H-pad.b}" stroke="rgba(111,183,255,.35)" stroke-dasharray="2 4"/><text x="${X(st.start)+4}" y="${pad.t+10}" fill="#6fb7ff" font-size="11" font-family="Space Mono,monospace">${T('capture','penangkapan')} ${st.start}</text>`;
- svg.innerHTML=h;
+ h+=`<line x1="${X(st.start)}\" x2="${X(st.start)}" y1="${pad.t}" y2="${H-pad.b}" stroke="var(--c3)" stroke-opacity=".5" stroke-dasharray="2 4"/><text x="${X(st.start)+4}" y="${pad.t+10}" fill="var(--c3)" font-size="11" font-family="Space Mono,monospace">${T('capture','penangkapan')} ${st.start}</text>`;
+ svg.innerHTML=h+`<line id="cvx" y1="${pad.t}" y2="${H-pad.b}" stroke="var(--mute)" stroke-dasharray="3 3" visibility="hidden"/>`;tipHide();
 }
+/* value under the cursor: median of every strategy in that year; the arrow keys move it too */
+let TY=2050;function tipHide(){$('ctip').hidden=true;const l=$('cvx');if(l)l.setAttribute('visibility','hidden')}
+function tip(y){const svg=$('cv'),W=svg.clientWidth,b=$('ctip'),l=$('cvx');if(!l||!STR.some(s=>R[s.k]))return;TY=Math.max(2026,Math.min(2126,Math.round(y)));
+ const x=58+(TY-2026)/100*(W-72);l.setAttribute('x1',x);l.setAttribute('x2',x);l.setAttribute('visibility','visible');
+ b.innerHTML='<b>'+TY+'</b>'+STR.map(s=>R[s.k]?`<div><i style="background:${s.hex}"></i><span>${s.name}</span><strong>${R[s.k].med[TY-2026]}</strong></div>`:'').join('');b.hidden=false;
+ const w=b.offsetWidth;b.style.left=(x+12+w<W?x+12:Math.max(4,x-12-w))+'px'}
+{const c=$('cv');c.setAttribute('tabindex','0');c.style.touchAction='pan-y';const at=e=>{const r=c.getBoundingClientRect();tip(2026+(e.clientX-r.left-58)/(r.width-72)*100)};
+ c.addEventListener('pointermove',at);c.addEventListener('pointerdown',at);c.addEventListener('pointerleave',tipHide);c.addEventListener('blur',tipHide);
+ c.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();tip(TY+d)}})}
 new ResizeObserver(draw).observe($('chart'));
 const recTxt=r=>r.above0?(r.below?T(`Above now; falls below in ${r.below}`,`Di atas sekarang; turun di bawah pada ${r.below}`):T('Above now; stays above','Di atas sekarang; tetap di atas')):(r.rec?r.rec:T('Not by 2126','Tidak sampai 2126'));
 const pct=v=>v==null?'–':(v<0.005&&v>0?'<1%':Math.round(v*100)+'%');
@@ -593,7 +638,7 @@ function table(){
 }
 function headline(){
  const a=R.po,b=R.fp,c=R.all;if(!a||!b||!c)return;
- const ID=LANG==='id',nm=(ID?{87:'angka pemerintah (~87)',50:'perkiraan IUCN sekitar 50'}:{87:'the government count (~87)',50:'the IUCN estimate of about 50'})[st.n0]||(ID?`${st.n0} badak`:`${st.n0} rhinos`);
+ const ID=LANG==='id',nm=(ID?{87:'angka pemerintah (~87)',50:'perkiraan IRF sekitar 50'}:{87:'the government count (~87)',50:'the IRF estimate of about 50'})[st.n0]||(ID?`${st.n0} badak`:`${st.n0} rhinos`);
  const ph=r=>ID?(r.above0?(r.below?`turun di bawah ${st.tgt} pada <em>${r.below}</em>`:`tetap di atas ${st.tgt}`):(r.rec?`mencapai ${st.tgt} pada <em>${r.rec}</em>`:`tidak mencapai ${st.tgt} hingga 2126`)):(r.above0?(r.below?`falls below ${st.tgt} in <em>${r.below}</em>`:`stays above ${st.tgt}`):(r.rec?`reaches ${st.tgt} in <em>${r.rec}</em>`:`doesn't reach ${st.tgt} by 2126`));
  let best=null;for(const s2 of STR){const r=R[s2.k];if(!r||r.above0||s2.k==='po')continue;if(r.rec&&(!best||r.rec<R[best.k].rec))best=s2}
  let h=ID?`Dari ${nm}: jika perburuan berlanjut ${st.poach===.07?'sekitar 7% per tahun (laju perburuan 2019–2023)':Math.round(st.poach*100)+'% per tahun'}, populasi ${ph(a)} dan berakhir sekitar <em>${a.med[100]}</em> pada 2126 (risiko kepunahan ${pct(a.pExt)}). Dengan perlindungan penuh saja, populasi ${ph(b)}; dengan tambahan pemulihan habitat dan penangkaran mulai ${st.start}, populasi ${ph(c)}.`:`Starting from ${nm}: if poaching continues at ${Math.round(st.poach*100)}% a year, the population ${ph(a)} and ends near <em>${a.med[100]}</em> in 2126 (extinction risk ${pct(a.pExt)}). With full protection alone it ${ph(b)}; adding habitat recovery and captive breeding from ${st.start}, it ${ph(c)}.`;
@@ -623,79 +668,43 @@ function sweep(){
  SW={};SWdone=false;swRows();swNote();
  runJobs(list,200,st.tgt,(k,s)=>{SW[k]=s;swRows()},()=>{SWdone=true;swNote()});
 }
+/* ---- left menu: marks the section in view ---- */
+(function(){const nav=$('tnav'),mb=$('mnub'),links=[...nav.querySelectorAll('a[href^="#"]')],secs=links.map(a=>$(a.getAttribute('href').slice(1)));
+ const menu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)};let hold=0,q=0;
+ mb.onclick=()=>menu(!nav.classList.contains('open'));
+ document.addEventListener('click',e=>{if(!e.target.closest('.subb,#tnav'))menu(false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);mb.focus()}});
+ const set=k=>{$('mnun').dataset.t=links[k].dataset.t;$('mnun').textContent=links[k].textContent;links.forEach((a,i)=>i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+ links.forEach((a,i)=>a.addEventListener('click',e=>{e.preventDefault();menu(false);hold=Date.now()+1200;set(i);secs[i].scrollIntoView()}));
+ const mark=()=>{q=0;if(Date.now()<hold)return;let k=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.35)k=i});if(scrollY+innerHeight>=document.documentElement.scrollHeight-4)k=secs.length-1;set(k)};
+ addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(mark)},{passive:true});mark()})();
+/* ---- dark / light ---- */
+function themeLab(){const b=$('modebtn'),li=document.documentElement.dataset.mode==='light';b.title=li?T('Dark mode','Mode gelap'):T('Light mode','Mode terang');b.setAttribute('aria-label',b.title)}
+$('modebtn').addEventListener('click',()=>{const e=document.documentElement,li=e.dataset.mode!=='light';if(li)e.dataset.mode='light';else delete e.dataset.mode;try{localStorage.setItem('jrMode',li?'light':'dark')}catch(x){}themeLab()});
+/* ---- sources ---- */
+let SRC=false;function srcUI(){document.querySelectorAll('#src li').forEach((e,i)=>{e.hidden=!SRC&&i>2});$('srcn').hidden=!SRC;const b=$('srcb');b.setAttribute('aria-expanded',SRC);b.setAttribute('aria-label',SRC?T('Show fewer sources','Tampilkan lebih sedikit sumber'):T('Show the other sources','Tampilkan sumber lainnya'));b.innerHTML='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>'}
+$('srcb').addEventListener('click',()=>{SRC=!SRC;srcUI();if(!SRC)$('sources').scrollIntoView()});srcUI();
 // ---------- language
 const EN={};document.querySelectorAll('[data-t]').forEach(el=>EN[el.dataset.t]=el.innerHTML);
 function setLang(l){LANG=l;try{localStorage.setItem('jrLang',l)}catch(e){}
  document.documentElement.lang=l;document.title=T('Javan rhino recovery simulation','Simulasi pemulihan badak jawa');
  document.querySelectorAll('[data-t]').forEach(el=>{const k=el.dataset.t;el.innerHTML=l==='id'?window.I18N[k]:EN[k]});
- const lb=$('langbtn');lb.innerHTML=l==='id'?'<span class="lf">English</span><span class="ls">English</span>':'<span class="lf">Bahasa Indonesia</span><span class="ls">Bahasa</span>';lb.lang=l==='id'?'en':'id';
+ langLab();themeLab();srcUI();$('homebtn').title=T('Back to main page','Kembali ke halaman utama');
  lbl();drawTL();drawChecks();segs();legend();draw();table();
  if(DONE)headline();else{$('head').textContent=T('Running the model…','Menjalankan model…');if($('busy').textContent)$('busy').textContent=T('running…','berjalan…')}
  if(DONE){if(Object.keys(SW).length)swRows();swNote()}else $('sw').innerHTML='<tr><td colspan="7" class="note">'+T('Waiting for the main run…','Menunggu simulasi utama…')+'</td></tr>';
 }
-$('langbtn').addEventListener('click',()=>setLang(LANG==='id'?'en':'id'));
+function langLab(){$('langbtn').setAttribute('aria-label',T('Language','Bahasa'));document.querySelectorAll('#lgm button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===LANG))}
+{const w=$('lgw'),b=$('langbtn');let t=0,pt='';const op=o=>{clearTimeout(t);w.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
+ w.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')op(true)});w.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){clearTimeout(t);t=setTimeout(op,220,false)}});
+ b.addEventListener('pointerdown',e=>pt=e.pointerType);b.addEventListener('click',()=>{op(pt==='mouse'||!w.classList.contains('open'));pt=''});
+ $('lgm').addEventListener('click',e=>{const x=e.target.closest('button');if(x){setLang(x.dataset.l);op(false);b.focus({preventScroll:true})}});
+ document.addEventListener('click',e=>{if(!w.contains(e.target))op(false)});w.addEventListener('focusout',e=>{if(e.relatedTarget&&!w.contains(e.relatedTarget))op(false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&w.classList.contains('open')){op(false);b.focus()}});langLab()}
 if(LANG==='id')setLang('id');
 run();
 }
 </script>
 <script>(function(){function f(o){o.style.setProperty('--p',(o.value-o.min)/(o.max-o.min)*100+'%')}document.querySelectorAll('input[type=range]').forEach(function(o){f(o);o.addEventListener('input',function(){f(o)})})})();</script>
-<script>
-/* Header grid: a wireframe that bends into a gravity well under the cursor and pulses */
-(function(){
- const strip=document.querySelector('.strip'),cv=strip&&strip.querySelector('.gwell');
- if(!cv||!cv.getContext)return;
- const ctx=cv.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
- strip.classList.add('has-gw');
- let W=0,H=0,dpr=1,raf=0,t0=performance.now();
- const m={x:-1e4,y:-1e4,vx:0,vy:0,tx:-1e4,ty:-1e4,s:0,ts:0};       // eased cursor and well strength
- const MAJ=80,MIN=16,STEP=4;
- function size(){const r=strip.getBoundingClientRect();dpr=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;
-  cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);draw(performance.now())}
- // A heavy sheet: the grid sinks into a smooth basin under the cursor (like a weight on stretched fabric),
- // with a gentle inward pull. The basin is wider than tall to suit a short header.
- function warp(x,y,t){
-  if(m.s<.002)return[x,y,0];
-  const dx=m.x-x,dy=m.y-y,RX=210,RY=130,ux=dx/RX,uy=dy/RY,q=ux*ux+uy*uy,d=Math.hypot(dx,dy)+1e-6;
-  const well=Math.exp(-q*.5),u=Math.sqrt(q);
-  const swell=1+.09*Math.sin(t*1.05);                                  // slow, heavy breathing
-  const sink=m.s*swell*well*44;                                         // depth of the basin, drawn as a downward sag
-  const pull=Math.min(m.s*swell*u*well*30,d*.7);                        // soft inward pull, strongest on the rim
-  return[x+dx/d*pull,y+dy/d*pull*.6+sink,m.s*well];
- }
- function line(x0,y0,x1,y1,t,a,lw){
-  const len=Math.hypot(x1-x0,y1-y0),n=Math.max(1,Math.ceil(len/STEP));
-  let p=warp(x0,y0,t);
-  for(let i=1;i<=n;i++){
-   const q=warp(x0+(x1-x0)*i/n,y0+(y1-y0)*i/n,t),g=(p[2]+q[2])/2;
-   ctx.strokeStyle=g>.02?`rgba(${Math.round(141-80*g)},${Math.round(255-100*g)},${Math.round(168+87*g)},${a+g*.55})`:`rgba(141,255,168,${a})`;
-   ctx.lineWidth=lw+g*.6;ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.lineTo(q[0],q[1]);ctx.stroke();p=q}
- }
- function draw(now){
-  const t=(now-t0)/1000;ctx.clearRect(0,0,W,H);
-  // the grid runs one major cell past every edge, so lines pulled into the well are replaced from outside (no empty bands)
-  const X0=-MAJ,X1=W+MAJ,Y0=-MAJ,Y1=H+MAJ;
-  for(let x=X0;x<=X1;x+=MIN){if(((x%MAJ)+MAJ)%MAJ)line(x+.5,Y0,x+.5,Y1,t,.035,1)}
-  for(let y=Y0;y<=Y1;y+=MIN){if(((y%MAJ)+MAJ)%MAJ)line(X0,y+.5,X1,y+.5,t,.035,1)}
-  for(let x=X0;x<=X1;x+=MAJ)line(x+.5,Y0,x+.5,Y1,t,.07,1);
-  for(let y=Y0;y<=Y1;y+=MAJ)line(X0,y+.5,X1,y+.5,t,.07,1);
-  if(m.s>.02){                                            // soft glow at the bottom of the well
-   const g=ctx.createRadialGradient(m.x,m.y,0,m.x,m.y,120);
-   g.addColorStop(0,`rgba(232,120,63,${.18*m.s*(1+.15*Math.sin(t*1.25))})`);g.addColorStop(1,'rgba(232,120,63,0)');
-   ctx.fillStyle=g;ctx.fillRect(m.x-120,m.y-120,240,240)}
- }
- function tick(now){
-  m.vx=(m.vx+(m.tx-m.x)*.03)*.86;m.vy=(m.vy+(m.ty-m.y)*.03)*.86;m.x+=m.vx;m.y+=m.vy;   // heavy spring: lags and settles
-  m.s+=(m.ts-m.s)*(m.ts>m.s?.035:.025);
-  draw(now);
-  if(m.ts>0||m.s>.003||Math.abs(m.vx)+Math.abs(m.vy)>.05)raf=requestAnimationFrame(tick);else{m.s=0;raf=0;draw(now)}
- }
- function go(){if(!raf&&!reduce)raf=requestAnimationFrame(tick)}
- strip.addEventListener('pointermove',e=>{const r=strip.getBoundingClientRect();m.tx=e.clientX-r.left;m.ty=e.clientY-r.top;
-  if(m.s<.01){m.x=m.tx;m.y=m.ty;m.vx=m.vy=0}m.ts=1;go()});
- strip.addEventListener('pointerleave',()=>{m.ts=0;go()});
- addEventListener('resize',size);
- size();
-})();
-</script>
 </body>
 </html>
